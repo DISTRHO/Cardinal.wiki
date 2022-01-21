@@ -3,6 +3,7 @@ For adding new modules, some restrictions apply:
 2. artwork must allow redistribution
 3. licenses must use SPDX symbols when possible
 4. when a license is uncertain, use ???
+5. everything must be in alphabetical order
 
 # Code Licenses
 
@@ -12,6 +13,7 @@ Maybe at some point the authors change this, who knows.
 
 | Plugin | License | One good reason to include it |
 | - | - | -|
+| [Autinn][] | ✔️ GPL-3.0-or-later | The Bass module will be useful for all your acid needs. It's also dark background by default |
 | [Delexander][] | ❌ GPL-3.0-only | A very unique tool for FM |
 | [FrozenWasteland][] | ❌ GPL-3.0-only | Excellent LFOs, and fantastic tools for microtonal music | [Kautenja][] | ✔️ GPL3 or later | Exposes many classic soundchips to the modular workflow | 
 | [ML_modules][] | ✔️ BSD 3-clause | Many useful utilities. The trigger buffer is invaluable for live performance. |
@@ -38,7 +40,7 @@ So all uncertainties need to be resolved ASAP.
 | Befaco/components/*                     | ✔️ CC-BY-NC-4.0     | |
 | Befaco/panels/*                         | ❌ Custom           | Copyright © [Befaco](https://www.befaco.org/), used and distributed with permission (TODO ask for it) |
 
-
+[Autinn]: https://github.com/NikolaiVChr/Autinn
 [Delexander]: https://github.com/Delexander/Volume1
 [FrozenWasteland]: https://github.com/almostEric/FrozenWasteland
 [Kautenja]: https://github.com/Kautenja/PotatoChips
