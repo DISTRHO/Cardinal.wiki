@@ -2,11 +2,13 @@ For adding new modules, some restrictions apply:
 1. code license must be `GPL-3.0-or-later` compatible (this means `GPL-3.0-only` is not allowed)
 2. artwork must allow redistribution
 3. licenses must use SPDX symbols when possible
+4. when a license is uncertain, use ???
 
 # Code Licenses
 
-First, let's filter by code license.
-We can mention non-compatible plugins here as a way to know when something is good but incompatible. Maybe at some point the authors change this, who knows.
+First, let's filter by code license.  
+We can mention non-compatible plugins here as a way to know when something is good but incompatible.  
+Maybe at some point the authors change this, who knows.
 
 | Plugin | License | One good reason to include it |
 | - | - | -|
@@ -17,7 +19,7 @@ We can mention non-compatible plugins here as a way to know when something is go
 | [MSM][] | ✔️ MIT | Treasure is an amazing oscillator full of surprises | 
 | [PdArray][] | ✔️ MIT | While it has infinite uses, nothing beats the fun of drawing your own waveform. |
 | [PurrSoftware][] | ✔️ GPL-3.0-or-later | Meander is a unique tool, letting you improvise with a strong harmonic structure. Its spartan aesthetics conceal incredidble power. [Disclosure: we have infrequent friendly e-mail conversations with Ken] |
-| [Skrylar][] | License unclear but author likely to clarify | A great turing machine (in the eurorack sense) with all of its expanders - a cornerstone of my own patching technique. |
+| [Skrylar][] | ??? | A great turing machine (in the eurorack sense) with all of its expanders - a cornerstone of my own patching technique. |
 | [Squinky Labs][] | ❌ GPL-3.0-only | Some of the best open-source oscillators and filters |
 | [Starling Via][] | ✔️ MIT | Incredibly deep modules that sadly too few took the time to learn, as reading the manual is NOT optional, but rewards you with many possibilities |
 | [Stoermelder][] | ❌ GPL-3.0-only | Many utilities that should have been built-in features of the rack, such as 8Face and µMap. |
@@ -26,13 +28,28 @@ We can mention non-compatible plugins here as a way to know when something is go
 
 # Artwork Licenses
 
-When * is used, it is meant as wildcard of all files, with potential exceptions mentioned afterwards.  
-When a license is uncertain, ??? is used.
+When * is used, it is meant as wildcard of all files, with potential exceptions mentioned afterwards.
 
 Note: The "final" version of Cardinal MUST NOT be released with unclear licenses!  
 So all uncertainties need to be resolved ASAP.
 
 | Filename | License | Additional notes |
 | - | - | - |
-| Befaco/components/*                     | CC-BY-NC-4.0     | |
-| Befaco/panels/*                         | Custom           | Copyright © [Befaco](https://www.befaco.org/), used and distributed with permission (TODO ask for it) |
+| Befaco/components/*                     | ✔️ CC-BY-NC-4.0     | |
+| Befaco/panels/*                         | ❌ Custom           | Copyright © [Befaco](https://www.befaco.org/), used and distributed with permission (TODO ask for it) |
+
+
+[Delexander]: https://github.com/Delexander/Volume1
+[FrozenWasteland]: https://github.com/almostEric/FrozenWasteland
+[Kautenja]: https://github.com/Kautenja/PotatoChips
+[ML_modules]: https://github.com/martin-lueders/ML_modules
+[MockbaModular]: https://github.com/MockbaTheBorg/MockbaModular
+[MSM]: https://github.com/netboy3/MSM-vcvrack-plugin
+[PdArray]: https://github.com/mgunyho/PdArray
+[PurrSoftware]: https://github.com/knchaffin/Meander
+[Skrylar]: https://github.com/Skrylar/skylights-vcv
+[Squinky Labs]: https://github.com/squinkylabs/SquinkyVCV
+[Starling Via]: https://github.com/starlingcode/Via-for-Rack
+[Stoermelder]: https://github.com/stoermelder/vcvrack-packone
+[Surge]: https://github.com/surge-synthesizer/surge-rack/
+[Voxglitch]: https://github.com/clone45/voxglitch
