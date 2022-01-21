@@ -14,6 +14,7 @@ Maybe at some point the authors change this, who knows.
 | Plugin | License | One good reason to include it |
 | - | - | -|
 | [Autinn][] | ✔️ GPL-3.0-or-later | The Bass module will be useful for all your acid needs. It's also dark background by default |
+| [Axioma][] | ✔️ GPL-3.0-or-later | Interesting modules and just released for v2 engine |
 | [Delexander][] | ❌ GPL-3.0-only | A very unique tool for FM |
 | [FrozenWasteland][] | ❌ GPL-3.0-only | Excellent LFOs, and fantastic tools for microtonal music | [Kautenja][] | ✔️ GPL3 or later | Exposes many classic soundchips to the modular workflow | 
 | [ML_modules][] | ✔️ BSD 3-clause | Many useful utilities. The trigger buffer is invaluable for live performance. |
@@ -40,7 +41,44 @@ So all uncertainties need to be resolved ASAP.
 | Befaco/components/*                     | ✔️ CC-BY-NC-4.0     | |
 | Befaco/panels/*                         | ❌ Custom           | Copyright © [Befaco](https://www.befaco.org/), used and distributed with permission (TODO ask for it) |
 
+# Unsorted
+
+Unsorted list of links yet to be fully checked license-wise
+
+- https://grough.github.io/lilac-loop-vcv/
+- https://github.com/Miserlou/RJModules/
+- https://github.com/8Mode/8Mode-VCV_Modules - BSD-3-Clause
+- https://github.com/algoritmarte/AlgoritmarteVCVPlugin - GPL-3.0-or-later
+- https://github.com/catronomix/catro-modulo - BSD-3-Clause
+- https://github.com/Coirt/Bark - BSD-4-Clause
+- https://github.com/freddyz/computerscare-vcv-modules - BSD-3-Clause
+- https://github.com/dBiz/dBiz - BSD-3-Clause
+- https://github.com/dhemery/DHE-Modules/ - MIT
+- https://github.com/hires/Dintree-Virtual - GPL-3.0-or-later
+- https://github.com/jensschulze/GoodSheperd - GPL-3.0-or-later
+- https://gitlab.com/hampton-harmonics/hampton-harmonics-modules - MIT
+- https://github.com/hdavid/VCVRack-Holon.ist - CC0-1.0
+- https://github.com/isabelgk/IggyLabsModules - GPL-3.0-or-later
+- https://github.com/kilpatrickaudio/Kilpatrick-Toolbox - GPL-3.0-or-later
+- https://github.com/janne808/kocmoc-rack-modules/ - GPL-3.0-or-later
+- https://github.com/LOGUNIVPM/LOGinstruments - BSD-3-Clause
+- https://github.com/martin-lueders/ML_modules - BSD-3-Clause
+- https://github.com/MockbaTheBorg/MockbaModular - MIT
+- https://github.com/cschol/modular80 - GPL-3.0-or-later
+- https://github.com/tomdasilva/Mojo - GPL-3.0-or-later
+- https://github.com/netboy3/MSM-vcvrack-plugin - MIT
+- https://github.com/ODDSound/MTS-ESP-VCVRack - 0BSD
+- https://github.com/RareBreeds/Orbits - GPL-3.0-or-later
+- https://github.com/terrytheplatypus/Plurm - GPL-3.0-or-later
+- https://github.com/knchaffin/Meander - GPL-3.0-or-later
+- https://github.com/sumpygump/quantal-audio - GPL-3.0-or-later
+- https://github.com/danieldavies99/sequel - GPL-3.0-or-later
+- https://github.com/aptrn/stocaudio-modules - GPL-3.0-or-later
+- https://gitlab.com/unlessgames/unless_modules - GPL-3.0-or-later
+- https://github.com/hemmer/rebel-tech-vcv (repo has been made private, will be cool once it goes live again)
+
 [Autinn]: https://github.com/NikolaiVChr/Autinn
+[Axioma]: https://github.com/kauewerner/Axioma
 [Delexander]: https://github.com/Delexander/Volume1
 [FrozenWasteland]: https://github.com/almostEric/FrozenWasteland
 [Kautenja]: https://github.com/Kautenja/PotatoChips
