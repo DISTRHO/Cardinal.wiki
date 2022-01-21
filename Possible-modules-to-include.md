@@ -32,7 +32,7 @@ When a license is uncertain, ??? is used.
 Note: The "final" version of Cardinal MUST NOT be released with unclear licenses!  
 So all uncertainties need to be resolved ASAP.
 
-| Name                                    | License       | Additional notes |
-|-----------------------------------------|------------------|------------------|
+| Filename | License | Additional notes |
+| - | - | - |
 | Befaco/components/*                     | CC-BY-NC-4.0     | |
 | Befaco/panels/*                         | Custom           | Copyright © [Befaco](https://www.befaco.org/), used and distributed with permission (TODO ask for it) |
