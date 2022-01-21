@@ -4,6 +4,7 @@ For adding new modules, some restrictions apply:
 3. licenses must use SPDX symbols when possible
 4. when a license is uncertain, use ???
 5. everything must be in alphabetical order
+6. once a plugin is checked and added to cardinal, it gets removed from the list
 
 # Code Licenses
 
