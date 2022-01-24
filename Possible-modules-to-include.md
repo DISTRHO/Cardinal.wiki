@@ -14,7 +14,6 @@ Maybe at some point the authors change this, who knows.
 
 | Plugin | License | One good reason to include it |
 | - | - | -|
-| [Autinn][] | ✔️ GPL-3.0-or-later | The Bass module will be useful for all your acid needs. It's also dark background by default |
 | [Axioma][] | ✔️ GPL-3.0-or-later | Interesting modules and just released for v2 engine |
 | [Delexander][] | ❌ GPL-3.0-only | A very unique tool for FM |
 | [FrozenWasteland][] | ❌ GPL-3.0-only | Excellent LFOs, and fantastic tools for microtonal music | [Kautenja][] | ✔️ GPL3 or later | Exposes many classic soundchips to the modular workflow | 
