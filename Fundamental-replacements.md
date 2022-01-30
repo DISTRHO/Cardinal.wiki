@@ -37,8 +37,7 @@ manual: https://vcvrack.com/Fundamental#WavetableLFO
 tags: LFO, Polyphonic
 
 # Delay
-description: 
-manual: https://vcvrack.com/Fundamental#Delay
+manual: https://vcvrack.com/Fundamental#Delay  
 tags: Delay
 
 # ADSR
