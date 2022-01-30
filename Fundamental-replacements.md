@@ -2,8 +2,6 @@ This page lists possible module replacements for Fundamental.
 In case using Fundamental is not an option, or someone for some reason does not want to use them (variation is always nice), this page is here for them.
 
 # VCO
-
-# VCO
 description: Voltage-controlled oscillator
 manual: https://vcvrack.com/Fundamental#VCO
 tags: VCO, Polyphonic
