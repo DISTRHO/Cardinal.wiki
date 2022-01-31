@@ -1,145 +1,145 @@
 This page lists possible module replacements for Fundamental.
 In case using Fundamental is not an option, or someone for some reason does not want to use them (variation is always nice), this page is here for them.
 
-#### VCO
+### VCO
 description: Voltage-controlled oscillator  
 manual: https://vcvrack.com/Fundamental#VCO  
 tags: VCO, Polyphonic
 
-#### Wavetable VCO
+### Wavetable VCO
 description: Voltage-controlled wavetable oscillator  
 manual: https://vcvrack.com/Fundamental#WavetableVCO  
 tags: VCO, Polyphonic
 
-#### VCF
+### VCF
 description: Voltage-controlled filter  
 manual: https://vcvrack.com/Fundamental#VCF  
 tags: VCF Polyphonic
 
-# VCA
+### VCA
 description: Voltage-controlled amplifier  
 manual: https://vcvrack.com/Fundamental#VCA  
 tags: VCA, Polyphonic
 
-# VCA-2
+### VCA-2
 description: 2-channel voltage-controlled amplifier  
 tags: VCA, Dual, Polyphonic  
 NOTE: hidden in Rack v2
 
-# LFO
+### LFO
 description: Low-frequency oscillator  
 manual: https://vcvrack.com/Fundamental#LFO  
 tags: LFO, Polyphonic
 
-# Wavetable LFO
+### Wavetable LFO
 description: Low-frequency wavetable oscillator  
 manual: https://vcvrack.com/Fundamental#WavetableLFO  
 tags: LFO, Polyphonic
 
-# Delay
+### Delay
 manual: https://vcvrack.com/Fundamental#Delay  
 tags: Delay
 
-# ADSR
+### ADSR
 description: Generates an envelope with Attack/Decay/Sustain/Release  
 manual: https://vcvrack.com/Fundamental#ADSR  
 tags: Envelope Generator, Polyphonic
 
-# Mix
+### Mix
 description: Mixes 6 signals  
 manual: https://vcvrack.com/Fundamental#Mix  
 tags: Mixer, Polyphonic
 
-# VCA Mix
+### VCA Mix
 description: Mixes 4 signals with built-in VCAs  
 manual: https://vcvrack.com/Fundamental#VCMixer  
 tags: Mixer, VCA, Polyphonic
 
-# 8vert
+### 8vert
 description: Attenuverts 8 signals or creates constant voltages  
 manual: https://vcvrack.com/Fundamental#8vert  
 tags: Attenuator, Polyphonic
 
-# Unity
+### Unity
 description: Mixes or averages signals with unity gain  
 tags: Mixer, Utility, Dual  
 NOTE: hidden in Rack v2
 
-# Mutes
+### Mutes
 description: Toggles up to 10 signals  
 manual: https://vcvrack.com/Fundamental#Mutes  
 tags: Switch, Polyphonic
 
-# Pulses
+### Pulses
 description: Generates up to 10 trigger and gate signals  
 manual: https://vcvrack.com/Fundamental#Pulses  
 tags: Switch
 
-# Scope
+### Scope
 description: Inspect waveforms with an oscilloscope  
 manual: https://vcvrack.com/Fundamental#Scope  
 tags: Visual, Polyphonic
 
-# SEQ 3
+### SEQ 3
 description: 3-channel 8-step sequencer also with gate outputs  
 manual: https://vcvrack.com/Fundamental#SEQ3  
 tags: Sequencer
 
-# Sequential Switch 1 to 4
+### Sequential Switch 1 to 4
 description: Routes 1 input to one of 4 outputs  
 manual: https://vcvrack.com/Fundamental#SequentialSwitch  
 tags: Utility, Polyphonic
 
-# Sequential Switch 4 to 1
+### Sequential Switch 4 to 1
 description: Routes one of 4 inputs to 1 output  
 manual: https://vcvrack.com/Fundamental#SequentialSwitch  
 tags: Utility, Polyphonic
 
-# Octave
+### Octave
 description: Shifts 1V/oct pitch CV by octaves  
 manual: https://vcvrack.com/Fundamental#Octave  
 tags: Utility, Polyphonic
 
-# Quantizer
+### Quantizer
 description: 12-note quantizer and scale selector  
 manual: https://vcvrack.com/Fundamental#Quantizer  
 tags: Quantizer, Polyphonic
 
-# Split
+### Split
 description: Splits a polyphonic cable into multiple monophonic cables  
 manual: https://vcvrack.com/Fundamental#Split  
 tags: Polyphonic, Utility
 
 Can be directly replaced with [Aria's Splort](https://aria.dog/modules/splitmerge/)
 
-# Merge
+### Merge
 description: Combines multiple monophonic cables into a polyphonic cable  
 manual: https://vcvrack.com/Fundamental#Split  
 tags: Polyphonic, Utility
 
 Can be directly replaced with [Aria's Smerge](https://aria.dog/modules/splitmerge/)
 
-# Sum
+### Sum
 description: Sums all channels of a polyphonic cable  
 manual: https://vcvrack.com/Fundamental#Sum  
 tags: Polyphonic, Utility
 
-# Viz
+### Viz
 description: Visualizes all channels of a polyphonic cable  
 manual: https://vcvrack.com/Fundamental#Viz  
 tags: Polyphonic, Visual
 
-# Mid/Side
+### Mid/Side
 description: Encodes/decodes between mid/side and left/right stereo signals  
 manual: https://vcvrack.com/Fundamental#MidSide  
 tags: Utility, Polyphonic
 
-# Noise
+### Noise
 description: Multicolored noise generator  
 manual: https://vcvrack.com/Fundamental#Noise  
 tags: Noise
 
-# Random
+### Random
 description: Random CV generator  
 manual: https://vcvrack.com/Fundamental#Random  
 tags: Random, Sample and hold
