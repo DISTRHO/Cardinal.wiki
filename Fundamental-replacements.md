@@ -1,6 +1,25 @@
 This page lists possible module replacements for Fundamental.
 In case using Fundamental is not an option, or someone for some reason does not want to use them (variation is always nice), this page is here for them.
 
+### Split
+description: Splits a polyphonic cable into multiple monophonic cables  
+manual: https://vcvrack.com/Fundamental#Split  
+tags: Polyphonic, Utility
+
+Can be directly replaced with [Aria's Splort](https://aria.dog/modules/splitmerge/)
+
+### Merge
+description: Combines multiple monophonic cables into a polyphonic cable  
+manual: https://vcvrack.com/Fundamental#Split  
+tags: Polyphonic, Utility
+
+Can be directly replaced with [Aria's Smerge](https://aria.dog/modules/splitmerge/)
+
+## TODO
+
+This section includes modules for which there is no direct replacement yet.  
+Either because it does not exist, or not been included in Cardinal, or has simply not been mentioned yet.
+
 ### VCO
 description: Voltage-controlled oscillator  
 manual: https://vcvrack.com/Fundamental#VCO  
@@ -104,20 +123,6 @@ tags: Utility, Polyphonic
 description: 12-note quantizer and scale selector  
 manual: https://vcvrack.com/Fundamental#Quantizer  
 tags: Quantizer, Polyphonic
-
-### Split
-description: Splits a polyphonic cable into multiple monophonic cables  
-manual: https://vcvrack.com/Fundamental#Split  
-tags: Polyphonic, Utility
-
-Can be directly replaced with [Aria's Splort](https://aria.dog/modules/splitmerge/)
-
-### Merge
-description: Combines multiple monophonic cables into a polyphonic cable  
-manual: https://vcvrack.com/Fundamental#Split  
-tags: Polyphonic, Utility
-
-Can be directly replaced with [Aria's Smerge](https://aria.dog/modules/splitmerge/)
 
 ### Sum
 description: Sums all channels of a polyphonic cable  
