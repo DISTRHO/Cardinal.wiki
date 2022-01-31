@@ -110,10 +110,14 @@ description: Splits a polyphonic cable into multiple monophonic cables
 manual: https://vcvrack.com/Fundamental#Split  
 tags: Polyphonic, Utility
 
+Can be directly replaced with [Aria's Splort](https://aria.dog/modules/splitmerge/)
+
 # Merge
 description: Combines multiple monophonic cables into a polyphonic cable  
 manual: https://vcvrack.com/Fundamental#Split  
 tags: Polyphonic, Utility
+
+Can be directly replaced with [Aria's Smerge](https://aria.dog/modules/splitmerge/)
 
 # Sum
 description: Sums all channels of a polyphonic cable  
