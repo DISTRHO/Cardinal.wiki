@@ -14,20 +14,22 @@ Maybe at some point the authors change this, who knows.
 
 | Plugin | License | One good reason to include it |
 | - | - | -|
-| [Axioma][] | ✔️ GPL-3.0-or-later | Interesting modules and just released for v2 engine |
-| [Delexander][] | ❌ GPL-3.0-only | A very unique tool for FM |
-| [FrozenWasteland][] | ❌ GPL-3.0-only | Excellent LFOs, and fantastic tools for microtonal music | [Kautenja][] | ✔️ GPL3 or later | Exposes many classic soundchips to the modular workflow | 
-| [ML_modules][] | ✔️ BSD 3-clause | Many useful utilities. The trigger buffer is invaluable for live performance. |
-| [MockbaModular][] | ✔️ MIT | Lots of good oscillators |
-| [MSM][] | ✔️ MIT | Treasure is an amazing oscillator full of surprises | 
-| [PdArray][] | ✔️ MIT | While it has infinite uses, nothing beats the fun of drawing your own waveform. |
-| [PurrSoftware][] | ✔️ GPL-3.0-or-later | Meander is a unique tool, letting you improvise with a strong harmonic structure. Its spartan aesthetics conceal incredidble power. [Disclosure: we have infrequent friendly e-mail conversations with Ken] |
-| [Skrylar][] | ??? | A great turing machine (in the eurorack sense) with all of its expanders - a cornerstone of my own patching technique. |
-| [Squinky Labs][] | ❌ GPL-3.0-only | Some of the best open-source oscillators and filters |
-| [Starling Via][] | ✔️ MIT | Incredibly deep modules that sadly too few took the time to learn, as reading the manual is NOT optional, but rewards you with many possibilities |
-| [Stoermelder][] | ❌ GPL-3.0-only | Many utilities that should have been built-in features of the rack, such as 8Face and µMap. |
-| [Surge][] | ✔️ GPL-3.0-or-later | It's Surge! It needs no introduction!! It's so good. | 
-| [Voxglitch][] | ✔️ BSD 3-clause | A lot of instant satisfaction sample mangling tools | 
+| [AS][]              | ❌ ???              | Artwork license issues, might go proprietary, does not allow use outside VCVRack |
+| [Axioma][]          | ✔️ GPL-3.0-or-later | Interesting modules and just released for v2 engine |
+| [Befaco][]          | ❌ GPL-3.0-or-later | Custom artwork license, needs permission request |
+| [Delexander][]      | ❌ GPL-3.0-only     | A very unique tool for FM |
+| [FrozenWasteland][] | ❌ GPL-3.0-only     | Excellent LFOs, and fantastic tools for microtonal music | [Kautenja][] | ✔️ GPL3 or later | Exposes many classic soundchips to the modular workflow | 
+| [ML_modules][]      | ✔️ BSD 3-clause     | Many useful utilities. The trigger buffer is invaluable for live performance. |
+| [MockbaModular][]   | ✔️ MIT              | Lots of good oscillators |
+| [MSM][]             | ✔️ MIT              | Treasure is an amazing oscillator full of surprises | 
+| [PdArray][]         | ✔️ MIT              | While it has infinite uses, nothing beats the fun of drawing your own waveform. |
+| [PurrSoftware][]    | ✔️ GPL-3.0-or-later | Meander is a unique tool, letting you improvise with a strong harmonic structure. Its spartan aesthetics conceal incredidble power. [Disclosure: we have infrequent friendly e-mail conversations with Ken] |
+| [Skrylar][]         | ❌ ???              | A great turing machine (in the eurorack sense) with all of its expanders - a cornerstone of my own patching technique. |
+| [Squinky Labs][]    | ❌ GPL-3.0-only     | Some of the best open-source oscillators and filters |
+| [Starling Via][]    | ✔️ MIT              | Incredibly deep modules that sadly too few took the time to learn, as reading the manual is NOT optional, but rewards you with many possibilities |
+| [Stoermelder][]     | ❌ GPL-3.0-only     | Many utilities that should have been built-in features of the rack, such as 8Face and µMap. |
+| [Surge][]           | ✔️ GPL-3.0-or-later | It's Surge! It needs no introduction!! It's so good. | 
+| [Voxglitch][]       | ✔️ BSD 3-clause      | A lot of instant satisfaction sample mangling tools | 
 
 # Artwork Licenses
 
@@ -38,6 +40,9 @@ So all uncertainties need to be resolved ASAP.
 
 | Filename | License | Additional notes |
 | - | - | - |
+| AS/*                                    | ❌ Custom           | Copyright 2017, derivative works may not use the AS logo or panel graphics including custom component graphics (knobs, switches, screws, caps, etc.). Redistribution rights requested at [AS#60](https://github.com/AScustomWorks/AS/issues/60) |
+| AS/saxmono.ttf                          | ❌ Custom           | You may download this font, circulate it und use it freely. You may not alter, rename, change copyrights or modify this font in any way. |
+| AS/Segment7Standard.ttf                 | ✔️ OFL-1.1-RFN      | |
 | Befaco/components/*                     | ✔️ CC-BY-NC-4.0     | |
 | Befaco/panels/*                         | ❌ Custom           | Copyright © [Befaco](https://www.befaco.org/), used and distributed with permission (TODO ask for it) |
 
