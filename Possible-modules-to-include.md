@@ -83,7 +83,9 @@ Unsorted list of links yet to be fully checked license-wise
 - https://github.com/hemmer/rebel-tech-vcv (repo has been made private, will be cool once it goes live again)
 
 [Autinn]: https://github.com/NikolaiVChr/Autinn
+[AS]: https://github.com/AScustomWorks/AS
 [Axioma]: https://github.com/kauewerner/Axioma
+[Befaco]: https://github.com/VCVRack/Befaco
 [Delexander]: https://github.com/Delexander/Volume1
 [FrozenWasteland]: https://github.com/almostEric/FrozenWasteland
 [Kautenja]: https://github.com/Kautenja/PotatoChips
