@@ -9,6 +9,6 @@ Please do not use this wiki for persistent data, for example:
 - Overview / description
 - Tutorials
 
-The idea here is that GitHub wiki should serve as a quick tool for developers and interested users to contribute to the project indirectly.  
+The idea here is that GitHub wiki should serve as a quick tool for developers and interested users to contribute to the project indirectly.
 Anything that applies to Cardinal as final product, say user-facing documentation, should be in the source code `docs/` folder instead.  
 This allows us to re-host without losing content, in case DISTRHO/Cardinal one day leaves GitHub.
