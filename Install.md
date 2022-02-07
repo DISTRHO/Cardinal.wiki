@@ -3,7 +3,7 @@ If you rather build Cardinal from source, please follow [this document](https://
 
 # Official builds
 
-Cardinal releases push official builds for Linux, macOS and Windows.  
+Cardinal releases have official builds for Linux, macOS and Windows.  
 You can find these under https://github.com/DISTRHO/Cardinal/releases.  
 
 ## Nightly builds
