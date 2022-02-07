@@ -41,7 +41,7 @@ So all uncertainties need to be resolved ASAP.
 | Filename | License | Additional notes |
 | - | - | - |
 | AS/*                                    | ❌ Custom           | Copyright 2017, derivative works may not use the AS logo or panel graphics including custom component graphics (knobs, switches, screws, caps, etc.). Redistribution rights requested at [AS#60](https://github.com/AScustomWorks/AS/issues/60) |
-| AS/saxmono.ttf                          | ❌ Custom           | You may download this font, circulate it und use it freely. You may not alter, rename, change copyrights or modify this font in any way. |
+| AS/saxmono.ttf                          | ❌ Custom           | You may download this font, circulate it and use it freely. You may not alter, rename, change copyrights or modify this font in any way. |
 | AS/Segment7Standard.ttf                 | ✔️ OFL-1.1-RFN      | |
 | Befaco/components/*                     | ✔️ CC-BY-NC-4.0     | |
 | Befaco/panels/*                         | ❌ Custom           | Copyright © [Befaco](https://www.befaco.org/), permission to use has been requested but not yet received |
