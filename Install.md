@@ -6,6 +6,8 @@ If you rather build Cardinal from source, please follow [this document](https://
 Cardinal releases have official builds for Linux, macOS and Windows.  
 You can find these under https://github.com/DISTRHO/Cardinal/releases.  
 
+NOTE: at the time of writing, there are no official Cardinal releases yet.
+
 ## Nightly builds
 
 You can find builds for pretty much any recent Cardinal commit at https://github.com/DISTRHO/Cardinal/actions/workflows/build.yml  
