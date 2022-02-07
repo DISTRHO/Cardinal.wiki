@@ -61,6 +61,8 @@ Patches are welcome for fixing system-specific bugs, as long as they do not brea
 
 ## ArchLinux
 
+Available in AUR as [cardinal-git](https://aur.archlinux.org/packages/cardinal-git/).
+
 ## FreeBSD
 
 Available as [FreeBSD port](https://cgit.freebsd.org/ports/tree/audio/cardinal), simply run `pkg install cardinal` to install it.
