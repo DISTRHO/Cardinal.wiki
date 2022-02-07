@@ -19,8 +19,11 @@ A GitHub account is required in order to download these builds.
 # Unofficial builds
 
 Alternatively you can find Cardinal packaged in a few software repositories.  
-These do always not come from Cardinal developers directly, but are still somewhat supported.
+These do always not come from Cardinal developers directly, but are still somewhat supported.  
+Patches are welcome for fixing system-specific bugs, as long as they do not break compatibility with everything else.
 
 ## ArchLinux
 
 ## FreeBSD
+
+Available as [FreeBSD port](https://cgit.freebsd.org/ports/tree/audio/cardinal), simply run `pkg install cardinal` to install it.
