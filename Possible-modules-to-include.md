@@ -72,7 +72,6 @@ Unsorted list of links yet to be fully checked license-wise
 - https://github.com/cschol/modular80 - GPL-3.0-or-later
 - https://github.com/tomdasilva/Mojo - GPL-3.0-or-later
 - https://github.com/netboy3/MSM-vcvrack-plugin - MIT
-- https://github.com/nysthi/nysthi - ???
 - https://github.com/ODDSound/MTS-ESP-VCVRack - 0BSD
 - https://github.com/RareBreeds/Orbits - GPL-3.0-or-later
 - https://github.com/terrytheplatypus/Plurm - GPL-3.0-or-later
