@@ -92,6 +92,7 @@ Unsorted list of links yet to be fully checked license-wise
 [ML_modules]: https://github.com/martin-lueders/ML_modules
 [MockbaModular]: https://github.com/MockbaTheBorg/MockbaModular
 [MSM]: https://github.com/netboy3/MSM-vcvrack-plugin
+[NYSTHI]: https://github.com/nysthi/nysthi
 [PdArray]: https://github.com/mgunyho/PdArray
 [PurrSoftware]: https://github.com/knchaffin/Meander
 [Skrylar]: https://github.com/Skrylar/skylights-vcv
