@@ -54,6 +54,7 @@ Unsorted list of links yet to be fully checked license-wise
 | [LilacLoop][] | GPL-3.0-or-later | |
 | [RJModules][] | MIT | |
 | [8Mode][] | BSD-3-Clause | |
+| [Aaron Static][] | MIT | |
 | [AlgoritmArte][] | GPL-3.0-or-later | |
 | [CatroModulo][] | BSD-3-Clause | |
 | [Bark][] | BSD-4-Clause | |
@@ -107,6 +108,7 @@ Unsorted list of links yet to be fully checked license-wise
 [LilacLoop]: https://github.com/grough/lilac-loop-vcv
 [RJModules]: https://github.com/Miserlou/RJModules/
 [8Mode]: https://github.com/8Mode/8Mode-VCV_Modules
+[Aaron Static]: https://github.com/aaronstatic/AaronStatic_modules
 [AlgoritmArte]: https://github.com/algoritmarte/AlgoritmarteVCVPlugin
 [CatroModulo]: https://github.com/catronomix/catro-modulo
 [Bark]: https://github.com/Coirt/Bark
