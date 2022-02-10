@@ -20,6 +20,7 @@ Maybe at some point the authors change this, who knows.
 | [Befaco][]          | ✔️ GPL-3.0-or-later | An essential set, specially the kick synth |
 | [Delexander][]      | ❌ GPL-3.0-only     | A very unique tool for FM |
 | [FrozenWasteland][] | ❌ GPL-3.0-only     | Excellent LFOs, and fantastic tools for microtonal music | [Kautenja][] | ✔️ GPL3 or later | Exposes many classic soundchips to the modular workflow |
+| [Fundamental][]     | ✔️ GPL-3.0-or-later | We all know this one :) |
 | [ML_modules][]      | ✔️ BSD 3-clause     | Many useful utilities. The trigger buffer is invaluable for live performance. |
 | [MockbaModular][]   | ✔️ MIT              | Lots of good oscillators |
 | [MSM][]             | ✔️ MIT              | Treasure is an amazing oscillator full of surprises |
@@ -43,10 +44,11 @@ So all uncertainties need to be resolved ASAP.
 | - | - | - |
 | AS/*                                    | ❌ Custom           | Copyright 2017, derivative works may not use the AS logo or panel graphics including custom component graphics (knobs, switches, screws, caps, etc.). Redistribution rights requested at [AS#60](https://github.com/AScustomWorks/AS/issues/60) |
 | AS/saxmono.ttf                          | ❌ Custom           | You may download this font, circulate it and use it freely. You may not alter, rename, change copyrights or modify this font in any way. |
-| AS/Segment7Standard.ttf                 | ✔️ OFL-1.1-RFN      | |
-| Atelier/*                               | ❌ Custom           | Copyright © Pyer 2020, permission to use has been requested but not yet received |
-| Befaco/components/*                     | ✔️ CC-BY-NC-4.0     | |
-| Befaco/panels/*                         | ❌ Custom           | Copyright © [Befaco](https://www.befaco.org/), permission to use has been requested but not yet received |
+| AS/Segment7Standard.ttf | ✔️ OFL-1.1-RFN      | |
+| Atelier/*               | ❌ Custom           | Copyright © Pyer 2020, permission to use has been requested but not yet received |
+| Befaco/components/*     | ✔️ CC-BY-NC-4.0     | |
+| Befaco/panels/*         | ❌ Custom           | Copyright © [Befaco](https://www.befaco.org/), permission to use has been requested but not yet received |
+| Fundamental/*           | ❌ CC-BY-NC-ND-4.0  | CC-ND without permission for runtime dark mode, panels need to be redone |
 
 # Unsorted
 
