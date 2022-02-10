@@ -37,9 +37,6 @@ Maybe at some point the authors change this, who knows.
 
 When * is used, it is meant as wildcard of all files, with potential exceptions mentioned afterwards.
 
-Note: The "final" version of Cardinal MUST NOT be released with unclear licenses!
-So all uncertainties need to be resolved ASAP.
-
 | Filename | License | Additional notes |
 | - | - | - |
 | AS/*                                    | ❌ Custom           | Copyright 2017, derivative works may not use the AS logo or panel graphics including custom component graphics (knobs, switches, screws, caps, etc.). Redistribution rights requested at [AS#60](https://github.com/AScustomWorks/AS/issues/60) |
