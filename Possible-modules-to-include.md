@@ -96,6 +96,7 @@ Unsorted list of links yet to be fully checked license-wise
 [Befaco]: https://github.com/VCVRack/Befaco
 [Delexander]: https://github.com/Delexander/Volume1
 [FrozenWasteland]: https://github.com/almostEric/FrozenWasteland
+[Fundamental]: https://github.com/VCVRack/Fundamental
 [Kautenja]: https://github.com/Kautenja/PotatoChips
 [ML_modules]: https://github.com/martin-lueders/ML_modules
 [MockbaModular]: https://github.com/MockbaTheBorg/MockbaModular
@@ -109,12 +110,10 @@ Unsorted list of links yet to be fully checked license-wise
 [Surge]: https://github.com/surge-synthesizer/surge-rack/
 [Voxglitch]: https://github.com/clone45/voxglitch
 
-[Atelier]: https://github.com/Xenakios/Atelier
-[LilacLoop]: https://github.com/grough/lilac-loop-vcv
-[RJModules]: https://github.com/Miserlou/RJModules/
 [8Mode]: https://github.com/8Mode/8Mode-VCV_Modules
 [Aaron Static]: https://github.com/aaronstatic/AaronStatic_modules
 [AlgoritmArte]: https://github.com/algoritmarte/AlgoritmarteVCVPlugin
+[Atelier]: https://github.com/Xenakios/Atelier
 [CatroModulo]: https://github.com/catronomix/catro-modulo
 [Bark]: https://github.com/Coirt/Bark
 [computerscare]: https://github.com/freddyz/computerscare-vcv-modules
@@ -127,6 +126,7 @@ Unsorted list of links yet to be fully checked license-wise
 [iggy.labs]: https://github.com/isabelgk/IggyLabsModules
 [Kilpatrick-Toolbox]: https://github.com/kilpatrickaudio/Kilpatrick-Toolbox
 [kocmoc]: https://github.com/janne808/kocmoc-rack-modules/
+[LilacLoop]: https://github.com/grough/lilac-loop-vcv
 [LOGinstruments]: https://github.com/LOGUNIVPM/LOGinstruments
 [ML Modules]: https://github.com/martin-lueders/ML_modules
 [MockbaModular]: https://github.com/MockbaTheBorg/MockbaModular
@@ -138,6 +138,7 @@ Unsorted list of links yet to be fully checked license-wise
 [Plurm]: https://github.com/terrytheplatypus/Plurm
 [PS-PurrSoftware]: https://github.com/knchaffin/Meander
 [QuantalAudio]: https://github.com/sumpygump/quantal-audio
+[RJModules]: https://github.com/Miserlou/RJModules/
 [Sequel Sequencers]: https://github.com/danieldavies99/sequel
 [stocaudio]: https://github.com/aptrn/stocaudio-modules
 [unless modules]: https://gitlab.com/unlessgames/unless_modules
