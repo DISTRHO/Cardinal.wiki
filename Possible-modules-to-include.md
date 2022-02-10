@@ -15,6 +15,7 @@ Maybe at some point the authors change this, who knows.
 | Plugin | License | One good reason to include it |
 | - | - | -|
 | [AS][]              | ❌ ???              | Artwork license issues, might go proprietary, does not allow use outside VCVRack |
+| [Atelier][]         | ✔️ GPL-3.0-or-later | Highly requested, great sounding module. A fork of Plaits/Macro Oscillator |
 | [Axioma][]          | ✔️ GPL-3.0-or-later | Interesting modules and just released for v2 engine |
 | [Befaco][]          | ✔️ GPL-3.0-or-later | An essential set, specially the kick synth |
 | [Delexander][]      | ❌ GPL-3.0-only     | A very unique tool for FM |
@@ -43,6 +44,7 @@ So all uncertainties need to be resolved ASAP.
 | AS/*                                    | ❌ Custom           | Copyright 2017, derivative works may not use the AS logo or panel graphics including custom component graphics (knobs, switches, screws, caps, etc.). Redistribution rights requested at [AS#60](https://github.com/AScustomWorks/AS/issues/60) |
 | AS/saxmono.ttf                          | ❌ Custom           | You may download this font, circulate it and use it freely. You may not alter, rename, change copyrights or modify this font in any way. |
 | AS/Segment7Standard.ttf                 | ✔️ OFL-1.1-RFN      | |
+| Atelier/*                               | ❌ Custom           | Copyright © Pyer 2020, permission to use has been requested but not yet received |
 | Befaco/components/*                     | ✔️ CC-BY-NC-4.0     | |
 | Befaco/panels/*                         | ❌ Custom           | Copyright © [Befaco](https://www.befaco.org/), permission to use has been requested but not yet received |
 
@@ -105,6 +107,7 @@ Unsorted list of links yet to be fully checked license-wise
 [Surge]: https://github.com/surge-synthesizer/surge-rack/
 [Voxglitch]: https://github.com/clone45/voxglitch
 
+[Atelier]: https://github.com/Xenakios/Atelier
 [LilacLoop]: https://github.com/grough/lilac-loop-vcv
 [RJModules]: https://github.com/Miserlou/RJModules/
 [8Mode]: https://github.com/8Mode/8Mode-VCV_Modules
