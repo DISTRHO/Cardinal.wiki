@@ -8,8 +8,8 @@ For adding new modules, some restrictions apply:
 
 # Code Licenses
 
-First, let's filter by code license.
-We can mention non-compatible plugins here as a way to know when something is good but incompatible.
+First, let's filter by code license.  
+We can mention non-compatible plugins here as a way to know when something is good but incompatible.  
 Maybe at some point the authors change this, who knows.
 
 | Plugin | License | One good reason to include it |
