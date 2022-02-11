@@ -70,13 +70,14 @@ Unsorted list of links yet to be fully checked license-wise
 | [Kilpatrick-Toolbox][] | GPL-3.0-or-later | |
 | [kocmoc][] | GPL-3.0-or-later | |
 | [LOGinstruments][] | BSD-3-Clause | |
-| [ML Modules][] | BSD-3-Clause | | https://github.com/martin-lueders/ML_modules
+| [ML Modules][] | BSD-3-Clause | |
 | [MockbaModular][] | MIT | |
 | [modular80][] | GPL-3.0-or-later | |
 | [Mojo][] | GPL-3.0-or-later | |
 | [MSM][] | MIT | |
 | [ODDSound MTS-ESP][] | 0BSD | |
 | [Orbits][] | GPL-3.0-or-later | |
+| [Path Set][] | GPL-3.0-or-later | random vclfo, tape delay, delayed shift register |
 | [Plurm][] | GPL-3.0-or-later | |
 | [PS-PurrSoftware][] | GPL-3.0-or-later | |
 | [QuantalAudio][] | GPL-3.0-or-later | |
@@ -132,6 +133,7 @@ Unsorted list of links yet to be fully checked license-wise
 [MSM]: https://github.com/netboy3/MSM-vcvrack-plugin
 [ODDSound MTS-ESP]: https://github.com/ODDSound/MTS-ESP-VCVRack
 [Orbits]: https://github.com/RareBreeds/Orbits
+[Path Set]: https://github.com/patheros/PathSetModules
 [Plurm]: https://github.com/terrytheplatypus/Plurm
 [PS-PurrSoftware]: https://github.com/knchaffin/Meander
 [QuantalAudio]: https://github.com/sumpygump/quantal-audio
