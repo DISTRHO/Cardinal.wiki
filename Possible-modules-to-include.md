@@ -21,7 +21,7 @@ Maybe at some point the authors change this, who knows.
 | [Delexander][]      | ❌ GPL-3.0-only     | A very unique tool for FM |
 | [FrozenWasteland][] | ❌ GPL-3.0-only     | Excellent LFOs, and fantastic tools for microtonal music | [Kautenja][] | ✔️ GPL3 or later | Exposes many classic soundchips to the modular workflow |
 | [Fundamental][]     | ✔️ GPL-3.0-or-later | We all know this one :) |
-| [ML_modules][]      | ✔️ BSD 3-clause     | Many useful utilities. The trigger buffer is invaluable for live performance. |
+| [ML_modules][]      | ✔️ BSD 3-clause     | Many useful utilities. The trigger buffer is invaluable for live performance. Also recommended by Paul Davis |
 | [MockbaModular][]   | ✔️ MIT              | Lots of good oscillators |
 | [MSM][]             | ✔️ MIT              | Treasure is an amazing oscillator full of surprises |
 | [PdArray][]         | ✔️ MIT              | While it has infinite uses, nothing beats the fun of drawing your own waveform. |
@@ -71,7 +71,7 @@ Unsorted list of links yet to be fully checked license-wise
 | [kocmoc][] | GPL-3.0-or-later | |
 | [LOGinstruments][] | BSD-3-Clause | |
 | [ML Modules][] | BSD-3-Clause | |
-| [MockbaModular][] | MIT | |
+| [MockbaModular][] | MIT | Recommended by Paul Davis |
 | [modular80][] | GPL-3.0-or-later | |
 | [Mojo][] | GPL-3.0-or-later | |
 | [MSM][] | MIT | |
