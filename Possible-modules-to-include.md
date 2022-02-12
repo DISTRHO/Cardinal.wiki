@@ -22,7 +22,7 @@ Maybe at some point the authors change this, who knows.
 | [FrozenWasteland][] | ❌ GPL-3.0-only     | Excellent LFOs, and fantastic tools for microtonal music | [Kautenja][] | ✔️ GPL3 or later | Exposes many classic soundchips to the modular workflow |
 | [Fundamental][]     | ✔️ GPL-3.0-or-later | We all know this one :) |
 | [ML_modules][]      | ✔️ BSD 3-clause     | Many useful utilities. The trigger buffer is invaluable for live performance. Also recommended by Paul Davis |
-| [MockbaModular][]   | ✔️ MIT              | Lots of good oscillators |
+| [MockbaModular][]   | ✔️ MIT              | Lots of good oscillators, also recommended by Paul Davis |
 | [MSM][]             | ✔️ MIT              | Treasure is an amazing oscillator full of surprises |
 | [PdArray][]         | ✔️ MIT              | While it has infinite uses, nothing beats the fun of drawing your own waveform. |
 | [PurrSoftware][]    | ✔️ GPL-3.0-or-later | Meander is a unique tool, letting you improvise with a strong harmonic structure. Its spartan aesthetics conceal incredidble power. [Disclosure: we have infrequent friendly e-mail conversations with Ken] |
@@ -71,7 +71,6 @@ Unsorted list of links yet to be fully checked license-wise
 | [kocmoc][] | GPL-3.0-or-later | |
 | [LOGinstruments][] | BSD-3-Clause | |
 | [ML Modules][] | BSD-3-Clause | |
-| [MockbaModular][] | MIT | Recommended by Paul Davis |
 | [modular80][] | GPL-3.0-or-later | |
 | [Mojo][] | GPL-3.0-or-later | |
 | [MSM][] | MIT | |
@@ -127,7 +126,6 @@ Unsorted list of links yet to be fully checked license-wise
 [LilacLoop]: https://github.com/grough/lilac-loop-vcv
 [LOGinstruments]: https://github.com/LOGUNIVPM/LOGinstruments
 [ML Modules]: https://github.com/martin-lueders/ML_modules
-[MockbaModular]: https://github.com/MockbaTheBorg/MockbaModular
 [modular80]: https://github.com/cschol/modular80
 [Mojo]: https://github.com/tomdasilva/Mojo
 [MSM]: https://github.com/netboy3/MSM-vcvrack-plugin
