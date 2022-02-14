@@ -67,3 +67,8 @@ Available in AUR as [cardinal-git](https://aur.archlinux.org/packages/cardinal-g
 ## FreeBSD
 
 Available as [FreeBSD port](https://cgit.freebsd.org/ports/tree/audio/cardinal), simply run `pkg install cardinal` to install it.
+
+## KXStudio
+
+Available as `cardinal` (standalone), `cardinal-lv2`, `cardinal-vst2` and `cardinal-vst3` packages.  
+Individual deb files can be downloaded from [kx.studio/Repositories:Plugins](https://kx.studio/Repositories:Plugins) as usual.
