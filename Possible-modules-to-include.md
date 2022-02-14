@@ -55,6 +55,7 @@ Maybe at some point the authors change this, who knows.
 | [RJModules][]              | ✔️ MIT              | "complete" system of quirky experimental modules and utilities |
 | [Sequel Sequencers][]      | ✔️ GPL-3.0-or-later |  3 row 8 or 16 step sequencer |
 | [Skrylar][]                | ❌ ???              | A great turing machine (in the eurorack sense) with all of its expanders - a cornerstone of my own patching technique. |
+| [SLM][]                    | ✔️ GPL-3.0-or-later | Seems like a nice modulation/morphing tool, might need work to port to v2 |
 | [Squinky Labs][]           | ❌ GPL-3.0-only     | Some of the best open-source oscillators and filters |
 | [Starling Via][]           | ✔️ MIT              | Incredibly deep modules that sadly too few took the time to learn, as reading the manual is NOT optional, but rewards you with many possibilities |
 | [Stoermelder][]            | ❌ GPL-3.0-only     | Many utilities that should have been built-in features of the rack, such as 8Face and µMap. |
@@ -118,6 +119,7 @@ When * is used, it is meant as wildcard of all files, with potential exceptions 
 [QuantalAudio]: https://github.com/sumpygump/quantal-audio
 [RJModules]: https://github.com/Miserlou/RJModules/
 [Sequel Sequencers]: https://github.com/danieldavies99/sequel
+[SLM]: https://github.com/salvolm84/SLM-vcv-rack
 [Skrylar]: https://github.com/Skrylar/skylights-vcv
 [Starling Via]: https://github.com/starlingcode/Via-for-Rack
 [Squinky Labs]: https://github.com/squinkylabs/SquinkyVCV
