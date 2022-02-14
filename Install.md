@@ -8,7 +8,8 @@ If you rather build Cardinal from source, please follow [this document](https://
 Cardinal releases have official builds for Linux, macOS and Windows.  
 You can find these under https://github.com/DISTRHO/Cardinal/releases.  
 
-NOTE: at the time of writing, there are no official Cardinal releases yet.
+There are builds for Linux, macOS and Windows.  
+Linux with various architectures (armhf, arm64, i686 and x86_64), macOS with universal builds (arm64 and intel) and Windows 32 and 64bit.
 
 ### Nightly builds
 
