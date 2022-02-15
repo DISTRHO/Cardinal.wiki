@@ -35,6 +35,7 @@ Maybe at some point the authors change this, who knows.
 | [hemmer/rebel-tech][]      |    ???              | (repo has been made private, will be cool once it goes live again) |
 | [Holonic Systems][]        | ✔️ CC0-1.0          | ❌ Connects to Holon.ist iOS app and communicates over OSC. Not particularly useful for Cardinal |
 | [iggy.labs][]              | ✔️ GPL-3.0-or-later | Poly wavetable osc, selector and cellular automata sequencer |
+| [JA][]                     | ✔️ GPL-3.0-or-later | Large collection of very small (2HP) utility modules |
 | [Kautenja][]               | ✔️ GPL3 or later    | Exposes many classic soundchips to the modular workflow |
 | [Kilpatrick-Toolbox][]     | ✔️ GPL-3.0-or-later | ❌ Midi utilities and Quadraphonic decoders. Not particularly useful for Cardinal |
 | [kocmoc][]                 | ✔️ GPL-3.0-or-later | Effects and polyphonic filters|
@@ -100,6 +101,7 @@ When * is used, it is meant as wildcard of all files, with potential exceptions 
 [hemmer/rebel-tech]: https://github.com/hemmer/rebel-tech-vcv
 [Holonic Systems]: https://github.com/hdavid/VCVRack-Holon.ist
 [iggy.labs]: https://github.com/isabelgk/IggyLabsModules
+[JA]: https://github.com/JohannAsbjoernson/JA
 [Kautenja]: https://github.com/Kautenja/PotatoChips
 [Kilpatrick-Toolbox]: https://github.com/kilpatrickaudio/Kilpatrick-Toolbox
 [kocmoc]: https://github.com/janne808/kocmoc-rack-modules/
