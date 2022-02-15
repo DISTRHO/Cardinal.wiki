@@ -35,7 +35,7 @@ Maybe at some point the authors change this, who knows.
 | [hemmer/rebel-tech][]      |    ???              | (repo has been made private, will be cool once it goes live again) |
 | [Holonic Systems][]        | ✔️ CC0-1.0          | ❌ Connects to Holon.ist iOS app and communicates over OSC. Not particularly useful for Cardinal |
 | [iggy.labs][]              | ✔️ GPL-3.0-or-later | Poly wavetable osc, selector and cellular automata sequencer |
-| [JA][]                     | ✔️ GPL-3.0-or-later | Large collection of very small (2HP) utility modules |
+| [JA][]                     | ✔️ GPL-3.0-or-later | Large collection of very small (2HP) utility modules. ❌ includes GPL-3.0-only code so possible license conflict |
 | [Kautenja][]               | ✔️ GPL3 or later    | Exposes many classic soundchips to the modular workflow |
 | [Kilpatrick-Toolbox][]     | ✔️ GPL-3.0-or-later | ❌ Midi utilities and Quadraphonic decoders. Not particularly useful for Cardinal |
 | [kocmoc][]                 | ✔️ GPL-3.0-or-later | Effects and polyphonic filters|
