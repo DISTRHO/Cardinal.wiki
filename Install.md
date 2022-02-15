@@ -62,7 +62,8 @@ Patches are welcome for fixing system-specific bugs, as long as they do not brea
 
 ## ArchLinux
 
-Available in AUR as [cardinal-git](https://aur.archlinux.org/packages/cardinal-git/).
+Available in the official repositories as `cardinal` (which installs JACK standalone, LV2, VST2 and VST3).  
+If you rather have a specific version only, install `cardinal-jack`, `cardinal-lv2`, etc individually.
 
 ## FreeBSD
 
