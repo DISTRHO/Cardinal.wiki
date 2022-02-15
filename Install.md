@@ -60,7 +60,7 @@ Alternatively you can find Cardinal packaged in a few software repositories.
 These do always not come from Cardinal developers directly, but are still somewhat supported.  
 Patches are welcome for fixing system-specific bugs, as long as they do not break compatibility with everything else.
 
-## ArchLinux
+## Arch Linux
 
 Available in the official repositories as `cardinal` (which installs JACK standalone, LV2, VST2 and VST3).  
 If you rather have a specific version only, install `cardinal-jack`, `cardinal-lv2`, etc individually.
