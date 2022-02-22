@@ -42,7 +42,6 @@ Maybe at some point the authors change this, who knows.
 | [LilacLoop][]              | ✔️ GPL-3.0-or-later | Stereo multi-track live looper |
 | [LOGinstruments][]         | ✔️ BSD-3-Clause     | Cable "labeler", noise gen, unpredictable signal generator, FFT visualizer |
 | [ML_modules][]             | ✔️ BSD 3-clause     | Many useful utilities. The trigger buffer is invaluable for live performance. Also recommended by Paul Davis |
-| [MockbaModular][]          | ✔️ MIT              | Lots of good oscillators, also recommended by Paul Davis |
 | [MSM][]                    | ✔️ MIT              | Treasure is an amazing oscillator full of surprises. Many advanced variations of typical modules such as oscillators, lfo's and effects |
 | [modular80][]              | ✔️ GPL-3.0-or-later | Two noise/random modules plus "official port" of MTM Radio Music sample player! |
 | [Mojo][]                   | ✔️ GPL-3.0-or-later | Set of animal themed noise/oscillator/distortion modules |
@@ -61,7 +60,6 @@ Maybe at some point the authors change this, who knows.
 | [Starling Via][]           | ✔️ MIT              | Incredibly deep modules that sadly too few took the time to learn, as reading the manual is NOT optional, but rewards you with many possibilities |
 | [Stoermelder][]            | ❌ GPL-3.0-only     | Many utilities that should have been built-in features of the rack, such as 8Face and µMap. |
 | [stocaudio][]              | ✔️ GPL-3.0-or-later | Poly versions of MTM Turing machine, VCV Pundamental Delay and a poly stereo spreader |
-| [Substation Open Source][] | ✔️ BSD-3-Clause     | Substation "complete" system Open Source release  |
 | [Surge][]                  | ✔️ GPL-3.0-or-later | It's Surge! It needs no introduction!! It's so good. |
 | [unless modules][]         | ✔️ GPL-3.0-or-later | Generative, game-inspired, sequencing/modulation modules |
 | [Voxglitch][]              | ✔️ BSD 3-clause     | A lot of instant satisfaction sample mangling tools |
@@ -76,8 +74,6 @@ When * is used, it is meant as wildcard of all files, with potential exceptions 
 | AS/saxmono.ttf          | ❌ Custom           | You may download this font, circulate it and use it freely. You may not alter, rename, change copyrights or modify this font in any way. |
 | AS/Segment7Standard.ttf | ✔️ OFL-1.1-RFN      | |
 | Atelier/*               | ❌ Custom           | Copyright © Pyer 2020, permission to use has been requested but not yet received |
-| Befaco/components/*     | ✔️ CC-BY-NC-4.0     | |
-| Befaco/panels/*         | ❌ Custom           | Copyright © [Befaco](https://www.befaco.org/), permission to use has been requested but not yet received |
 | Fundamental/*           | ❌ CC-BY-NC-ND-4.0  | CC-ND without permission for runtime dark mode, panels need to be redone |
 
 [8Mode]: https://github.com/8Mode/8Mode-VCV_Modules
@@ -108,7 +104,6 @@ When * is used, it is meant as wildcard of all files, with potential exceptions 
 [LilacLoop]: https://github.com/grough/lilac-loop-vcv
 [LOGinstruments]: https://github.com/LOGUNIVPM/LOGinstruments
 [ML_modules]: https://github.com/martin-lueders/ML_modules
-[MockbaModular]: https://github.com/MockbaTheBorg/MockbaModular
 [modular80]: https://github.com/cschol/modular80
 [Mojo]: https://github.com/tomdasilva/Mojo
 [MSM]: https://github.com/netboy3/MSM-vcvrack-plugin
@@ -127,7 +122,6 @@ When * is used, it is meant as wildcard of all files, with potential exceptions 
 [Squinky Labs]: https://github.com/squinkylabs/SquinkyVCV
 [Stoermelder]: https://github.com/stoermelder/vcvrack-packone
 [stocaudio]: https://github.com/aptrn/stocaudio-modules
-[Substation Open Source]: https://gitlab.com/slimechild/substation-opensource
 [Surge]: https://github.com/surge-synthesizer/surge-rack/
 [unless modules]: https://gitlab.com/unlessgames/unless_modules
 [Voxglitch]: https://github.com/clone45/voxglitch
