@@ -69,13 +69,14 @@ When * is used, it is meant as wildcard of all files, with potential exceptions 
 
 | Filename | License | Additional notes |
 | - | - | - |
-| AS/*                      | ❌ Custom           | Copyright 2017, derivative works may not use the AS logo or panel graphics including custom component graphics (knobs, switches, screws, caps, etc.). Redistribution rights requested at [AS#60](https://github.com/AScustomWorks/AS/issues/60) |
-| AS/saxmono.ttf            | ❌ Custom           | You may download this font, circulate it and use it freely. You may not alter, rename, change copyrights or modify this font in any way. |
-| AS/Segment7Standard.ttf   | ✔️ OFL-1.1-RFN      | |
-| Atelier/*                 | ❌ Custom           | Copyright © Pyer 2020, permission to use has been requested but not yet received |
-| dBiz/DOTMATRI.TTF         | Unknown             | needs research |
-| dBiz/Rounded_elegance.ttf | Unknown             | needs research |
-| Fundamental/*             | ❌ CC-BY-NC-ND-4.0  | CC-ND without permission for runtime dark mode, panels need to be redone |
+| AS/*                            | ❌ Custom           | Copyright 2017, derivative works may not use the AS logo or panel graphics including custom component graphics (knobs, switches, screws, caps, etc.). Redistribution rights requested at [AS#60](https://github.com/AScustomWorks/AS/issues/60) |
+| AS/saxmono.ttf                  | ❌ Custom           | You may download this font, circulate it and use it freely. You may not alter, rename, change copyrights or modify this font in any way. |
+| AS/Segment7Standard.ttf         | ✔️ OFL-1.1-RFN      | |
+| Atelier/*                       | ❌ Custom           | Copyright © Pyer 2020, permission to use has been requested but not yet received |
+| dBiz/DOTMATRI.TTF               | Unknown             | needs research |
+| dBiz/Rounded_elegance.ttf       | Unknown             | needs research |
+| Dintree/components/fixedsys.ttf | Unknown             | needs research |
+| Fundamental/*                   | ❌ CC-BY-NC-ND-4.0  | CC-ND without permission for runtime dark mode, panels need to be redone |
 
 [8Mode]: https://github.com/8Mode/8Mode-VCV_Modules
 [Aaron Static]: https://github.com/aaronstatic/AaronStatic_modules
