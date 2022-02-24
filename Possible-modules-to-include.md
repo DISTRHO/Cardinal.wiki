@@ -18,7 +18,7 @@ Maybe at some point the authors change this, who knows.
 | [AlgoritmArte][]           | ✔️ GPL-3.0-or-later | Trigger and sequence generators. Cellular automata |
 | [AS][]                     | ❌ ???              | Artwork license issues, might go proprietary, does not allow use outside VCVRack |
 | [Atelier][]                | ✔️ GPL-3.0-or-later | Highly requested, great sounding module. A fork of Plaits/Macro Oscillator |
-| [Bark][]                   | ✔️ BSD-4-Clause     | Modulators, polyphonic S&H and utils |
+| [Bark][]                   | ✔️ BSD-4-Clause     | Modulators, polyphonic S&H and utils. ❌ not actually BSD-4-Clause license, but some custom 4th clause that prohibits commercial use: problematic! |
 | [CatroModulo][]            | ✔️ BSD-3-Clause     | Multi lfo/atten/clock/sequencing/logic modules |
 | [computerscare][]          | ✔️ BSD-3-Clause     | Eclectic set of poly sequencers and utilities |
 | [dBiz][]                   | ✔️ BSD-3-Clause     | "complete" system. many VCO and VCA. "west coast"? |
