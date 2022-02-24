@@ -40,7 +40,6 @@ Maybe at some point the authors change this, who knows.
 | [modular80][]              | ✔️ GPL-3.0-or-later | Two noise/random modules plus "official port" of MTM Radio Music sample player! |
 | [Mojo][]                   | ✔️ GPL-3.0-or-later | Set of animal themed noise/oscillator/distortion modules |
 | [ODDSound MTS-ESP][]       | ✔️ 0BSD             | ❌ Modules for using microtonal quantization. Uses midi, so would need work and possibly not doable or re-implementation needed. |
-| [Orbits][]                 | ✔️ GPL-3.0-or-later | Euclidian and Polyphonic Rhythm generators. Built in Dark Mode! |
 | [Path Set][]               | ✔️ GPL-3.0-or-later | Random vclfo, tape delay, delayed shift register |
 | [PdArray][]                | ✔️ MIT              | While it has infinite uses, nothing beats the fun of drawing your own waveform. |
 | [Plurm][]                  | ✔️ GPL-3.0-or-later | S&H and Chording sequencer |
@@ -99,7 +98,6 @@ When * is used, it is meant as wildcard of all files, with potential exceptions 
 [Mojo]: https://github.com/tomdasilva/Mojo
 [MSM]: https://github.com/netboy3/MSM-vcvrack-plugin
 [ODDSound MTS-ESP]: https://github.com/ODDSound/MTS-ESP-VCVRack
-[Orbits]: https://github.com/RareBreeds/Orbits
 [Path Set]: https://github.com/patheros/PathSetModules
 [PdArray]: https://github.com/mgunyho/PdArray
 [Plurm]: https://github.com/terrytheplatypus/Plurm
