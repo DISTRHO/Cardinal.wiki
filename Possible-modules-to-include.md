@@ -19,7 +19,6 @@ Maybe at some point the authors change this, who knows.
 | [AS][]                     | ❌ ???              | Artwork license issues, might go proprietary, does not allow use outside VCVRack |
 | [Atelier][]                | ✔️ GPL-3.0-or-later | Highly requested, great sounding module. A fork of Plaits/Macro Oscillator |
 | [Bark][]                   | ✔️ BSD-4-Clause     | Modulators, polyphonic S&H and utils. ❌ not actually BSD-4-Clause license, but some custom 4th clause that prohibits commercial use: problematic! |
-| [CatroModulo][]            | ✔️ BSD-3-Clause     | Multi lfo/atten/clock/sequencing/logic modules |
 | [computerscare][]          | ✔️ BSD-3-Clause     | Eclectic set of poly sequencers and utilities |
 | [dBiz][]                   | ✔️ BSD-3-Clause     | "complete" system. many VCO and VCA. "west coast"? |
 | [Delexander][]             | ❌ GPL-3.0-only     | A very unique tool for FM |
@@ -76,7 +75,6 @@ When * is used, it is meant as wildcard of all files, with potential exceptions 
 [AS]: https://github.com/AScustomWorks/AS
 [Atelier]: https://github.com/Xenakios/Atelier
 [Bark]: https://github.com/Coirt/Bark
-[CatroModulo]: https://github.com/catronomix/catro-modulo
 [computerscare]: https://github.com/freddyz/computerscare-vcv-modules
 [dBiz]: https://github.com/dBiz/dBiz
 [Delexander]: https://github.com/Delexander/Volume1
