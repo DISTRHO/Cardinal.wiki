@@ -27,7 +27,6 @@ Maybe at some point the authors change this, who knows.
 | [Dintree][]                | ✔️ GPL-3.0-or-later | Many CV-utilities |
 | [FrozenWasteland][]        | ❌ GPL-3.0-only     | Excellent LFOs, and fantastic tools for microtonal music |
 | [Fundamental][]            | ✔️ GPL-3.0-or-later | We all know this one :) |
-| [GoodSheperd][]            | ✔️ GPL-3.0-or-later | Performance utilities, gates sequencers, triggers |
 | [HamptonHarmonics][]       | ✔️ MIT              | Poly arpeggiator and sequencer |
 | [hemmer/rebel-tech][]      |    ???              | (repo has been made private, will be cool once it goes live again) |
 | [Holonic Systems][]        | ✔️ CC0-1.0          | ❌ Connects to Holon.ist iOS app and communicates over OSC. Not particularly useful for Cardinal |
@@ -89,7 +88,6 @@ When * is used, it is meant as wildcard of all files, with potential exceptions 
 [Dintree]: https://github.com/hires/Dintree-Virtual
 [FrozenWasteland]: https://github.com/almostEric/FrozenWasteland
 [Fundamental]: https://github.com/VCVRack/Fundamental
-[GoodSheperd]: https://github.com/jensschulze/GoodSheperd
 [HamptonHarmonics]: https://gitlab.com/hampton-harmonics/hampton-harmonics-modules
 [hemmer/rebel-tech]: https://github.com/hemmer/rebel-tech-vcv
 [Holonic Systems]: https://github.com/hdavid/VCVRack-Holon.ist
