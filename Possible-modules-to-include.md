@@ -36,7 +36,6 @@ Maybe at some point the authors change this, who knows.
 | [kocmoc][]                 | ✔️ GPL-3.0-or-later | Effects and polyphonic filters|
 | [LilacLoop][]              | ✔️ GPL-3.0-or-later | Stereo multi-track live looper |
 | [LOGinstruments][]         | ✔️ BSD-3-Clause     | Cable "labeler", noise gen, unpredictable signal generator, FFT visualizer |
-| [ML_modules][]             | ✔️ BSD 3-clause     | Many useful utilities. The trigger buffer is invaluable for live performance. Also recommended by Paul Davis |
 | [MSM][]                    | ✔️ MIT              | Treasure is an amazing oscillator full of surprises. Many advanced variations of typical modules such as oscillators, lfo's and effects |
 | [modular80][]              | ✔️ GPL-3.0-or-later | Two noise/random modules plus "official port" of MTM Radio Music sample player! |
 | [Mojo][]                   | ✔️ GPL-3.0-or-later | Set of animal themed noise/oscillator/distortion modules |
@@ -96,7 +95,6 @@ When * is used, it is meant as wildcard of all files, with potential exceptions 
 [kocmoc]: https://github.com/janne808/kocmoc-rack-modules/
 [LilacLoop]: https://github.com/grough/lilac-loop-vcv
 [LOGinstruments]: https://github.com/LOGUNIVPM/LOGinstruments
-[ML_modules]: https://github.com/martin-lueders/ML_modules
 [modular80]: https://github.com/cschol/modular80
 [Mojo]: https://github.com/tomdasilva/Mojo
 [MSM]: https://github.com/netboy3/MSM-vcvrack-plugin
