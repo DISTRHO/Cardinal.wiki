@@ -21,7 +21,6 @@ Maybe at some point the authors change this, who knows.
 | [Atelier][]                | ✔️ GPL-3.0-or-later | Highly requested, great sounding module. A fork of Plaits/Macro Oscillator |
 | [Axioma][]                 | ✔️ GPL-3.0-or-later | Interesting modules and just released for v2 engine |
 | [Bark][]                   | ✔️ BSD-4-Clause     | Modulators, polyphonic S&H and utils |
-| [Befaco][]                 | ✔️ GPL-3.0-or-later | An essential set, specially the kick synth |
 | [CatroModulo][]            | ✔️ BSD-3-Clause     | Multi lfo/atten/clock/sequencing/logic modules |
 | [computerscare][]          | ✔️ BSD-3-Clause     | Eclectic set of poly sequencers and utilities |
 | [dBiz][]                   | ✔️ BSD-3-Clause     | "complete" system. many VCO and VCA. "west coast"? |
@@ -83,7 +82,6 @@ When * is used, it is meant as wildcard of all files, with potential exceptions 
 [Atelier]: https://github.com/Xenakios/Atelier
 [Axioma]: https://github.com/kauewerner/Axioma
 [Bark]: https://github.com/Coirt/Bark
-[Befaco]: https://github.com/VCVRack/Befaco
 [CatroModulo]: https://github.com/catronomix/catro-modulo
 [computerscare]: https://github.com/freddyz/computerscare-vcv-modules
 [dBiz]: https://github.com/dBiz/dBiz
