@@ -14,12 +14,10 @@ Maybe at some point the authors change this, who knows.
 
 | Plugin | License | One good reason to include it |
 | - | - | - |
-| [8Mode][]                  | ✔️ BSD-3-Clause     | Texas Instruments SN76477 emulator |
 | [Aaron Static][]           | ✔️ MIT              | Chord and quantization plugins |
 | [AlgoritmArte][]           | ✔️ GPL-3.0-or-later | Trigger and sequence generators. Cellular automata |
 | [AS][]                     | ❌ ???              | Artwork license issues, might go proprietary, does not allow use outside VCVRack |
 | [Atelier][]                | ✔️ GPL-3.0-or-later | Highly requested, great sounding module. A fork of Plaits/Macro Oscillator |
-| [Axioma][]                 | ✔️ GPL-3.0-or-later | Interesting modules and just released for v2 engine |
 | [Bark][]                   | ✔️ BSD-4-Clause     | Modulators, polyphonic S&H and utils |
 | [CatroModulo][]            | ✔️ BSD-3-Clause     | Multi lfo/atten/clock/sequencing/logic modules |
 | [computerscare][]          | ✔️ BSD-3-Clause     | Eclectic set of poly sequencers and utilities |
@@ -78,12 +76,10 @@ When * is used, it is meant as wildcard of all files, with potential exceptions 
 | Dintree/components/fixedsys.ttf | Unknown             | needs research |
 | Fundamental/*                   | ❌ CC-BY-NC-ND-4.0  | CC-ND without permission for runtime dark mode, panels need to be redone |
 
-[8Mode]: https://github.com/8Mode/8Mode-VCV_Modules
 [Aaron Static]: https://github.com/aaronstatic/AaronStatic_modules
 [AlgoritmArte]: https://github.com/algoritmarte/AlgoritmarteVCVPlugin
 [AS]: https://github.com/AScustomWorks/AS
 [Atelier]: https://github.com/Xenakios/Atelier
-[Axioma]: https://github.com/kauewerner/Axioma
 [Bark]: https://github.com/Coirt/Bark
 [CatroModulo]: https://github.com/catronomix/catro-modulo
 [computerscare]: https://github.com/freddyz/computerscare-vcv-modules
