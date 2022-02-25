@@ -23,7 +23,6 @@ Maybe at some point the authors change this, who knows.
 | [dBiz][]                   | ✔️ BSD-3-Clause     | "complete" system. many VCO and VCA. "west coast"? |
 | [Delexander][]             | ❌ GPL-3.0-only     | A very unique tool for FM |
 | [DHE-Modules][]            | ✔️ MIT              | "complete" system. very brightly colored (needs "work" for dark-mode)  |
-| [Dintree][]                | ✔️ GPL-3.0-or-later | Many CV-utilities |
 | [FrozenWasteland][]        | ❌ GPL-3.0-only     | Excellent LFOs, and fantastic tools for microtonal music |
 | [Fundamental][]            | ✔️ GPL-3.0-or-later | We all know this one :) |
 | [hemmer/rebel-tech][]      |    ???              | (repo has been made private, will be cool once it goes live again) |
@@ -67,7 +66,6 @@ When * is used, it is meant as wildcard of all files, with potential exceptions 
 | Atelier/*                       | ❌ Custom           | Copyright © Pyer 2020, permission to use has been requested but not yet received |
 | dBiz/DOTMATRI.TTF               | Unknown             | needs research |
 | dBiz/Rounded_elegance.ttf       | Unknown             | needs research |
-| Dintree/components/fixedsys.ttf | Unknown             | needs research |
 | Fundamental/*                   | ❌ CC-BY-NC-ND-4.0  | CC-ND without permission for runtime dark mode, panels need to be redone |
 
 [Aaron Static]: https://github.com/aaronstatic/AaronStatic_modules
@@ -79,7 +77,6 @@ When * is used, it is meant as wildcard of all files, with potential exceptions 
 [dBiz]: https://github.com/dBiz/dBiz
 [Delexander]: https://github.com/Delexander/Volume1
 [DHE-Modules]: https://github.com/dhemery/DHE-Modules/
-[Dintree]: https://github.com/hires/Dintree-Virtual
 [FrozenWasteland]: https://github.com/almostEric/FrozenWasteland
 [Fundamental]: https://github.com/VCVRack/Fundamental
 [hemmer/rebel-tech]: https://github.com/hemmer/rebel-tech-vcv
