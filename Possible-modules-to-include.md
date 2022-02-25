@@ -31,8 +31,6 @@ Maybe at some point the authors change this, who knows.
 | [JA][]                     | ✔️ GPL-3.0-or-later | Large collection of very small (2HP) utility modules. ❌ includes GPL-3.0-only code so possible license conflict |
 | [Kautenja][]               | ✔️ GPL3 or later    | Exposes many classic soundchips to the modular workflow |
 | [Kilpatrick-Toolbox][]     | ✔️ GPL-3.0-or-later | ❌ Midi utilities and Quadraphonic decoders. Not particularly useful for Cardinal |
-| [kocmoc][]                 | ✔️ GPL-3.0-or-later | Effects and polyphonic filters|
-| [LilacLoop][]              | ✔️ GPL-3.0-or-later | Stereo multi-track live looper |
 | [LOGinstruments][]         | ✔️ BSD-3-Clause     | Cable "labeler", noise gen, unpredictable signal generator, FFT visualizer |
 | [MSM][]                    | ✔️ MIT              | Treasure is an amazing oscillator full of surprises. Many advanced variations of typical modules such as oscillators, lfo's and effects |
 | [modular80][]              | ✔️ GPL-3.0-or-later | Two noise/random modules plus "official port" of MTM Radio Music sample player! |
@@ -84,8 +82,6 @@ When * is used, it is meant as wildcard of all files, with potential exceptions 
 [JA]: https://github.com/JohannAsbjoernson/JA
 [Kautenja]: https://github.com/Kautenja/PotatoChips
 [Kilpatrick-Toolbox]: https://github.com/kilpatrickaudio/Kilpatrick-Toolbox
-[kocmoc]: https://github.com/janne808/kocmoc-rack-modules/
-[LilacLoop]: https://github.com/grough/lilac-loop-vcv
 [LOGinstruments]: https://github.com/LOGUNIVPM/LOGinstruments
 [modular80]: https://github.com/cschol/modular80
 [Mojo]: https://github.com/tomdasilva/Mojo
