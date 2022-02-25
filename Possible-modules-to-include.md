@@ -38,7 +38,6 @@ Maybe at some point the authors change this, who knows.
 | [modular80][]              | ✔️ GPL-3.0-or-later | Two noise/random modules plus "official port" of MTM Radio Music sample player! |
 | [Mojo][]                   | ✔️ GPL-3.0-or-later | Set of animal themed noise/oscillator/distortion modules |
 | [ODDSound MTS-ESP][]       | ✔️ 0BSD             | ❌ Modules for using microtonal quantization. Uses midi, so would need work and possibly not doable or re-implementation needed. |
-| [Path Set][]               | ✔️ GPL-3.0-or-later | Random vclfo, tape delay, delayed shift register |
 | [PdArray][]                | ✔️ MIT              | While it has infinite uses, nothing beats the fun of drawing your own waveform. |
 | [Plurm][]                  | ✔️ GPL-3.0-or-later | S&H and Chording sequencer |
 | [PurrSoftware][]           | ✔️ GPL-3.0-or-later | Meander is a unique tool, letting you improvise with a strong harmonic structure. Its spartan aesthetics conceal incredidble power. [Disclosure: we have infrequent friendly e-mail conversations with Ken] |
@@ -92,7 +91,6 @@ When * is used, it is meant as wildcard of all files, with potential exceptions 
 [Mojo]: https://github.com/tomdasilva/Mojo
 [MSM]: https://github.com/netboy3/MSM-vcvrack-plugin
 [ODDSound MTS-ESP]: https://github.com/ODDSound/MTS-ESP-VCVRack
-[Path Set]: https://github.com/patheros/PathSetModules
 [PdArray]: https://github.com/mgunyho/PdArray
 [Plurm]: https://github.com/terrytheplatypus/Plurm
 [PurrSoftware]: https://github.com/knchaffin/Meander
