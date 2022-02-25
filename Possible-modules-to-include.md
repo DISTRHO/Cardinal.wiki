@@ -15,7 +15,6 @@ Maybe at some point the authors change this, who knows.
 | Plugin | License | One good reason to include it |
 | - | - | - |
 | [Aaron Static][]           | ✔️ MIT              | Chord and quantization plugins |
-| [AlgoritmArte][]           | ✔️ GPL-3.0-or-later | Trigger and sequence generators. Cellular automata |
 | [AS][]                     | ❌ ???              | Artwork license issues, might go proprietary, does not allow use outside VCVRack |
 | [Atelier][]                | ✔️ GPL-3.0-or-later | Highly requested, great sounding module. A fork of Plaits/Macro Oscillator |
 | [Bark][]                   | ✔️ BSD-4-Clause     | Modulators, polyphonic S&H and utils. ❌ not actually BSD-4-Clause license, but some custom 4th clause that prohibits commercial use: problematic! |
@@ -66,7 +65,6 @@ When * is used, it is meant as wildcard of all files, with potential exceptions 
 | Fundamental/*                   | ❌ CC-BY-NC-ND-4.0  | CC-ND without permission for runtime dark mode, panels need to be redone |
 
 [Aaron Static]: https://github.com/aaronstatic/AaronStatic_modules
-[AlgoritmArte]: https://github.com/algoritmarte/AlgoritmarteVCVPlugin
 [AS]: https://github.com/AScustomWorks/AS
 [Atelier]: https://github.com/Xenakios/Atelier
 [Bark]: https://github.com/Coirt/Bark
