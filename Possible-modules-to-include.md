@@ -14,7 +14,6 @@ Maybe at some point the authors change this, who knows.
 
 | Plugin | License | One good reason to include it |
 | - | - | - |
-| [Aaron Static][]           | ✔️ MIT              | Chord and quantization plugins |
 | [AS][]                     | ❌ ???              | Artwork license issues, might go proprietary, does not allow use outside VCVRack |
 | [Atelier][]                | ✔️ GPL-3.0-or-later | Highly requested, great sounding module. A fork of Plaits/Macro Oscillator |
 | [Bark][]                   | ✔️ BSD-4-Clause     | Modulators, polyphonic S&H and utils. ❌ not actually BSD-4-Clause license, but some custom 4th clause that prohibits commercial use: problematic! |
@@ -64,7 +63,6 @@ When * is used, it is meant as wildcard of all files, with potential exceptions 
 | dBiz/Rounded_elegance.ttf       | ???                 | Details on https://www.dafont.com/rounded-elegance.font; Seems to be a fix of 3 other fonts - "Giorgio", "Abeat By Ky" and "Ukiji"; On the [comments](https://www.dafont.com/font-comment.php?file=rounded_elegance) the author says: "I inform everyone that this source is free for any type of use, whether private, public or commercial. Make a good use."; This is not a legally valid license. We need to check the other 3 fonts it is based on. |
 | Fundamental/*                   | ❌ CC-BY-NC-ND-4.0  | CC-ND without permission for runtime dark mode, panels need to be redone |
 
-[Aaron Static]: https://github.com/aaronstatic/AaronStatic_modules
 [AS]: https://github.com/AScustomWorks/AS
 [Atelier]: https://github.com/Xenakios/Atelier
 [Bark]: https://github.com/Coirt/Bark
