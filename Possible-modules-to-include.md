@@ -43,6 +43,7 @@ Maybe at some point the authors change this, who knows.
 | [Skrylar][]                | ❌ ???              | A great turing machine (in the eurorack sense) with all of its expanders - a cornerstone of my own patching technique. |
 | [SLM][]                    | ✔️ GPL-3.0-or-later | Seems like a nice modulation/morphing tool, might need work to port to v2 |
 | [Squinky Labs][]           | ❌ GPL-3.0-only     | Some of the best open-source oscillators and filters |
+| [Starling Via][]     	     |✔️ MIT 	           | Incredibly deep modules that sadly too few took the time to learn, as reading the manual is NOT optional, but rewards you with many possibilities |
 | [Stoermelder][]            | ❌ GPL-3.0-only     | Many utilities that should have been built-in features of the rack, such as 8Face and µMap. |
 | [Surge][]                  | ✔️ GPL-3.0-or-later | It's Surge! It needs no introduction!! It's so good. |
 | [unless modules][]         | ✔️ GPL-3.0-or-later | Generative, game-inspired, sequencing/modulation modules |
@@ -92,6 +93,7 @@ When * is used, it is meant as wildcard of all files, with potential exceptions 
 [Skrylar]: https://github.com/Skrylar/skylights-vcv
 [Squinky Labs]: https://github.com/squinkylabs/SquinkyVCV
 [Stoermelder]: https://github.com/stoermelder/vcvrack-packone
+[Starling Via]: https://github.com/starlingcode/Via-for-Rack
 [Surge]: https://github.com/surge-synthesizer/surge-rack/
 [unless modules]: https://gitlab.com/unlessgames/unless_modules
 [Voxglitch]: https://github.com/clone45/voxglitch
