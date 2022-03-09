@@ -21,6 +21,7 @@ Maybe at some point the authors change this, who knows.
 | [dBiz][]                   | ✔️ BSD-3-Clause     | "complete" system. many VCO and VCA. "west coast"? |
 | [Delexander][]             | ❌ GPL-3.0-only     | A very unique tool for FM |
 | [DHE-Modules][]            | ✔️ MIT              | "complete" system. very brightly colored (needs "work" for dark-mode)  |
+| [Dintree]                  | ✔️ GPL-3.0-or-later | |
 | [FrozenWasteland][]        | ❌ GPL-3.0-only     | Excellent LFOs, and fantastic tools for microtonal music |
 | [Fundamental][]            | ✔️ GPL-3.0-or-later | We all know this one :) |
 | [hemmer/rebel-tech][]      |    ???              | (repo has been made private, will be cool once it goes live again) |
@@ -60,6 +61,8 @@ When * is used, it is meant as wildcard of all files, with potential exceptions 
 | Atelier/*                       | ❌ Custom           | Copyright © Pyer 2020, permission to use has been requested but not yet received |
 | dBiz/DOTMATRI.TTF               | ❌ Freeware         | comes from https://dionaea.com/information/fonts.php which says the font is "freeware". This is not a valid license, it is questionable if CC-BY and freeware are even allowed to mix. Must be replaced for use in cardinal |
 | dBiz/Rounded_elegance.ttf       | ???                 | Details on https://www.dafont.com/rounded-elegance.font; Seems to be a fix of 3 other fonts - "Giorgio", "Abeat By Ky" and "Ukiji"; On the [comments](https://www.dafont.com/font-comment.php?file=rounded_elegance) the author says: "I inform everyone that this source is free for any type of use, whether private, public or commercial. Make a good use."; This is not a legally valid license. We need to check the other 3 fonts it is based on. |
+| Dintree/*                       | ❌ Custom           | Requires permission for use, artwork license needs complete change |
+| Dintree/fixedsys.ttf            | ❌ ???              | Unlicensed font, has been solved in [#9](https://github.com/hires/Dintree-Virtual/pull/9) |
 | Fundamental/*                   | ❌ CC-BY-NC-ND-4.0  | CC-ND without permission for runtime dark mode, panels need to be redone |
 
 [AS]: https://github.com/AScustomWorks/AS
@@ -69,6 +72,7 @@ When * is used, it is meant as wildcard of all files, with potential exceptions 
 [dBiz]: https://github.com/dBiz/dBiz
 [Delexander]: https://github.com/Delexander/Volume1
 [DHE-Modules]: https://github.com/dhemery/DHE-Modules/
+[Dintree]: https://github.com/hires/Dintree-Virtual
 [FrozenWasteland]: https://github.com/almostEric/FrozenWasteland
 [Fundamental]: https://github.com/VCVRack/Fundamental
 [hemmer/rebel-tech]: https://github.com/hemmer/rebel-tech-vcv
