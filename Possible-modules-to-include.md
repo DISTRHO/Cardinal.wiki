@@ -21,10 +21,9 @@ Maybe at some point the authors change this, who knows.
 | [dBiz][]                   | ✔️ BSD-3-Clause     | "complete" system. many VCO and VCA. "west coast"? |
 | [Delexander][]             | ❌ GPL-3.0-only     | A very unique tool for FM |
 | [DHE-Modules][]            | ✔️ MIT              | "complete" system. very brightly colored (needs "work" for dark-mode)  |
-| [Dintree]                  | ✔️ GPL-3.0-or-later | |
+| [Dintree]                  | ✔️ GPL-3.0-or-later | Artwork license issues, author doesn't want others to use its artwork in any way |
 | [FrozenWasteland][]        | ❌ GPL-3.0-only     | Excellent LFOs, and fantastic tools for microtonal music |
 | [Fundamental][]            | ✔️ GPL-3.0-or-later | We all know this one :) |
-| [hemmer/rebel-tech][]      |    ???              | (repo has been made private, will be cool once it goes live again) |
 | [Holonic Systems][]        | ✔️ CC0-1.0          | ❌ Connects to Holon.ist iOS app and communicates over OSC. Not particularly useful for Cardinal |
 | [iggy.labs][]              | ✔️ GPL-3.0-or-later | Poly wavetable osc, selector and cellular automata sequencer |
 | [JA][]                     | ✔️ GPL-3.0-or-later | Large collection of very small (2HP) utility modules. ❌ includes GPL-3.0-only code so possible license conflict |
@@ -38,6 +37,7 @@ Maybe at some point the authors change this, who knows.
 | [Plurm][]                  | ✔️ GPL-3.0-or-later | S&H and Chording sequencer |
 | [PurrSoftware][]           | ✔️ GPL-3.0-or-later | Meander is a unique tool, letting you improvise with a strong harmonic structure. Its spartan aesthetics conceal incredidble power. [Disclosure: we have infrequent friendly e-mail conversations with Ken] |
 | [QuantalAudio][]           | ✔️ GPL-3.0-or-later | VCO and daisy chainable mixer strips |
+| [rebel-tech][]             | ✔️ GPL-2.0-or-later | New cool set of modules with matching HW counterparts |
 | [RJModules][]              | ✔️ MIT              | "complete" system of quirky experimental modules and utilities |
 | [Sequel Sequencers][]      | ✔️ GPL-3.0-or-later |  3 row 8 or 16 step sequencer |
 | [Skrylar][]                | ❌ ???              | A great turing machine (in the eurorack sense) with all of its expanders - a cornerstone of my own patching technique. |
@@ -75,7 +75,6 @@ When * is used, it is meant as wildcard of all files, with potential exceptions 
 [Dintree]: https://github.com/hires/Dintree-Virtual
 [FrozenWasteland]: https://github.com/almostEric/FrozenWasteland
 [Fundamental]: https://github.com/VCVRack/Fundamental
-[hemmer/rebel-tech]: https://github.com/hemmer/rebel-tech-vcv
 [Holonic Systems]: https://github.com/hdavid/VCVRack-Holon.ist
 [iggy.labs]: https://github.com/isabelgk/IggyLabsModules
 [JA]: https://github.com/JohannAsbjoernson/JA
@@ -89,6 +88,7 @@ When * is used, it is meant as wildcard of all files, with potential exceptions 
 [Plurm]: https://github.com/terrytheplatypus/Plurm
 [PurrSoftware]: https://github.com/knchaffin/Meander
 [QuantalAudio]: https://github.com/sumpygump/quantal-audio
+[rebel-tech]: https://github.com/hemmer/rebel-tech-vcv
 [RJModules]: https://github.com/Miserlou/RJModules/
 [Sequel Sequencers]: https://github.com/danieldavies99/sequel
 [SLM]: https://github.com/salvolm84/SLM-vcv-rack
