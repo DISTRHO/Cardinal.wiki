@@ -45,17 +45,19 @@ Unlike manual copying, macOS will not place binaries installed from a pkg under 
 ### Windows
 
 Cardinal Windows builds come as *.exe installer or *.zip file for individual dlls.  
-The installer will place the plugins and resources on the correct folder.
-
+The installer will place the plugins and resources on the correct folder.  
 The zip/individual dlls require you to copy the files to their appropriate folder manually.
+
+Note: The Windows builds are not signed, so Windows will say they are from an "untrusted developer".
+
+#### Plugin install location when using the zip file
+
 For LV2 this is `%COMMONPROGRAMFILES%\LV2`, for VST2 it is `%PROGRAMFILES%\VstPlugins` and for VST3 it is `%COMMONPROGRAMFILES%\VST3`.  
 Where these paths are exactly located depends on the installation, run `%COMMONPROGRAMFILES%` or `%PROGRAMFILES%` directly to open them. (Win+R shortcut is your friend here)
 
 Create the format-specific folders if they do not exist yet, and move the respective Cardinal bundles in there.  
 Make sure to move the complete bundles (e.g. `CardinalFX.vst`) and not their contents.  
 It is important to leave the bundle folders structure intact.
-
-Note: The Windows builds are not signed, so Windows will say they are from an "untrusted developer".
 
 # Unofficial builds
 
