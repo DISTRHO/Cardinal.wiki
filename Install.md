@@ -8,8 +8,8 @@ If you rather build Cardinal from source, please follow [this document](https://
 Cardinal releases have official builds for Linux, macOS and Windows.  
 You can find these under https://github.com/DISTRHO/Cardinal/releases.  
 
-There are builds for Linux, macOS and Windows.  
-Linux with various architectures (armhf, arm64, i686 and x86_64), macOS with universal builds (arm64 and intel) and Windows 32 and 64bit.
+There are Linux builds for various architectures (armhf, arm64, i686 and x86_64), macOS "universal" (arm64 + intel) and Windows 32 and 64bit builds.  
+Both macOS and Windows builds have an installer.
 
 ### Nightly builds
 
@@ -44,7 +44,10 @@ Unlike manual copying, macOS will not place binaries installed from a pkg under 
 
 ### Windows
 
-Cardinal Windows builds do not come as an installer, the plugin bundles need to be moved to their appropriate folder manually.  
+Cardinal Windows builds come as *.exe installer or *.zip file for individual dlls.  
+The installer will place the plugins and resources on the correct folder.
+
+The zip/individual dlls require you to copy the files to their appropriate folder manually.
 For LV2 this is `%COMMONPROGRAMFILES%\LV2`, for VST2 it is `%PROGRAMFILES%\VstPlugins` and for VST3 it is `%COMMONPROGRAMFILES%\VST3`.  
 Where these paths are exactly located depends on the installation, run `%COMMONPROGRAMFILES%` or `%PROGRAMFILES%` directly to open them. (Win+R shortcut is your friend here)
 
