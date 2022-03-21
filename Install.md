@@ -78,3 +78,7 @@ Available as [FreeBSD port](https://cgit.freebsd.org/ports/tree/audio/cardinal),
 
 Available as `cardinal` (standalone), `cardinal-lv2`, `cardinal-vst2` and `cardinal-vst3` packages.  
 Individual deb files can be downloaded from [kx.studio/Repositories:Plugins](https://kx.studio/Repositories:Plugins) as usual.
+
+## NixOS
+
+Available in [nixpkgs](https://github.com/NixOS/nixpkgs/blob/master/pkgs/applications/audio/cardinal/default.nix), simply run `nix-env -iA nixos.cardinal` to install it.
