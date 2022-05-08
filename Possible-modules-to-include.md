@@ -46,7 +46,6 @@ Maybe at some point the authors change this, who knows.
 | [Starling Via][]     	     |✔️ MIT 	           | Incredibly deep modules that sadly too few took the time to learn, as reading the manual is NOT optional, but rewards you with many possibilities |
 | [Stoermelder][]            | ❌ GPL-3.0-only     | Many utilities that should have been built-in features of the rack, such as 8Face and µMap. |
 | [Surge][]                  | ✔️ GPL-3.0-or-later | It's Surge! It needs no introduction!! It's so good. |
-| [unless modules][]         | ✔️ GPL-3.0-or-later | Generative, game-inspired, sequencing/modulation modules |
 | [Voxglitch][]              | ✔️ BSD 3-clause     | A lot of instant satisfaction sample mangling tools |
 
 # Artwork Licenses
@@ -97,5 +96,4 @@ When * is used, it is meant as wildcard of all files, with potential exceptions 
 [Stoermelder]: https://github.com/stoermelder/vcvrack-packone
 [Starling Via]: https://github.com/starlingcode/Via-for-Rack
 [Surge]: https://github.com/surge-synthesizer/surge-rack/
-[unless modules]: https://gitlab.com/unlessgames/unless_modules
 [Voxglitch]: https://github.com/clone45/voxglitch
