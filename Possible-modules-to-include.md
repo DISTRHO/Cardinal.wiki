@@ -23,7 +23,6 @@ Maybe at some point the authors change this, who knows.
 | [DHE-Modules][]            | ✔️ MIT              | "complete" system. very brightly colored (needs "work" for dark-mode)  |
 | [Dintree]                  | ✔️ GPL-3.0-or-later | Artwork license issues, author doesn't want others to use its artwork in any way |
 | [FrozenWasteland][]        | ❌ GPL-3.0-only     | Excellent LFOs, and fantastic tools for microtonal music |
-| [Fundamental][]            | ✔️ GPL-3.0-or-later | We all know this one :) |
 | [Holonic Systems][]        | ✔️ CC0-1.0          | ❌ Connects to Holon.ist iOS app and communicates over OSC. Not particularly useful for Cardinal |
 | [iggy.labs][]              | ✔️ GPL-3.0-or-later | Poly wavetable osc, selector and cellular automata sequencer |
 | [JA][]                     | ✔️ GPL-3.0-or-later | Large collection of very small (2HP) utility modules. ❌ includes GPL-3.0-only code so possible license conflict |
@@ -61,7 +60,6 @@ When * is used, it is meant as wildcard of all files, with potential exceptions 
 | dBiz/Rounded_elegance.ttf       | ???                 | Details on https://www.dafont.com/rounded-elegance.font; Seems to be a fix of 3 other fonts - "Giorgio", "Abeat By Ky" and "Ukiji"; On the [comments](https://www.dafont.com/font-comment.php?file=rounded_elegance) the author says: "I inform everyone that this source is free for any type of use, whether private, public or commercial. Make a good use."; This is not a legally valid license. We need to check the other 3 fonts it is based on. |
 | Dintree/*                       | ❌ Custom           | Requires permission for use, artwork license needs complete change |
 | Dintree/fixedsys.ttf            | ❌ ???              | Unlicensed font, has been solved in [Dintree-Virtual#9](https://github.com/hires/Dintree-Virtual/pull/9) |
-| Fundamental/*                   | ❌ CC-BY-NC-ND-4.0  | CC-ND without permission for runtime dark mode, panels need to be redone |
 
 [AS]: https://github.com/AScustomWorks/AS
 [Atelier]: https://github.com/Xenakios/Atelier
@@ -72,7 +70,6 @@ When * is used, it is meant as wildcard of all files, with potential exceptions 
 [DHE-Modules]: https://github.com/dhemery/DHE-Modules/
 [Dintree]: https://github.com/hires/Dintree-Virtual
 [FrozenWasteland]: https://github.com/almostEric/FrozenWasteland
-[Fundamental]: https://github.com/VCVRack/Fundamental
 [Holonic Systems]: https://github.com/hdavid/VCVRack-Holon.ist
 [iggy.labs]: https://github.com/isabelgk/IggyLabsModules
 [JA]: https://github.com/JohannAsbjoernson/JA
