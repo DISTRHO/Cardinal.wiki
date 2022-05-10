@@ -65,6 +65,7 @@ When * is used, it is meant as wildcard of all files, with potential exceptions 
 [Atelier]: https://github.com/Xenakios/Atelier
 [Bark]: https://github.com/Coirt/Bark
 [computerscare]: https://github.com/freddyz/computerscare-vcv-modules
+[Count Modula]: https://github.com/countmodula
 [dBiz]: https://github.com/dBiz/dBiz
 [Delexander]: https://github.com/Delexander/Volume1
 [DHE-Modules]: https://github.com/dhemery/DHE-Modules/
