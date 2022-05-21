@@ -14,7 +14,6 @@ Maybe at some point the authors change this, who knows.
 
 | Plugin | License | One good reason to include it |
 | - | - | - |
-| [AS][]                     | ❌ ???              | Artwork license issues, might go proprietary, does not allow use outside VCVRack |
 | [Atelier][]                | ✔️ GPL-3.0-or-later | Highly requested, great sounding module. A fork of Plaits/Macro Oscillator |
 | [Bark][]                   | ✔️ BSD-4-Clause     | Modulators, polyphonic S&H and utils. ❌ not actually BSD-4-Clause license, but some custom 4th clause that prohibits commercial use: problematic! |
 | [computerscare][]          | ✔️ BSD-3-Clause     | Eclectic set of poly sequencers and utilities |
@@ -52,16 +51,12 @@ When * is used, it is meant as wildcard of all files, with potential exceptions 
 
 | Filename | License | Additional notes |
 | - | - | - |
-| AS/*                            | ❌ Custom           | Copyright 2017, derivative works may not use the AS logo or panel graphics including custom component graphics (knobs, switches, screws, caps, etc.). Redistribution rights requested at [AS#60](https://github.com/AScustomWorks/AS/issues/60) |
-| AS/saxmono.ttf                  | ❌ Custom           | You may download this font, circulate it and use it freely. You may not alter, rename, change copyrights or modify this font in any way. |
-| AS/Segment7Standard.ttf         | ✔️ OFL-1.1-RFN      | |
 | Atelier/*                       | ❌ Custom           | Copyright © Pyer 2020, permission to use has been requested but not yet received |
 | dBiz/DOTMATRI.TTF               | ❌ Freeware         | comes from https://dionaea.com/information/fonts.php which says the font is "freeware". This is not a valid license, it is questionable if CC-BY and freeware are even allowed to mix. Must be replaced for use in cardinal |
 | dBiz/Rounded_elegance.ttf       | ???                 | Details on https://www.dafont.com/rounded-elegance.font; Seems to be a fix of 3 other fonts - "Giorgio", "Abeat By Ky" and "Ukiji"; On the [comments](https://www.dafont.com/font-comment.php?file=rounded_elegance) the author says: "I inform everyone that this source is free for any type of use, whether private, public or commercial. Make a good use."; This is not a legally valid license. We need to check the other 3 fonts it is based on. |
 | Dintree/*                       | ❌ Custom           | Requires permission for use, artwork license needs complete change |
 | Dintree/fixedsys.ttf            | ❌ ???              | Unlicensed font, has been solved in [Dintree-Virtual#9](https://github.com/hires/Dintree-Virtual/pull/9) |
 
-[AS]: https://github.com/AScustomWorks/AS
 [Atelier]: https://github.com/Xenakios/Atelier
 [Bark]: https://github.com/Coirt/Bark
 [computerscare]: https://github.com/freddyz/computerscare-vcv-modules
