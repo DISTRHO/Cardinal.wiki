@@ -66,6 +66,7 @@ When * is used, it is meant as wildcard of all files, with potential exceptions 
 [Delexander]: https://github.com/Delexander/Volume1
 [DHE-Modules]: https://github.com/dhemery/DHE-Modules/
 [Dintree]: https://github.com/hires/Dintree-Virtual
+[docb]: https://github.com/docb
 [FrozenWasteland]: https://github.com/almostEric/FrozenWasteland
 [Holonic Systems]: https://github.com/hdavid/VCVRack-Holon.ist
 [iggy.labs]: https://github.com/isabelgk/IggyLabsModules
