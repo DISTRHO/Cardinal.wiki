@@ -22,6 +22,7 @@ Maybe at some point the authors change this, who knows.
 | [Delexander][]             | ❌ GPL-3.0-only     | A very unique tool for FM |
 | [DHE-Modules][]            | ✔️ MIT              | "complete" system. very brightly colored (needs "work" for dark-mode)  |
 | [Dintree]                  | ✔️ GPL-3.0-or-later | Artwork license issues, author doesn't want others to use its artwork in any way |
+| [docb]                     | ✔️ GPL-3.0-or-later | Formula Editors, sequencers and unique sound generators |
 | [FrozenWasteland][]        | ❌ GPL-3.0-only     | Excellent LFOs, and fantastic tools for microtonal music |
 | [Holonic Systems][]        | ✔️ CC0-1.0          | ❌ Connects to Holon.ist iOS app and communicates over OSC. Not particularly useful for Cardinal |
 | [iggy.labs][]              | ✔️ GPL-3.0-or-later | Poly wavetable osc, selector and cellular automata sequencer |
