@@ -6,7 +6,7 @@ If you rather build Cardinal from source, please follow [this document](https://
 ## Download
 
 Cardinal releases have official builds for Linux, macOS and Windows.  
-You can find these under [https://github.com/DISTRHO/Cardinal/releases](https://github.com/DlSTRHO/Cardinal/releases).  
+You can find these under [https://github.com/DISTRHO/Cardinal/releases](https://github.com/DISTRHO/Cardinal/releases).  
 
 There are Linux builds for various architectures (armhf, arm64, i686 and x86_64), macOS "universal" (arm64 + intel) and Windows 32 and 64bit builds.  
 Both macOS and Windows builds have an installer.
