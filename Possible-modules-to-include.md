@@ -32,6 +32,7 @@ Maybe at some point the authors change this, who knows.
 | [LOGinstruments][]         | ✔️ BSD-3-Clause     | Cable "labeler", noise gen, unpredictable signal generator, FFT visualizer |
 | [modular80][]              | ✔️ GPL-3.0-or-later | Two noise/random modules plus "official port" of MTM Radio Music sample player! |
 | [Mojo][]                   | ✔️ GPL-3.0-or-later | Set of animal themed noise/oscillator/distortion modules |
+| [Myth][]                   | ✔️ GPL-3.0-or-later | Molphar sequencer module (& Ukrainian coder support)|
 | [ODDSound MTS-ESP][]       | ✔️ 0BSD             | ❌ Modules for using microtonal quantization. Uses midi, so would need work and possibly not doable or re-implementation needed. |
 | [PdArray][]                | ✔️ MIT              | While it has infinite uses, nothing beats the fun of drawing your own waveform. |
 | [Plurm][]                  | ✔️ GPL-3.0-or-later | S&H and Chording sequencer |
@@ -76,6 +77,7 @@ When * is used, it is meant as wildcard of all files, with potential exceptions 
 [LOGinstruments]: https://github.com/LOGUNIVPM/LOGinstruments
 [modular80]: https://github.com/cschol/modular80
 [Mojo]: https://github.com/tomdasilva/Mojo
+[Myth]: https://github.com/Ahineya/vcv-myth-plugin
 [ODDSound MTS-ESP]: https://github.com/ODDSound/MTS-ESP-VCVRack
 [PdArray]: https://github.com/mgunyho/PdArray
 [Plurm]: https://github.com/terrytheplatypus/Plurm
