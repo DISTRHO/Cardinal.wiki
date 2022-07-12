@@ -14,11 +14,15 @@ Maybe at some point the authors change this, who knows.
 
 | Plugin | License | One good reason to include it |
 | - | - | - |
+| [3HR]         	     | ✔️ GPL-3.0-or-later | Various interesting delay/filter/oscillator/cv utils |
+| [AlliewayAudio_Freebies]   | ✔️ GPL-3.0-or-later | 1:1 digital recreation of Mannequins 'Cold Mac' esoteric macro-utility |
+| [az]			     | ✔️ GPL-3.0-or-later | Sequencer/Arpeggiator and slime mold visualizer |
 | [Atelier][]                | ✔️ GPL-3.0-or-later | Highly requested, great sounding module. A fork of Plaits/Macro Oscillator |
 | [Bark][]                   | ✔️ BSD-4-Clause     | Modulators, polyphonic S&H and utils. ❌ not actually BSD-4-Clause license, but some custom 4th clause that prohibits commercial use: problematic! |
 | [computerscare][]          | ✔️ BSD-3-Clause     | Eclectic set of poly sequencers and utilities |
-| [Count Modula][]             | ❌ GPL-3.0-only     |A lot of great tools for building/recreating synths in virtual. |
+| [Count Modula][]           | ❌ GPL-3.0-only     |A lot of great tools for building/recreating synths in virtual. |
 | [dBiz][]                   | ✔️ BSD-3-Clause     | "complete" system. many VCO and VCA. "west coast"? |
+| [dbRackModules] 	     | ✔️ GPL-3.0-or-later | Polyphonic oscillators, scalers, randomizers, effects etc. Too many to cover  |
 | [Delexander][]             | ❌ GPL-3.0-only     | A very unique tool for FM |
 | [DHE-Modules][]            | ✔️ MIT              | "complete" system. very brightly colored (needs "work" for dark-mode)  |
 | [Dintree]                  | ✔️ GPL-3.0-or-later | Artwork license issues, author doesn't want others to use its artwork in any way |
@@ -27,17 +31,24 @@ Maybe at some point the authors change this, who knows.
 | [Holonic Systems][]        | ✔️ CC0-1.0          | ❌ Connects to Holon.ist iOS app and communicates over OSC. Not particularly useful for Cardinal |
 | [iggy.labs][]              | ✔️ GPL-3.0-or-later | Poly wavetable osc, selector and cellular automata sequencer |
 | [JA][]                     | ✔️ GPL-3.0-or-later | Large collection of very small (2HP) utility modules. ❌ includes GPL-3.0-only code so possible license conflict |
-| [Kautenja][]               | ✔️ GPL3 or later    | Exposes many classic soundchips to the modular workflow |
+| [Kautenja PotatoChips][]   | ✔️ GPL3 or later    | Exposes many classic soundchips to the modular workflow |
 | [Kilpatrick-Toolbox][]     | ✔️ GPL-3.0-or-later | ❌ Midi utilities and Quadraphonic decoders. Not particularly useful for Cardinal |
+| [KRTPluginA] 		     | ✔️ MIT              | Many polyphonic audio and CV manipulators/manglers |
 | [LOGinstruments][]         | ✔️ BSD-3-Clause     | Cable "labeler", noise gen, unpredictable signal generator, FFT visualizer |
+| [Mental] 		     | ✔️ BSD-3-Clause     | Wide selection of CV and mixer utilities |
+| [MicMusic] 		     | ✔️ MIT              | Simple distortion and Adder |
 | [modular80][]              | ✔️ GPL-3.0-or-later | Two noise/random modules plus "official port" of MTM Radio Music sample player! |
 | [Mojo][]                   | ✔️ GPL-3.0-or-later | Set of animal themed noise/oscillator/distortion modules |
+| [noobhour] 		     | ✔️ BSD-3-Clause     | Attenuators and attenuverters |
 | [ODDSound MTS-ESP][]       | ✔️ 0BSD             | ❌ Modules for using microtonal quantization. Uses midi, so would need work and possibly not doable or re-implementation needed. |
 | [PdArray][]                | ✔️ MIT              | While it has infinite uses, nothing beats the fun of drawing your own waveform. |
 | [Plurm][]                  | ✔️ GPL-3.0-or-later | S&H and Chording sequencer |
 | [QuantalAudio][]           | ✔️ GPL-3.0-or-later | VCO and daisy chainable mixer strips |
+| [RCM]		 	     | ✔️ GPL-2.0-or-later | Controllers and sequencers (piano roll!) |
 | [rebel-tech][]             | ✔️ GPL-2.0-or-later | New cool set of modules with matching HW counterparts |
 | [RJModules][]              | ✔️ MIT              | "complete" system of quirky experimental modules and utilities |
+| [RPJ]		 	     | ✔️ GPL-3.0-or-later | Polyphonic filters, oscillators and more |
+| [Sculpt-O-Sound]	     | ✔️ GPL-3.0-or-later | Two vocoders |
 | [Sequel Sequencers][]      | ✔️ GPL-3.0-or-later |  3 row 8 or 16 step sequencer |
 | [Skrylar][]                | ❌ ???              | A great turing machine (in the eurorack sense) with all of its expanders - a cornerstone of my own patching technique. |
 | [SLM][]                    | ✔️ GPL-3.0-or-later | Seems like a nice modulation/morphing tool, might need work to port to v2 |
@@ -45,6 +56,7 @@ Maybe at some point the authors change this, who knows.
 | [Starling Via][]     	     |✔️ MIT 	           | Incredibly deep modules that sadly too few took the time to learn, as reading the manual is NOT optional, but rewards you with many possibilities |
 | [Stoermelder][]            | ❌ GPL-3.0-only     | Many utilities that should have been built-in features of the rack, such as GLUE, 8Face and µMap. |
 | [Surge][]                  | ✔️ GPL-3.0-or-later | It's Surge! It needs no introduction!! It's so good. |
+| [SynthKit] 		     | ✔️ CC0-1.0	   | Logic utilities, clock dividers and sequencers |
 
 # Artwork Licenses
 
@@ -58,11 +70,15 @@ When * is used, it is meant as wildcard of all files, with potential exceptions 
 | Dintree/*                       | ❌ Custom           | Requires permission for use, artwork license needs complete change |
 | Dintree/fixedsys.ttf            | ❌ ???              | Unlicensed font, has been solved in [Dintree-Virtual#9](https://github.com/hires/Dintree-Virtual/pull/9) |
 
+[3HR]: https://github.com/Geekachuqt/3HR
 [Atelier]: https://github.com/Xenakios/Atelier
+[AlliewayAudio_Freebies]: https://github.com/AlliewayAudio/AlliewayAudio_Freebies
+[az]: https://github.com/azrrik/az-vcv
 [Bark]: https://github.com/Coirt/Bark
 [computerscare]: https://github.com/freddyz/computerscare-vcv-modules
 [Count Modula]: https://github.com/countmodula
 [dBiz]: https://github.com/dBiz/dBiz
+[dbRackModules]: https://github.com/docb/dbRackModules
 [Delexander]: https://github.com/Delexander/Volume1
 [DHE-Modules]: https://github.com/dhemery/DHE-Modules/
 [Dintree]: https://github.com/hires/Dintree-Virtual
@@ -71,17 +87,24 @@ When * is used, it is meant as wildcard of all files, with potential exceptions 
 [Holonic Systems]: https://github.com/hdavid/VCVRack-Holon.ist
 [iggy.labs]: https://github.com/isabelgk/IggyLabsModules
 [JA]: https://github.com/JohannAsbjoernson/JA
-[Kautenja]: https://github.com/Kautenja/PotatoChips
+[Kautenja PotatoChips]: https://github.com/Kautenja/PotatoChips
 [Kilpatrick-Toolbox]: https://github.com/kilpatrickaudio/Kilpatrick-Toolbox
+[KRTPluginA]: https://github.com/jackokring/KRTPluginA
 [LOGinstruments]: https://github.com/LOGUNIVPM/LOGinstruments
+[Mental]: https://github.com/Strum/Strums_Mental_VCV_Modules
+[MicMusic]: https://github.com/very-cool-name/MicMusic-VCV
 [modular80]: https://github.com/cschol/modular80
 [Mojo]: https://github.com/tomdasilva/Mojo
+[noobhour]: https://github.com/NicolasNeubauer/noobhour_modules
 [ODDSound MTS-ESP]: https://github.com/ODDSound/MTS-ESP-VCVRack
 [PdArray]: https://github.com/mgunyho/PdArray
 [Plurm]: https://github.com/terrytheplatypus/Plurm
 [QuantalAudio]: https://github.com/sumpygump/quantal-audio
+[RCM]: https://github.com/Rcomian/rcm-modules
 [rebel-tech]: https://github.com/hemmer/rebel-tech-vcv
 [RJModules]: https://github.com/Miserlou/RJModules/
+[RPJ]: https://github.com/kockie69/RPJ
+[Sculpt-O-Sound]: https://github.com/josbouten/Sculpt-O-Sound
 [Sequel Sequencers]: https://github.com/danieldavies99/sequel
 [SLM]: https://github.com/salvolm84/SLM-vcv-rack
 [Skrylar]: https://github.com/Skrylar/skylights-vcv
@@ -89,3 +112,4 @@ When * is used, it is meant as wildcard of all files, with potential exceptions 
 [Stoermelder]: https://github.com/stoermelder/vcvrack-packone
 [Starling Via]: https://github.com/starlingcode/Via-for-Rack
 [Surge]: https://github.com/surge-synthesizer/surge-rack/
+[SynthKit]: https://github.com/SVModular/SynthKit
