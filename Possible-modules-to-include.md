@@ -28,6 +28,7 @@ Maybe at some point the authors change this, who knows.
 | [Dintree]                  | ✔️ GPL-3.0-or-later | Artwork license issues, author doesn't want others to use its artwork in any way |
 | [docb]                     | ✔️ GPL-3.0-or-later | Formula Editors, sequencers and unique sound generators |
 | [FrozenWasteland][]        | ❌ GPL-3.0-only     | Excellent LFOs, and fantastic tools for microtonal music |
+| [H4N4 Xen Quantizer][]     | ✔️ GPL-3.0-or-later | Provides microtonal quantization via Scala import |
 | [Holonic Systems][]        | ✔️ CC0-1.0          | ❌ Connects to Holon.ist iOS app and communicates over OSC. Not particularly useful for Cardinal |
 | [iggy.labs][]              | ✔️ GPL-3.0-or-later | Poly wavetable osc, selector and cellular automata sequencer |
 | [JA][]                     | ✔️ GPL-3.0-or-later | Large collection of very small (2HP) utility modules. ❌ includes GPL-3.0-only code so possible license conflict |
@@ -40,7 +41,7 @@ Maybe at some point the authors change this, who knows.
 | [modular80][]              | ✔️ GPL-3.0-or-later | Two noise/random modules plus "official port" of MTM Radio Music sample player! |
 | [Mojo][]                   | ✔️ GPL-3.0-or-later | Set of animal themed noise/oscillator/distortion modules |
 | [noobhour] 		     | ✔️ BSD-3-Clause     | Attenuators and attenuverters |
-| [ODDSound MTS-ESP][]       | ✔️ 0BSD             | ❌ Modules for using microtonal quantization. Uses midi, so would need work and possibly not doable or re-implementation needed. |
+| [ODDSound MTS-ESP][]       | ✔️ 0BSD             | ❌ Modules for using microtonal tuning. Uses midi and needs a master plugin for quantization, so would need work and possibly not doable or re-implementation needed. |
 | [PdArray][]                | ✔️ MIT              | While it has infinite uses, nothing beats the fun of drawing your own waveform. |
 | [Plurm][]                  | ✔️ GPL-3.0-or-later | S&H and Chording sequencer |
 | [QuantalAudio][]           | ✔️ GPL-3.0-or-later | VCO and daisy chainable mixer strips |
@@ -84,6 +85,7 @@ When * is used, it is meant as wildcard of all files, with potential exceptions 
 [Dintree]: https://github.com/hires/Dintree-Virtual
 [docb]: https://github.com/docb
 [FrozenWasteland]: https://github.com/almostEric/FrozenWasteland
+[H4N4 Xen Quantizer]: https://github.com/hannakoppelaar/h4n4-modules
 [Holonic Systems]: https://github.com/hdavid/VCVRack-Holon.ist
 [iggy.labs]: https://github.com/isabelgk/IggyLabsModules
 [JA]: https://github.com/JohannAsbjoernson/JA
