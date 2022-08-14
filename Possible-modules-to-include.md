@@ -40,7 +40,7 @@ Maybe at some point the authors change this, who knows.
 | [MicMusic] 		     | ✔️ MIT              | Simple distortion and Adder |
 | [modular80][]              | ✔️ GPL-3.0-or-later | Two noise/random modules plus "official port" of MTM Radio Music sample player! |
 | [Mojo][]                   | ✔️ GPL-3.0-or-later | Set of animal themed noise/oscillator/distortion modules |
-| [monome] 		     | ✔️ GPL-2            | PRERELEASE modules of (some of) the Eurorack modules and control hardware manufactured by Monome |
+| [monome] 		     | ❌ GPL-2            | PRERELEASE modules of (some of) the Eurorack modules and control hardware manufactured by Monome |
 | [noobhour] 		     | ✔️ BSD-3-Clause     | Attenuators and attenuverters |
 | [ODDSound MTS-ESP][]       | ✔️ 0BSD             | ❌ Modules for using microtonal tuning. Uses midi and needs a master plugin for quantization, so would need work and possibly not doable or re-implementation needed. |
 | [PdArray][]                | ✔️ MIT              | While it has infinite uses, nothing beats the fun of drawing your own waveform. |
@@ -59,6 +59,7 @@ Maybe at some point the authors change this, who knows.
 | [Stoermelder][]            | ❌ GPL-3.0-only     | Many utilities that should have been built-in features of the rack, such as GLUE, 8Face and µMap. |
 | [Surge][]                  | ✔️ GPL-3.0-or-later | It's Surge! It needs no introduction!! It's so good. |
 | [SynthKit] 		     | ✔️ CC0-1.0	   | Logic utilities, clock dividers and sequencers |
+| [Trowasoft] 		     | ✔️ ? but seems OK   | Multiwave osc module & Cool Multiscope module + SEQ  and utilities in a pack.|
 
 # Artwork Licenses
 
@@ -117,3 +118,4 @@ When * is used, it is meant as wildcard of all files, with potential exceptions 
 [Starling Via]: https://github.com/starlingcode/Via-for-Rack
 [Surge]: https://github.com/surge-synthesizer/surge-rack/
 [SynthKit]: https://github.com/SVModular/SynthKit
+[Trowasoft] : https://github.com/j4s0n-c/trowaSoft-VCV
