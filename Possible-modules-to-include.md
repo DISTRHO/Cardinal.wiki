@@ -40,8 +40,8 @@ Maybe at some point the authors change this, who knows.
 | [MicMusic] 		     | ✔️ MIT              | Simple distortion and Adder |
 | [modular80][]              | ✔️ GPL-3.0-or-later | Two noise/random modules plus "official port" of MTM Radio Music sample player! |
 | [Mojo][]                   | ✔️ GPL-3.0-or-later | Set of animal themed noise/oscillator/distortion modules |
-| [noobhour] 		     | ✔️ BSD-3-Clause     | Attenuators and attenuverters |
 | [monome] 		     | ✔️ GPL-2            | PRERELEASE modules of (some of) the Eurorack modules and control hardware manufactured by Monome |
+| [noobhour] 		     | ✔️ BSD-3-Clause     | Attenuators and attenuverters |
 | [ODDSound MTS-ESP][]       | ✔️ 0BSD             | ❌ Modules for using microtonal tuning. Uses midi and needs a master plugin for quantization, so would need work and possibly not doable or re-implementation needed. |
 | [PdArray][]                | ✔️ MIT              | While it has infinite uses, nothing beats the fun of drawing your own waveform. |
 | [Plurm][]                  | ✔️ GPL-3.0-or-later | S&H and Chording sequencer |
@@ -98,8 +98,8 @@ When * is used, it is meant as wildcard of all files, with potential exceptions 
 [MicMusic]: https://github.com/very-cool-name/MicMusic-VCV
 [modular80]: https://github.com/cschol/modular80
 [Mojo]: https://github.com/tomdasilva/Mojo
-[noobhour]: https://github.com/NicolasNeubauer/noobhour_modules
 [monome]: https://github.com/Dewb/monome-rack
+[noobhour]: https://github.com/NicolasNeubauer/noobhour_modules
 [ODDSound MTS-ESP]: https://github.com/ODDSound/MTS-ESP-VCVRack
 [PdArray]: https://github.com/mgunyho/PdArray
 [Plurm]: https://github.com/terrytheplatypus/Plurm
