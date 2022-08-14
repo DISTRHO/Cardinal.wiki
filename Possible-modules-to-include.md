@@ -28,7 +28,7 @@ Maybe at some point the authors change this, who knows.
 | [Dintree]                  | ✔️ GPL-3.0-or-later | Artwork license issues, author doesn't want others to use its artwork in any way |
 | [docb]                     | ✔️ GPL-3.0-or-later | Formula Editors, sequencers and unique sound generators |
 | [FrozenWasteland][]        | ❌ GPL-3.0-only     | Excellent LFOs, and fantastic tools for microtonal music |
-| [H4N4 Xen Quantizer][]     | ✔️ GPL-3.0-or-later | Provides microtonal quantization via Scala import |
+| [H4N4 Xen Quantizer][]     | ✔️ GPL-3.0-or-later | Provides microtonal quantization via Scala import. Needs a patch for async file dialogs. |
 | [Holonic Systems][]        | ✔️ CC0-1.0          | ❌ Connects to Holon.ist iOS app and communicates over OSC. Not particularly useful for Cardinal |
 | [iggy.labs][]              | ✔️ GPL-3.0-or-later | Poly wavetable osc, selector and cellular automata sequencer |
 | [JA][]                     | ✔️ GPL-3.0-or-later | Large collection of very small (2HP) utility modules. ❌ includes GPL-3.0-only code so possible license conflict |
@@ -60,7 +60,7 @@ Maybe at some point the authors change this, who knows.
 | [Stoermelder][]            | ❌ GPL-3.0-only     | Many utilities that should have been built-in features of the rack, such as GLUE, 8Face and µMap. |
 | [Surge][]                  | ✔️ GPL-3.0-or-later | It's Surge! It needs no introduction!! It's so good. |
 | [SynthKit] 		     | ✔️ CC0-1.0	   | Logic utilities, clock dividers and sequencers |
-| [Trowasoft] 		     | ✔️ BSD-3-Clause   | Multiwave osc module & Cool Multiscope module + SEQ  and utilities in a pack.|
+| [Trowasoft] 		     | ✔️ BSD-3-Clause   | Multiwave osc module & Cool Multiscope module + SEQ  and utilities in a pack. Fonts need license info and vetting.|
 
 # Artwork Licenses
 
