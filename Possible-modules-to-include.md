@@ -38,6 +38,7 @@ Maybe at some point the authors change this, who knows.
 | [LOGinstruments][]         | ✔️ BSD-3-Clause     | Cable "labeler", noise gen, unpredictable signal generator, FFT visualizer |
 | [Mental] 		     | ✔️ BSD-3-Clause     | Wide selection of CV and mixer utilities |
 | [MicMusic] 		     | ✔️ MIT              | Simple distortion and Adder |
+| [Milkrack] 		     | ✔️ LGPL             | The really cool Milkdrop Winamp oldschool visulisation in Rack |
 | [modular80][]              | ✔️ GPL-3.0-or-later | Two noise/random modules plus "official port" of MTM Radio Music sample player! |
 | [Mojo][]                   | ✔️ GPL-3.0-or-later | Set of animal themed noise/oscillator/distortion modules |
 | [monome] 		     | ❌ GPL-2            | PRERELEASE modules of (some of) the Eurorack modules and control hardware manufactured by Monome |
@@ -97,6 +98,7 @@ When * is used, it is meant as wildcard of all files, with potential exceptions 
 [LOGinstruments]: https://github.com/LOGUNIVPM/LOGinstruments
 [Mental]: https://github.com/Strum/Strums_Mental_VCV_Modules
 [MicMusic]: https://github.com/very-cool-name/MicMusic-VCV
+[Milkrack]: https://github.com/korfuri/Milkrack
 [modular80]: https://github.com/cschol/modular80
 [Mojo]: https://github.com/tomdasilva/Mojo
 [monome]: https://github.com/Dewb/monome-rack
