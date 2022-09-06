@@ -28,7 +28,7 @@ Maybe at some point the authors change this, who knows.
 | [Dintree]                  | ✔️ GPL-3.0-or-later | Artwork license issues, author doesn't want others to use its artwork in any way |
 | [docb]                     | ✔️ GPL-3.0-or-later | Formula Editors, sequencers and unique sound generators |
 | [FrozenWasteland][]        | ❌ GPL-3.0-only     | Excellent LFOs, and fantastic tools for microtonal music |
-| [Geodesics][]              | ❌ GPL-3.0-only     | Great for creating generative music |
+| [[Geodesics]               | ❌ GPL-3.0-only     | Great for creating generative music |
 | [H4N4 Xen Quantizer][]     | ✔️ GPL-3.0-or-later | Provides microtonal quantization via Scala import. Needs a patch for async file dialogs. |
 | [Holonic Systems][]        | ✔️ CC0-1.0          | ❌ Connects to Holon.ist iOS app and communicates over OSC. Not particularly useful for Cardinal |
 | [iggy.labs][]              | ✔️ GPL-3.0-or-later | Poly wavetable osc, selector and cellular automata sequencer |
