@@ -117,7 +117,7 @@ When * is used, it is meant as wildcard of all files, with potential exceptions 
 [Sequel Sequencers]: https://github.com/danieldavies99/sequel
 [SLM]: https://github.com/salvolm84/SLM-vcv-rack
 [Skrylar]: https://github.com/Skrylar/skylights-vcv
-[Squinky Labs]: https://github.com/squinkylabs/SquinkyVCV
+[Squinky Labs]: https://github.com/squinkylabs/SquinkyVCV-main
 [Stoermelder]: https://github.com/stoermelder/vcvrack-packone
 [Starling Via]: https://github.com/starlingcode/Via-for-Rack
 [Surge]: https://github.com/surge-synthesizer/surge-rack/
