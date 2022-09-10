@@ -15,6 +15,7 @@ Maybe at some point the authors change this, who knows.
 | Plugin | License | One good reason to include it |
 | - | - | - |
 | [3HR]         	     | ✔️ GPL-3.0-or-later | Various interesting delay/filter/oscillator/cv utils |
+| [AetrionModular]       | ✔️ GPL-3.0-or-later | Polyphonic cv/gate recorder/sequencer |
 | [AlliewayAudio_Freebies]   | ✔️ GPL-3.0-or-later | 1:1 digital recreation of Mannequins 'Cold Mac' esoteric macro-utility |
 | [az]			     | ✔️ GPL-3.0-or-later | Sequencer/Arpeggiator and slime mold visualizer |
 | [Atelier][]                | ✔️ GPL-3.0-or-later | Highly requested, great sounding module. A fork of Plaits/Macro Oscillator |
@@ -76,6 +77,7 @@ When * is used, it is meant as wildcard of all files, with potential exceptions 
 | Dintree/fixedsys.ttf            | ❌ ???              | Unlicensed font, has been solved in [Dintree-Virtual#9](https://github.com/hires/Dintree-Virtual/pull/9) |
 
 [3HR]: https://github.com/Geekachuqt/3HR
+[AetrionModular]: https://github.com/aetrion-music/aetrion-modular
 [Atelier]: https://github.com/Xenakios/Atelier
 [AlliewayAudio_Freebies]: https://github.com/AlliewayAudio/AlliewayAudio_Freebies
 [az]: https://github.com/azrrik/az-vcv
