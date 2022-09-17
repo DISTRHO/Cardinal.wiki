@@ -53,7 +53,7 @@ Maybe at some point the authors change this, who knows.
 | [rebel-tech][]             | ✔️ GPL-2.0-or-later | New cool set of modules with matching HW counterparts |
 | [RJModules][]              | ✔️ MIT              | "complete" system of quirky experimental modules and utilities |
 | [RPJ]		 	     | ✔️ GPL-3.0-or-later | Polyphonic filters, oscillators and more |
-| [Sckitam][]                | ❌ GPL-3.0-only     | WDelay (WaveguideDelay) is the basic building block required for waveguide sound synthesis |
+| [Sckitam][]                | ❌ GPL-3.0-only     | WDelay (WaveguideDelay) is the basic building block required for waveguide sound synthesis (physical modelling) |
 | [Sculpt-O-Sound]	     | ✔️ GPL-3.0-or-later | Two vocoders |
 | [Sequel Sequencers][]      | ✔️ GPL-3.0-or-later |  3 row 8 or 16 step sequencer |
 | [Skrylar][]                | ❌ ???              | A great turing machine (in the eurorack sense) with all of its expanders - a cornerstone of my own patching technique. |
