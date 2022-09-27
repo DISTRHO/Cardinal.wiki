@@ -28,6 +28,7 @@ Maybe at some point the authors change this, who knows.
 | [DHE-Modules][]            | ✔️ MIT              | "complete" system. very brightly colored (needs "work" for dark-mode)  |
 | [Dintree]                  | ✔️ GPL-3.0-or-later | Artwork license issues, author doesn't want others to use its artwork in any way |
 | [docb]                     | ✔️ GPL-3.0-or-later | Formula Editors, sequencers and unique sound generators |
+| [Formula by Frank Buss]    | ✔️ BSD-2-Clause     | Versatile tool for combining CVs using a freely editable formula |
 | [FrozenWasteland][]        | ❌ GPL-3.0-only     | Excellent LFOs, and fantastic tools for microtonal music |
 | [Geodesics]                | ❌ GPL-3.0-only     | Great for creating generative music |
 | [H4N4 Xen Quantizer][]     | ✔️ GPL-3.0-or-later | Provides microtonal quantization via Scala import. Needs a patch for async file dialogs. |
@@ -91,6 +92,7 @@ When * is used, it is meant as wildcard of all files, with potential exceptions 
 [DHE-Modules]: https://github.com/dhemery/DHE-Modules/
 [Dintree]: https://github.com/hires/Dintree-Virtual
 [docb]: https://github.com/docb
+[Formula by Frank Buss]: https://github.com/FrankBuss/FrankBussRackPlugin
 [FrozenWasteland]: https://github.com/almostEric/FrozenWasteland
 [Geodesics]: https://github.com/MarcBoule/Geodesics
 [H4N4 Xen Quantizer]: https://github.com/hannakoppelaar/h4n4-modules
