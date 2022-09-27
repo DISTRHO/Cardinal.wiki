@@ -22,7 +22,6 @@ Maybe at some point the authors change this, who knows.
 | [Bark][]                   | ✔️ BSD-4-Clause     | Modulators, polyphonic S&H and utils. ❌ not actually BSD-4-Clause license, but some custom 4th clause that prohibits commercial use: problematic! |
 | [computerscare][]          | ✔️ BSD-3-Clause     | Eclectic set of poly sequencers and utilities |
 | [Count Modula][]           | ❌ GPL-3.0-only     |A lot of great tools for building/recreating synths in virtual. |
-| [dBiz][]                   | ✔️ BSD-3-Clause     | "complete" system. many VCO and VCA. "west coast"? |
 | [dbRackModules] 	     | ✔️ GPL-3.0-or-later | Polyphonic oscillators, scalers, randomizers, effects etc. Too many to cover  |
 | [Delexander][]             | ❌ GPL-3.0-only     | A very unique tool for FM |
 | [DHE-Modules][]            | ✔️ MIT              | "complete" system. very brightly colored (needs "work" for dark-mode)  |
@@ -73,8 +72,6 @@ When * is used, it is meant as wildcard of all files, with potential exceptions 
 | Filename | License | Additional notes |
 | - | - | - |
 | Atelier/*                       | ❌ Custom           | Copyright © Pyer 2020, permission to use has been requested but not yet received |
-| dBiz/DOTMATRI.TTF               | ❌ Freeware         | comes from https://dionaea.com/information/fonts.php which says the font is "freeware". This is not a valid license, it is questionable if CC-BY and freeware are even allowed to mix. Must be replaced for use in cardinal |
-| dBiz/Rounded_elegance.ttf       | ???                 | Details on https://www.dafont.com/rounded-elegance.font; Seems to be a fix of 3 other fonts - "Giorgio", "Abeat By Ky" and "Ukiji"; On the [comments](https://www.dafont.com/font-comment.php?file=rounded_elegance) the author says: "I inform everyone that this source is free for any type of use, whether private, public or commercial. Make a good use."; This is not a legally valid license. We need to check the other 3 fonts it is based on. |
 | Dintree/*                       | ❌ Custom           | Requires permission for use, artwork license needs complete change |
 | Dintree/fixedsys.ttf            | ❌ ???              | Unlicensed font, has been solved in [Dintree-Virtual#9](https://github.com/hires/Dintree-Virtual/pull/9) |
 
@@ -86,7 +83,6 @@ When * is used, it is meant as wildcard of all files, with potential exceptions 
 [Bark]: https://github.com/Coirt/Bark
 [computerscare]: https://github.com/freddyz/computerscare-vcv-modules
 [Count Modula]: https://github.com/countmodula
-[dBiz]: https://github.com/dBiz/dBiz
 [dbRackModules]: https://github.com/docb/dbRackModules
 [Delexander]: https://github.com/Delexander/Volume1
 [DHE-Modules]: https://github.com/dhemery/DHE-Modules/
