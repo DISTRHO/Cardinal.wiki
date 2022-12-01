@@ -50,7 +50,6 @@ Maybe at some point the authors change this, who knows.
 | [Plurm][]                  | ✔️ GPL-3.0-or-later | S&H and Chording sequencer |
 | [QuantalAudio][]           | ✔️ GPL-3.0-or-later | VCO and daisy chainable mixer strips |
 | [RCM]		 	     | ✔️ GPL-2.0-or-later | Controllers and sequencers (piano roll!) |
-| [rebel-tech][]             | ✔️ GPL-2.0-or-later | New cool set of modules with matching HW counterparts |
 | [RJModules][]              | ✔️ MIT              | "complete" system of quirky experimental modules and utilities |
 | [RPJ]		 	     | ✔️ GPL-3.0-or-later | Polyphonic filters, oscillators and more |
 | [Sckitam][]                | ❌ GPL-3.0-only     | WDelay (WaveguideDelay) is the basic building block required for waveguide sound synthesis (physical modelling) |
@@ -110,7 +109,6 @@ When * is used, it is meant as wildcard of all files, with potential exceptions 
 [Plurm]: https://github.com/terrytheplatypus/Plurm
 [QuantalAudio]: https://github.com/sumpygump/quantal-audio
 [RCM]: https://github.com/Rcomian/rcm-modules
-[rebel-tech]: https://github.com/hemmer/rebel-tech-vcv
 [RJModules]: https://github.com/Miserlou/RJModules/
 [RPJ]: https://github.com/kockie69/RPJ
 [Sckitam]: https://github.com/philippesalembier/SckitamVCV
