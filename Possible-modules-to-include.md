@@ -59,7 +59,6 @@ Maybe at some point the authors change this, who knows.
 | [SLM][]                    | ✔️ GPL-3.0-or-later | Seems like a nice modulation/morphing tool, might need work to port to v2 |
 | [Squinky Labs][]           | ❌ GPL-3.0-only     | Some of the best open-source oscillators and filters |
 | [Starling Via][]     	     |✔️ MIT 	           | Incredibly deep modules that sadly too few took the time to learn, as reading the manual is NOT optional, but rewards you with many possibilities |
-| [Surge][]                  | ✔️ GPL-3.0-or-later | It's Surge! It needs no introduction!! It's so good. |
 | [SynthKit] 		     | ✔️ CC0-1.0	   | Logic utilities, clock dividers and sequencers |
 | [Trowasoft] 		     | ✔️ BSD-3-Clause   | Multiwave osc module & Cool Multiscope module + SEQ  and utilities in a pack. Fonts need license info and vetting.|
 
@@ -118,6 +117,5 @@ When * is used, it is meant as wildcard of all files, with potential exceptions 
 [Skrylar]: https://github.com/Skrylar/skylights-vcv
 [Squinky Labs]: https://github.com/squinkylabs/SquinkyVCV-main
 [Starling Via]: https://github.com/starlingcode/Via-for-Rack
-[Surge]: https://github.com/surge-synthesizer/surge-rack/
 [SynthKit]: https://github.com/SVModular/SynthKit
 [Trowasoft]: https://github.com/j4s0n-c/trowaSoft-VCV
