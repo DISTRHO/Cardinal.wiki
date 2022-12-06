@@ -52,6 +52,7 @@ Maybe at some point the authors change this, who knows.
 | [RCM]		 	     | ✔️ GPL-2.0-or-later | Controllers and sequencers (piano roll!) |
 | [RJModules][]              | ✔️ MIT              | "complete" system of quirky experimental modules and utilities |
 | [RPJ]		 	     | ✔️ GPL-3.0-or-later | Polyphonic filters, oscillators and more |
+| [Sapphire][]               | ✔️ GPL-3.0-or-later | Physical simulation filter/generator: see [Omri Cohen video](https://www.youtube.com/watch?v=DEoMeNHOVgE) |
 | [Sckitam][]                | ❌ GPL-3.0-only     | WDelay (WaveguideDelay) is the basic building block required for waveguide sound synthesis (physical modelling) |
 | [Sculpt-O-Sound]	     | ✔️ GPL-3.0-or-later | Two vocoders |
 | [Sequel Sequencers][]      | ✔️ GPL-3.0-or-later |  3 row 8 or 16 step sequencer |
@@ -110,6 +111,7 @@ When * is used, it is meant as wildcard of all files, with potential exceptions 
 [RCM]: https://github.com/Rcomian/rcm-modules
 [RJModules]: https://github.com/Miserlou/RJModules/
 [RPJ]: https://github.com/kockie69/RPJ
+[Sapphire]: https://github.com/cosinekitty/sapphire
 [Sckitam]: https://github.com/philippesalembier/SckitamVCV
 [Sculpt-O-Sound]: https://github.com/josbouten/Sculpt-O-Sound
 [Sequel Sequencers]: https://github.com/danieldavies99/sequel
