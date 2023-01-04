@@ -25,6 +25,7 @@ Maybe at some point the authors change this, who knows.
 | [dbRackModules] 	     | ✔️ GPL-3.0-or-later | Polyphonic oscillators, scalers, randomizers, effects etc. Too many to cover  |
 | [Delexander][]             | ❌ GPL-3.0-only     | A very unique tool for FM |
 | [DHE-Modules][]            | ✔️ MIT              | "complete" system. very brightly colored (needs "work" for dark-mode)  |
+| [Digital-Apothecary][]     | ✔️ GPL-3.0-or-later | An assortment of unique modules with a unique theme
 | [Dintree]                  | ✔️ GPL-3.0-or-later | Artwork license issues, author doesn't want others to use its artwork in any way |
 | [docb]                     | ✔️ GPL-3.0-or-later | Formula Editors, sequencers and unique sound generators |
 | [Formula by Frank Buss]    | ✔️ BSD-2-Clause     | Versatile tool for combining CVs using a freely editable formula |
@@ -84,6 +85,7 @@ When * is used, it is meant as wildcard of all files, with potential exceptions 
 [dbRackModules]: https://github.com/docb/dbRackModules
 [Delexander]: https://github.com/Delexander/Volume1
 [DHE-Modules]: https://github.com/dhemery/DHE-Modules/
+[Digital-Apothecary]: https://github.com/evanedwardsgit/Digital-Apothecary
 [Dintree]: https://github.com/hires/Dintree-Virtual
 [docb]: https://github.com/docb
 [Formula by Frank Buss]: https://github.com/FrankBuss/FrankBussRackPlugin
