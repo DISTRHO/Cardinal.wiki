@@ -39,7 +39,7 @@ Maybe at some point the authors change this, who knows.
 | [Kilpatrick-Toolbox][]     | ✔️ GPL-3.0-or-later | ❌ Midi utilities and Quadraphonic decoders. Not particularly useful for Cardinal |
 | [KRTPluginA] 		     | ✔️ MIT              | Many polyphonic audio and CV manipulators/manglers |
 | [LOGinstruments][]         | ✔️ BSD-3-Clause     | Cable "labeler", noise gen, unpredictable signal generator, FFT visualizer |
-| [LifeFormModular][https://github.com/TimeControlledOrganism/LifeFormModular]        | ✔️ MIT              | Nice plugins |
+| [LifeFormModular](https://github.com/TimeControlledOrganism/LifeFormModular)        | ✔️ MIT              | Nice plugins |
 | [Mental] 		     | ✔️ BSD-3-Clause     | Wide selection of CV and mixer utilities |
 | [MicMusic] 		     | ✔️ MIT              | Simple distortion and Adder |
 | [Milkrack] 		     | ✔️ LGPL             | The really cool Milkdrop Winamp oldschool visulisation in Rack |
