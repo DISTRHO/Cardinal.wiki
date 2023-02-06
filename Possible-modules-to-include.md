@@ -16,6 +16,7 @@ Maybe at some point the authors change this, who knows.
 | - | - | - |
 | [3HR]         	     | ✔️ GPL-3.0-or-later | Various interesting delay/filter/oscillator/cv utils |
 | [AetrionModular]       | ✔️ GPL-3.0-or-later | Polyphonic cv/gate recorder/sequencer |
+| [Airwindows Suite for Rack][]  | ✔️ MIT | All the 300+ Airwindows effects imported to VCV Rack as a single module  |
 | [AlliewayAudio_Freebies]   | ✔️ GPL-3.0-or-later | 1:1 digital recreation of Mannequins 'Cold Mac' esoteric macro-utility |
 | [az]			     | ✔️ GPL-3.0-or-later | Sequencer/Arpeggiator and slime mold visualizer |
 | [Atelier][]                | ✔️ GPL-3.0-or-later | Highly requested, great sounding module. A fork of Plaits/Macro Oscillator |
@@ -77,6 +78,7 @@ When * is used, it is meant as wildcard of all files, with potential exceptions 
 
 [3HR]: https://github.com/Geekachuqt/3HR
 [AetrionModular]: https://github.com/aetrion-music/aetrion-modular
+[Airwindows Suite for Rack]: https://github.com/baconpaul/airwin2rack
 [Atelier]: https://github.com/Xenakios/Atelier
 [AlliewayAudio_Freebies]: https://github.com/AlliewayAudio/AlliewayAudio_Freebies
 [az]: https://github.com/azrrik/az-vcv
