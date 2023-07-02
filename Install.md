@@ -70,6 +70,10 @@ Patches are welcome for fixing system-specific bugs, as long as they do not brea
 Available in the official repositories as `cardinal` (which installs JACK standalone, LV2, VST2 and VST3).  
 If you rather have a specific version only, install `cardinal-jack`, `cardinal-lv2`, etc individually.
 
+## Fedora
+
+Available in the [Audinux](https://audinux.github.io/) repository on Copr, as `cardinal` (standalone), `lv2-cardinal`, `vst-cardinal` (VST2), `vst3-cardinal`, and `clap-cardinal` packages.
+
 ## FreeBSD
 
 Available as [FreeBSD port](https://cgit.freebsd.org/ports/tree/audio/cardinal), simply run `pkg install cardinal` to install it.
