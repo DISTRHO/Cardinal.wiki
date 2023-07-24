@@ -33,7 +33,6 @@ Maybe at some point the authors change this, who knows.
 | [FrozenWasteland][]        | ❌ GPL-3.0-only     | Excellent LFOs, and fantastic tools for microtonal music |
 | [fv1-emu][]                | ✔️ GPL-3.0-or-later | Spin Semi FV-1 DSP chip emulator |
 | [Geodesics]                | ❌ GPL-3.0-only     | Great for creating generative music |
-| [H4N4 Xen Quantizer][]     | ✔️ GPL-3.0-or-later | Provides microtonal quantization via Scala import. Needs a patch for async file dialogs. |
 | [Holonic Systems][]        | ✔️ CC0-1.0          | ❌ Connects to Holon.ist iOS app and communicates over OSC. Not particularly useful for Cardinal |
 | [iggy.labs][]              | ✔️ GPL-3.0-or-later | Poly wavetable osc, selector and cellular automata sequencer |
 | [JA][]                     | ✔️ GPL-3.0-or-later | Large collection of very small (2HP) utility modules. ❌ includes GPL-3.0-only code so possible license conflict |
@@ -96,7 +95,6 @@ When * is used, it is meant as wildcard of all files, with potential exceptions 
 [FrozenWasteland]: https://github.com/almostEric/FrozenWasteland
 [fv1-emu]: https://github.com/eh2k/vcvrack-fv1-emu
 [Geodesics]: https://github.com/MarcBoule/Geodesics
-[H4N4 Xen Quantizer]: https://github.com/hannakoppelaar/h4n4-modules
 [Holonic Systems]: https://github.com/hdavid/VCVRack-Holon.ist
 [iggy.labs]: https://github.com/isabelgk/IggyLabsModules
 [JA]: https://github.com/JohannAsbjoernson/JA
