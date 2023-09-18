@@ -62,6 +62,7 @@ Maybe at some point the authors change this, who knows.
 | [Squinky Labs][]           | ❌ GPL-3.0-only     | Some of the best open-source oscillators and filters |
 | [Starling Via][]     	     |✔️ MIT 	           | Incredibly deep modules that sadly too few took the time to learn, as reading the manual is NOT optional, but rewards you with many possibilities |
 | [SynthKit] 		     | ✔️ CC0-1.0	   | Logic utilities, clock dividers and sequencers |
+| [T's Musical Tools] | ✔️ MIT | Contains a calendar module that generates signals based on date/time, plus utilities for working with polyphonic signals |
 | [Trowasoft] 		     | ✔️ BSD-3-Clause   | Multiwave osc module & Cool Multiscope module + SEQ  and utilities in a pack. Fonts need license info and vetting.|
 
 # Artwork Licenses
@@ -124,4 +125,5 @@ When * is used, it is meant as wildcard of all files, with potential exceptions 
 [Squinky Labs]: https://github.com/squinkylabs/SquinkyVCV-main
 [Starling Via]: https://github.com/starlingcode/Via-for-Rack
 [SynthKit]: https://github.com/SVModular/SynthKit
+[T's Musical Tools]: https://github.com/Jadael/TMT
 [Trowasoft]: https://github.com/j4s0n-c/trowaSoft-VCV
