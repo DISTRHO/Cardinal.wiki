@@ -70,6 +70,7 @@ Maybe at some point the authors change this, who knows.
 | [NocturnalEncoder]          | ✔️ BSD-3-Clause     | Decoders physical audio interfaces, like Expert Sleepers? |
 | [noobhour]                  | ✔️ BSD-3-Clause     | Attenuators and attenuverters |
 | [NoraCodes]                 | ✔️ ISC              | 555 like oscillators (Rack 1) |
+| [NullPath]                  | ✔️ GPL-3.0-or-later | Small set of interesting modules with an emphasis on randomness |
 | [ODDSound MTS-ESP]          | ✔️ 0BSD             | ❌ Modules for using microtonal tuning. Uses midi and needs a master plugin for quantization, so would need work and possibly not doable or re-implementation needed. |
 | [Ohmer]                     | ✔️ BSD-3-Clause     | Clock generators/modulators, poly utilities, blanks |
 | [PdArray]                   | ✔️ MIT              | While it has infinite uses, nothing beats the fun of drawing your own waveform. |
@@ -167,6 +168,7 @@ When * is used, it is meant as wildcard of all files, with potential exceptions 
 [NocturnalEncoder]: https://github.com/djpeterso23662/NocturnalEncoder
 [noobhour]: https://github.com/NicolasNeubauer/noobhour_modules
 [NoraCodes]: https://github.com/NoraCodes/fives
+[NullPath]: https://github.com/alefnull/NullPath
 [ODDSound MTS-ESP]: https://github.com/ODDSound/MTS-ESP-VCVRack
 [Ohmer]: https://github.com/DomiKamu/Ohmer
 [PdArray]: https://github.com/mgunyho/PdArray
