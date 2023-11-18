@@ -90,6 +90,7 @@ Maybe at some point the authors change this, who knows.
 | [Squinky Labs]              | ❌ GPL-3.0-only     | Some of the best open-source oscillators and filters |
 | [Stalys]                    | ✔️ GPL-3.0-or-later | Mostly utilities based around logic and waveshaping |
 | [Starling Via]              | ✔️ MIT              | Incredibly deep modules that sadly too few took the time to learn, as reading the manual is NOT optional, but rewards you with many possibilities |
+| [StochasticTelegraph]       | ✔️ GPL-3.0-or-later | Modules with an emphasis on generative and self-regulating structure. Procedural programming module BASICally is very neat! |
 | [StochKit]                  | ✔️ GPL-3.0-or-later | Granular VCOs and a kind of delay |
 | [StudioSixPlusOne]          | ✔️ GPL-3.0-or-later | Mostly polyphonic utilities, filters and sequencers |
 | [SynthKit]                  | ✔️ CC0-1.0          | Logic utilities, clock dividers and sequencers |
@@ -190,6 +191,7 @@ When * is used, it is meant as wildcard of all files, with potential exceptions 
 [Squinky Labs]: https://github.com/squinkylabs/SquinkyVCV-main
 [Stalys]: https://github.com/denischevalier/StalysVCVPlugin
 [Starling Via]: https://github.com/starlingcode/Via-for-Rack
+[StochasticTelegraph]: https://github.com/mahlenmorris/VCVRack
 [StochKit]: https://github.com/smbddha/sb-StochKit
 [StudioSixPlusOne]: https://github.com/StudioSixPlusOne/rack-modules
 [SynthKit]: https://github.com/SVModular/SynthKit
