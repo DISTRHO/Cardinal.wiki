@@ -18,6 +18,7 @@ Maybe at some point the authors change this, who knows.
 | [Admiral]                   | ✔️ MIT              | Utilities (Rack 1) |
 | [AetrionModular]            | ✔️ GPL-3.0-or-later | Polyphonic cv/gate recorder/sequencer |
 | [Agave]                     | ✔️ CC0-1.0          | Filters and noise generator |
+| [Ahornberg]                 | ✔️ GPL-3.0-or-later | Various utilities |
 | [Airwindows Suite for Rack] | ✔️ MIT              | All the 300+ Airwindows effects imported to VCV Rack as a single module  |
 | [AlliewayAudio_Freebies]    | ✔️ GPL-3.0-or-later | 1:1 digital recreation of Mannequins 'Cold Mac' esoteric macro-utility |
 | [alto777_LFSR]              | ✔️ BSD-3-Clause     | Mostly sequencers (Rack 1) |
@@ -117,6 +118,7 @@ When * is used, it is meant as wildcard of all files, with potential exceptions 
 [Admiral]: https://github.com/wapiflapi/admiral
 [AetrionModular]: https://github.com/aetrion-music/aetrion-modular
 [Agave]: https://github.com/jatinchowdhury18/Agave
+[Ahornberg]: https://github.com/Ahornberg/Ahornberg-VCV-Modules
 [Airwindows Suite for Rack]: https://github.com/baconpaul/airwin2rack
 [Atelier]: https://github.com/Xenakios/Atelier
 [AlliewayAudio_Freebies]: https://github.com/AlliewayAudio/AlliewayAudio_Freebies
