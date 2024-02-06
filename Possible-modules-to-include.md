@@ -81,7 +81,7 @@ Maybe at some point the authors change this, who knows.
 | [ReTunesFree]               | ✔️ GPL-3.0-or-later | Clock splitter, counters and patterns for four beats per bar (Rack 1) |
 | [RCM]                       | ✔️ GPL-2.0-or-later | Controllers and sequencers (piano roll!) |
 | [RJModules]                 | ✔️ MIT              | "complete" system of quirky experimental modules and utilities |
-| [RPJ]                       | ✔️ GPL-3.0-or-later | Polyphonic filters, oscillators and more |
+| [RPJ]                       | ✔️ GPL-3.0-or-later | Polyphonic filters (Milkdrop visualiser with CV ins), oscillators and more |
 | [Sculpt-O-Sound]            | ✔️ GPL-3.0-or-later | Two vocoders |
 | [Sequel Sequencers]         | ✔️ GPL-3.0-or-later | 3 row 8 or 16 step sequencer |
 | [Sha#Bang! Modules]         | ❌ GPL-3.0-only     | Nice collection of modules, including quantized probabilistic sequencers, percussion, LFO, etc |
