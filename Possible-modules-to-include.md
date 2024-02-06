@@ -81,7 +81,7 @@ Maybe at some point the authors change this, who knows.
 | [ReTunesFree]               | ✔️ GPL-3.0-or-later | Clock splitter, counters and patterns for four beats per bar (Rack 1) |
 | [RCM]                       | ✔️ GPL-2.0-or-later | Controllers and sequencers (piano roll!) |
 | [RJModules]                 | ✔️ MIT              | "complete" system of quirky experimental modules and utilities |
-| [RPJ]                       | ✔️ GPL-3.0-or-later | Polyphonic filters (Milkdrop visualiser with CV ins), oscillators and more |
+| [RPJ]                       | ✔️ GPL-3.0-or-later | Polyphonic filters (_Milkdrop visualiser with CV ins_ ****), oscillators and more |
 | [Sculpt-O-Sound]            | ✔️ GPL-3.0-or-later | Two vocoders |
 | [Sequel Sequencers]         | ✔️ GPL-3.0-or-later | 3 row 8 or 16 step sequencer |
 | [Sha#Bang! Modules]         | ❌ GPL-3.0-only     | Nice collection of modules, including quantized probabilistic sequencers, percussion, LFO, etc |
@@ -189,7 +189,7 @@ When * is used, it is meant as wildcard of all files, with potential exceptions 
 [Sculpt-O-Sound]: https://github.com/josbouten/Sculpt-O-Sound
 [Sequel Sequencers]: https://github.com/danieldavies99/sequel
 [Sha#Bang! Modules]: https://github.com/jeremymuller/Sha-Bang-Modules
-[Sickozell]: (http://www.sickozell.org/)
+[Sickozell]: https://github.com/sickozell/SickoCV
 [SignalFlux]: https://github.com/signal-flux/Signal-Flux-VCV-Rack-Modules
 [SLM]: https://github.com/salvolm84/SLM-vcv-rack
 [Skrylar]: https://github.com/Skrylar/skylights-vcv
