@@ -86,8 +86,10 @@ Maybe at some point the authors change this, who knows.
 | [Sequel Sequencers]         | ✔️ GPL-3.0-or-later | 3 row 8 or 16 step sequencer |
 | [Sha#Bang! Modules]         | ❌ GPL-3.0-only     | Nice collection of modules, including quantized probabilistic sequencers, percussion, LFO, etc |
 | [SignalFlux]                | ✔️ GPL-3.0-or-later | Simple utilities |
+| [Sickozell]                 | ✔️ GPL-3.0-or-later | Great loopers, sampler, player, drums, ... |
 | [Skrylar]                   | ❌ ???              | A great turing machine (in the eurorack sense) with all of its expanders - a cornerstone of my own patching technique. |
 | [SLM]                       | ✔️ GPL-3.0-or-later | Seems like a nice modulation/morphing tool, might need work to port to v2 |
+| [Sparkette]                 | ✔️ GPL-3.0-or-later | Great RGB Matrix for visuals and other cool stuffs like Notes classifier |
 | [Squinky Labs]              | ❌ GPL-3.0-only     | Some of the best open-source oscillators and filters |
 | [Stalys]                    | ✔️ GPL-3.0-or-later | Mostly utilities based around logic and waveshaping |
 | [Starling Via]              | ✔️ MIT              | Incredibly deep modules that sadly too few took the time to learn, as reading the manual is NOT optional, but rewards you with many possibilities |
@@ -187,9 +189,11 @@ When * is used, it is meant as wildcard of all files, with potential exceptions 
 [Sculpt-O-Sound]: https://github.com/josbouten/Sculpt-O-Sound
 [Sequel Sequencers]: https://github.com/danieldavies99/sequel
 [Sha#Bang! Modules]: https://github.com/jeremymuller/Sha-Bang-Modules
+[Sickozell]: (http://www.sickozell.org/)
 [SignalFlux]: https://github.com/signal-flux/Signal-Flux-VCV-Rack-Modules
 [SLM]: https://github.com/salvolm84/SLM-vcv-rack
 [Skrylar]: https://github.com/Skrylar/skylights-vcv
+[Sparkette]: https://github.com/flarn2006/SparketteVCV
 [Squinky Labs]: https://github.com/squinkylabs/SquinkyVCV-main
 [Stalys]: https://github.com/denischevalier/StalysVCVPlugin
 [Starling Via]: https://github.com/starlingcode/Via-for-Rack
