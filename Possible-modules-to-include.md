@@ -36,7 +36,7 @@ Maybe at some point the authors change this, who knows.
 | [Count Modula]              | ❌ GPL-3.0-only     | A lot of great tools for building/recreating synths in virtual. |
 | [cvly]                      | ✔️ GPL-3.0-or-later | Mostly polyphonic utilities. |
 | [CYC]                       | ✔️ MIT              | Karplus-strong in a single module |
-| [dbRackModules]             | ✔️ GPL-3.0-or-later | Polyphonic oscillators, scalers, randomizers, effects etc. Too many to cover  |
+| [dbRackModules]             | ✔️ GPL-3.0-or-later | Polyphonic oscillators, scalers, randomizers, effects etc. Too many to cover. And all-pass filters! |
 | [Delexander]                | ❌ GPL-3.0-only     | A very unique tool for FM |
 | [DHE-Modules]               | ✔️ MIT              | "complete" system. very brightly colored (needs "work" for dark-mode)  |
 | [Digital-Apothecary]        | ✔️ GPL-3.0-or-later | An assortment of somewhat (mostly) unconventional modules with a unique theme - still working on dark theme|
