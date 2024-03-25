@@ -99,6 +99,7 @@ Maybe at some point the authors change this, who knows.
 | [StudioSixPlusOne]          | ✔️ GPL-3.0-or-later | Mostly polyphonic utilities, filters and sequencers |
 | [SynthKit]                  | ✔️ CC0-1.0          | Logic utilities, clock dividers and sequencers |
 | [T's Musical Tools]         | ✔️ MIT              | Contains a calendar module that generates signals based on date/time, plus utilities for working with polyphonic signals |
+| [SeaSide Modular]         | ✔️ MIT              | Physical modeling of some indian instruments |
 | [TercerBrazo]               | ✔️ GPL-3.0-or-later | Sega Genesis chip based synth (Rack 1) |
 | [TriggerFish-Elements]      | ✔️ BSD-3-Clause     | Noise and oscillators |
 | [Trowasoft]                 | ✔️ BSD-3-Clause     | Multiwave osc module & Cool Multiscope module + SEQ  and utilities in a pack. Fonts need license info and vetting.|
@@ -203,6 +204,7 @@ When * is used, it is meant as wildcard of all files, with potential exceptions 
 [StochKit]: https://github.com/smbddha/sb-StochKit
 [StudioSixPlusOne]: https://github.com/StudioSixPlusOne/rack-modules
 [SynthKit]: https://github.com/SVModular/SynthKit
+[Seaside]: https://github.com/abluenautilus/SeasideModularVCV
 [T's Musical Tools]: https://github.com/Jadael/TMT
 [TercerBrazo]: https://github.com/diegodorado/TercerBrazo
 [TriggerFish-Elements]: https://github.com/JTriggerFish/TriggerFish-VCV
