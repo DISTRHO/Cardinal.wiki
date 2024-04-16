@@ -19,7 +19,7 @@ Maybe at some point the authors change this, who knows.
 | [AetrionModular]            | ✔️ GPL-3.0-or-later | Polyphonic cv/gate recorder/sequencer |
 | [Agave]                     | ✔️ CC0-1.0          | Filters and noise generator |
 | [Ahornberg]                 | ✔️ GPL-3.0-or-later | Various utilities |
-| [Airwindows Suite for Rack] | ✔️ MIT              | All the 300+ Airwindows effects imported to VCV Rack as a single module  |
+| [Airwindows Suite for Rack] | ✔️ MIT              | All the 300+ Airwindows effects imported to VCV Rack as a single module. Numerous lightweight workhorses and specialty plugins alike.  |
 | [Alikins]                   | ✔️ GPL-3.0-or-later | Handy CV utilities |
 | [AlliewayAudio_Freebies]    | ✔️ GPL-3.0-or-later | 1:1 digital recreation of Mannequins 'Cold Mac' esoteric macro-utility |
 | [alto777_LFSR]              | ✔️ BSD-3-Clause     | Mostly sequencers (Rack 1) |
