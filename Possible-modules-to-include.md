@@ -75,7 +75,7 @@ Maybe at some point the authors change this, who knows.
 | [NullPath]                  | ✔️ GPL-3.0-or-later | Small set of interesting modules with an emphasis on randomness |
 | [ODDSound MTS-ESP]          | ✔️ 0BSD             | ❌ Modules for using microtonal tuning. Uses midi and needs a master plugin for quantization, so would need work and possibly not doable or re-implementation needed. |
 | [Ohmer]                     | ✔️ BSD-3-Clause     | Clock generators/modulators, poly utilities, blanks |
-| [PdArray]                   | ❌ EUPL-1.2         | While it has infinite uses, nothing beats the fun of drawing your own waveform. |
+| [PdArray]                   | ✔️ EUPL-1.2         | While it has infinite uses, nothing beats the fun of drawing your own waveform. |
 | [pfzzz]                     | ✔️ GPL-3.0-or-later | Function generator (Rack 1) |
 | [Plurm]                     | ✔️ GPL-3.0-or-later | S&H and Chording sequencer |
 | [QuantalAudio]              | ✔️ GPL-3.0-or-later | VCO and daisy chainable mixer strips |
