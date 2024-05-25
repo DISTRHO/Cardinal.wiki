@@ -80,7 +80,6 @@ Maybe at some point the authors change this, who knows.
 | [Plurm]                     | ✔️ GPL-3.0-or-later | S&H and Chording sequencer |
 | [QuantalAudio]              | ✔️ GPL-3.0-or-later | VCO and daisy chainable mixer strips |
 | [ReTunesFree]               | ✔️ GPL-3.0-or-later | Clock splitter, counters and patterns for four beats per bar (Rack 1) |
-| [RCM]                       | ✔️ GPL-2.0-or-later | Controllers and sequencers (piano roll!) |
 | [RJModules]                 | ✔️ MIT              | "complete" system of quirky experimental modules and utilities |
 | [RPJ]                       | ✔️ GPL-3.0-or-later | Polyphonic filters (_Milkdrop visualiser with CV ins_ ****), oscillators and more |
 | [Sculpt-O-Sound]            | ✔️ GPL-3.0-or-later | Two vocoders |
