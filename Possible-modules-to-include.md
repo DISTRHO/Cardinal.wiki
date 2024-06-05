@@ -30,6 +30,7 @@ Maybe at some point the authors change this, who knows.
 | [Bark]                      | ❌ Custom-non-FOSS  | Modulators, polyphonic S&H and utils. ❌ not actually BSD-4-Clause license, but some custom 4th clause that prohibits commercial use: problematic! |
 | [captvolt]                  | ✔️ GPL-3.0-or-later | Raw SID 6581/8580 chip emulation using ReSID engine |
 | [CatroBlanco]               | ✔️ BSD-3-Clause     | 7 blank panels that react to CV input |
+| [CDP System Software]       | ✔️ LGPL-2.1         | A set of non-realtime audio processors that perform spectral stuff, it comes more from the academic world (I think it spawned from Ircam) |
 | [ChordController]           | ✔️ MIT              | Builds control voltages for a chord of up to six notes from one CV input (Rack 1) |
 | [Coffee]                    | ✔️ GPL-3.0-or-later | Sequencers and utilities, some polyphonic |
 | [computerscare]             | ✔️ BSD-3-Clause     | Eclectic set of poly sequencers and utilities |
