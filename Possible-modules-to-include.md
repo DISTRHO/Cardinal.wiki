@@ -134,7 +134,6 @@ When * is used, it is meant as wildcard of all files, with potential exceptions 
 [Bark]: https://github.com/Coirt/Bark
 [captvolt]: https://github.com/cnvogelg/captvolt-vcv
 [CatroBlanco]: https://github.com/catronomix/catro-blanco
-[CDP System Software]: https://github.com/ComposersDesktop/CDP8
 [ChordController]: https://github.com/wilsontr/ChordController
 [Coffee]: https://github.com/CoffeeVCV/CoffeeVCV/
 [computerscare]: https://github.com/freddyz/computerscare-vcv-modules
