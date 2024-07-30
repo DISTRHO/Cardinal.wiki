@@ -50,6 +50,7 @@ Maybe at some point the authors change this, who knows.
 | [Geodesics]                 | ❌ GPL-3.0-only     | Great for creating generative music |
 | [Holonic Systems]           | ✔️ CC0-1.0          | ❌ Connects to Holon.ist iOS app and communicates over OSC. Not particularly useful for Cardinal |
 | [ILovePerlin]               | ✔️ MIT              | adaption of NauModular Perin Noise module |
+| [InfrasonicAudio]                | ✔️ GPL-3.0-or-later | Warp Core - Dual-algorithm phase distortion and phase modulation oscillator |
 | [iggy.labs]                 | ✔️ GPL-3.0-or-later | Poly wavetable osc, selector and cellular automata sequencer |
 | [JA]                        | ✔️ GPL-3.0-or-later | Large collection of very small (2HP) utility modules. ❌ includes GPL-3.0-only code so possible license conflict |
 | [JLmod]                     | ✔️ GPL-3.0-or-later | Sequencer, poly "key split" and VCO |
@@ -150,6 +151,7 @@ When * is used, it is meant as wildcard of all files, with potential exceptions 
 [fv1-emu]: https://github.com/eh2k/vcvrack-fv1-emu
 [Geodesics]: https://github.com/MarcBoule/Geodesics
 [Holonic Systems]: https://github.com/hdavid/VCVRack-Holon.ist
+[InfrasonicAudio]: https://github.com/infrasonicaudio/Infrasonic-VCV
 [ILovePerlin]: https://github.com/digitalhappens/ILovePerlin
 [iggy.labs]: https://github.com/isabelgk/IggyLabsModules
 [JA]: https://github.com/JohannAsbjoernson/JA
