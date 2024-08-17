@@ -67,7 +67,7 @@ Maybe at some point the authors change this, who knows.
 | [MicMusic]                  | ✔️ MIT              | Simple distortion and Adder |
 | [Milkrack]                  | ✔️ LGPL             | The really cool Milkdrop Winamp oldschool visulisation in Rack |
 | [modular80]                 | ✔️ GPL-3.0-or-later | Two noise/random modules plus "official port" of MTM Radio Music sample player! |
-| [Mojo]                      | ✔️ GPL-3.0-or-later | Set of animal themed noise/oscillator/distortion modules |
+| [Mojo]                      | ✔️ CC0-1.0          | Set of animal themed noise/oscillator/distortion modules |
 | [monome]                    | ❌ GPL-2            | PRERELEASE modules of (some of) the Eurorack modules and control hardware manufactured by Monome |
 | [MyLittleTools]             | ✔️ MIT              | Modifies favorites and tag browser/handling? (Rack 1) |
 | [NocturnalEncoder]          | ✔️ BSD-3-Clause     | Decoders physical audio interfaces, like Expert Sleepers? |
