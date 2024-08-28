@@ -15,6 +15,7 @@ Maybe at some point the authors change this, who knows.
 | Plugin | License | One good reason to include it |
 | - | - | - |
 | [3HR]                       | ✔️ GPL-3.0-or-later | Various interesting delay/filter/oscillator/cv utils |
+| [4ms]                       | ✔️ GPL-3.0-or-later | Ports of the 4ms eurorack modules. Includes the MetaModule hub module |
 | [Admiral]                   | ✔️ MIT              | Utilities (Rack 1) |
 | [AetrionModular]            | ✔️ GPL-3.0-or-later | Polyphonic cv/gate recorder/sequencer |
 | [Agave]                     | ✔️ CC0-1.0          | Filters and noise generator |
@@ -117,6 +118,7 @@ When * is used, it is meant as wildcard of all files, with potential exceptions 
 | Dintree/fixedsys.ttf            | ❌ ???              | Unlicensed font, has been solved in [Dintree-Virtual#9](https://github.com/hires/Dintree-Virtual/pull/9) |
 
 [3HR]: https://github.com/Geekachuqt/3HR
+[4ms]: https://github.com/4ms/4ms-vcv
 [Admiral]: https://github.com/wapiflapi/admiral
 [AetrionModular]: https://github.com/aetrion-music/aetrion-modular
 [Agave]: https://github.com/jatinchowdhury18/Agave
