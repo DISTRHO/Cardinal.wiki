@@ -33,7 +33,6 @@ Maybe at some point the authors change this, who knows.
 | [CatroBlanco]               | ✔️ BSD-3-Clause     | 7 blank panels that react to CV input |
 | [ChordController]           | ✔️ MIT              | Builds control voltages for a chord of up to six notes from one CV input (Rack 1) |
 | [Coffee]                    | ✔️ GPL-3.0-or-later | Sequencers and utilities, some polyphonic |
-| [computerscare]             | ✔️ BSD-3-Clause     | Eclectic set of poly sequencers and utilities |
 | [Comfortzone]               | ✔️ GPL-3.0-or-later | Mainly a variety of oscillators, wavetable and granural sounds |
 | [Count Modula]              | ❌ GPL-3.0-only     | A lot of great tools for building/recreating synths in virtual. |
 | [cvly]                      | ✔️ GPL-3.0-or-later | Mostly polyphonic utilities. |
@@ -137,7 +136,6 @@ When * is used, it is meant as wildcard of all files, with potential exceptions 
 [CatroBlanco]: https://github.com/catronomix/catro-blanco
 [ChordController]: https://github.com/wilsontr/ChordController
 [Coffee]: https://github.com/CoffeeVCV/CoffeeVCV/
-[computerscare]: https://github.com/freddyz/computerscare-vcv-modules
 [Comfortzone]: https://github.com/hampa/comfortzone
 [Count Modula]: https://github.com/countmodula
 [cvly]: https://github.com/Lyqst/cvly-modules
