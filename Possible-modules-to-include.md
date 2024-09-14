@@ -45,6 +45,7 @@ Maybe at some point the authors change this, who knows.
 | [Dintree]                   | ✔️ GPL-3.0-or-later | Artwork license issues, author doesn't want others to use its artwork in any way |
 | [docb]                      | ✔️ GPL-3.0-or-later | Formula Editors, sequencers and unique sound generators |
 | [Edge]                      | ✔️ GPL-3.0-or-later | Oscillator, wavetable crusher and haas effect panner |
+| [Eightfold] | ❌ GPL-3.0-only | Has an eight-voice algorithmic sequence generator |
 | [Formula by Frank Buss]     | ✔️ BSD-2-Clause     | Versatile tool for combining CVs using a freely editable formula |
 | [FrozenWasteland]           | ❌ GPL-3.0-only     | Excellent LFOs, and fantastic tools for microtonal music |
 | [fv1-emu]                   | ✔️ GPL-3.0-or-later | Spin Semi FV-1 DSP chip emulator |
@@ -148,6 +149,7 @@ When * is used, it is meant as wildcard of all files, with potential exceptions 
 [Dintree]: https://github.com/hires/Dintree-Virtual
 [docb]: https://github.com/docb
 [Edge]: https://github.com/Edge-Modules/Edge
+[Eightfold]: https://github.com/scanner-darkly/eightfold
 [Formula by Frank Buss]: https://github.com/FrankBuss/FrankBussRackPlugin
 [FrozenWasteland]: https://github.com/almostEric/FrozenWasteland
 [fv1-emu]: https://github.com/eh2k/vcvrack-fv1-emu
