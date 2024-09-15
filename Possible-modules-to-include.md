@@ -104,6 +104,7 @@ Maybe at some point the authors change this, who knows.
 | [Trowasoft]                 | ✔️ BSD-3-Clause     | Multiwave osc module & Cool Multiscope module + SEQ  and utilities in a pack. Fonts need license info and vetting.|
 | [Truly]                     | ✔️ BSD-3-Clause     | Buttons |
 | [VCV-Recorder]              | ✔️ GPL-3.0-or-later | Records stereo audio and video to a file |
+| [VenomModules]              | ✔️ GPL-3.0-or-later | Large collection of utilities and expanders. Highlights are the Benjolin, Rhythm Explorer and VCO LAB modules. |
 | [WeldSplatter]              | ✔️ GPL-3.0-or-later | plugin focusing on 12-tone music |
 | [wiqid-anomalies]           | ✔️ GPL-3.0-or-later | Collection of chaotic attractor LFOs, utilities and Oscilloscope |
 
@@ -210,5 +211,6 @@ When * is used, it is meant as wildcard of all files, with potential exceptions 
 [Trowasoft]: https://github.com/j4s0n-c/trowaSoft-VCV
 [Truly]: https://github.com/travisat/Truly
 [VCV-Recorder]: https://github.com/VCVRack/VCV-Recorder
+[VenomModules]: https://github.com/DaveBenham/VenomModules
 [WeldSplatter]: https://github.com/pknodle/WeldSplatter
 [wiqid-anomalies]: https://github.com/wiqid/anomalies
