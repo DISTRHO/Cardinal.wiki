@@ -49,7 +49,7 @@ Maybe at some point the authors change this, who knows.
 | [FrozenWasteland]           | ❌ GPL-3.0-only     | Excellent LFOs, and fantastic tools for microtonal music |
 | [fv1-emu]                   | ✔️ GPL-3.0-or-later | Spin Semi FV-1 DSP chip emulator |
 | [Geodesics]                 | ❌ GPL-3.0-only     | Great for creating generative music |
-| [Holonic Systems]           | ✔️ CC0-1.0          | ❌ Connects to Holon.ist iOS app and communicates over OSC. Not particularly useful for Cardinal |
+| [Holonic Systems]           | ✔️ CC0-1.0          | Contains Dumbwaiter, "an addressable 8 step sequencer and switch." ❌ Note: Connects to Holon.ist iOS app and communicates over OSC. Not particularly useful for Cardinal. |
 | [ILovePerlin]               | ✔️ MIT              | adaption of NauModular Perin Noise module |
 | [InfrasonicAudio]                | ✔️ GPL-3.0-or-later | Warp Core - Dual-algorithm phase distortion and phase modulation oscillator |
 | [iggy.labs]                 | ✔️ GPL-3.0-or-later | Poly wavetable osc, selector and cellular automata sequencer |
