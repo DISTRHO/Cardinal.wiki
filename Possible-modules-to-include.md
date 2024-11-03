@@ -44,7 +44,7 @@ Maybe at some point the authors change this, who knows.
 | [Dintree]                   | ✔️ GPL-3.0-or-later | Artwork license issues, author doesn't want others to use its artwork in any way |
 | [docb]                      | ✔️ GPL-3.0-or-later | Formula Editors, sequencers and unique sound generators |
 | [Edge]                      | ✔️ GPL-3.0-or-later | Oscillator, wavetable crusher and haas effect panner |
-| [Eightfold] | ❌ GPL-3.0-only | Has an eight-voice algorithmic sequence generator |
+| [Eightfold]                 | ✔️ GPL-3.0-or-later | Has an eight-voice algorithmic sequence generator |
 | [Formula by Frank Buss]     | ✔️ BSD-2-Clause     | Versatile tool for combining CVs using a freely editable formula |
 | [FrozenWasteland]           | ❌ GPL-3.0-only     | Excellent LFOs, and fantastic tools for microtonal music |
 | [fv1-emu]                   | ✔️ GPL-3.0-or-later | Spin Semi FV-1 DSP chip emulator |
