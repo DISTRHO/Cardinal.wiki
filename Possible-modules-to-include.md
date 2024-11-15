@@ -16,7 +16,6 @@ Maybe at some point the authors change this, who knows.
 | - | - | - |
 | [3HR]                       | ✔️ GPL-3.0-or-later | Various interesting delay/filter/oscillator/cv utils |
 | [4ms]                       | ✔️ GPL-3.0-or-later | Ports of the 4ms eurorack modules. Includes the MetaModule hub module |
-| [Admiral]                   | ✔️ MIT              | Utilities (Rack 1) |
 | [AetrionModular]            | ✔️ GPL-3.0-or-later | Polyphonic cv/gate recorder/sequencer |
 | [Agave]                     | ✔️ CC0-1.0          | Filters and noise generator |
 | [Ahornberg]                 | ✔️ GPL-3.0-or-later | Various utilities |
@@ -39,7 +38,6 @@ Maybe at some point the authors change this, who knows.
 | [CYC]                       | ✔️ MIT              | Karplus-strong in a single module |
 | [dbRackModules]             | ✔️ GPL-3.0-or-later | Polyphonic oscillators, scalers, randomizers, effects etc. Too many to cover. And all-pass filters! |
 | [Delexander]                | ❌ GPL-3.0-only     | A very unique tool for FM |
-| [DHE-Modules]               | ✔️ MIT              | "complete" system. very brightly colored (needs "work" for dark-mode)  |
 | [Digital-Apothecary]        | ✔️ GPL-3.0-or-later | An assortment of somewhat (mostly) unconventional modules with a unique theme - still working on dark theme|
 | [Dintree]                   | ✔️ GPL-3.0-or-later | Artwork license issues, author doesn't want others to use its artwork in any way |
 | [docb]                      | ✔️ GPL-3.0-or-later | Formula Editors, sequencers and unique sound generators |
