@@ -78,6 +78,7 @@ Maybe at some point the authors change this, who knows.
 | [pfzzz]                     | ✔️ GPL-3.0-or-later | Function generator (Rack 1) |
 | [Plurm]                     | ✔️ GPL-3.0-or-later | S&H and Chording sequencer |
 | [QuantalAudio]              | ✔️ GPL-3.0-or-later | VCO and daisy chainable mixer strips |
+| [Questionable Modules]      | ✔️ GPL-3.0-or-later | Quirky utilities, sequencer and oscillator |
 | [ReTunesFree]               | ✔️ GPL-3.0-or-later | Clock splitter, counters and patterns for four beats per bar (Rack 1) |
 | [RJModules]                 | ✔️ MIT              | "complete" system of quirky experimental modules and utilities |
 | [RPJ]                       | ✔️ GPL-3.0-or-later | Polyphonic filters (_Milkdrop visualiser with CV ins_ ****), oscillators and more |
@@ -182,6 +183,7 @@ When * is used, it is meant as wildcard of all files, with potential exceptions 
 [pfzzz]: https://github.com/pfzzz/rack-plugin
 [Plurm]: https://github.com/terrytheplatypus/Plurm
 [QuantalAudio]: https://github.com/sumpygump/quantal-audio
+[Questionable Modules]: https://github.com/isivisi/questionablemodules
 [ReTunesFree]: https://github.com/DominoMarama/ReTunesFree
 [RCM]: https://github.com/Rcomian/rcm-modules
 [RJModules]: https://github.com/Miserlou/RJModules/
