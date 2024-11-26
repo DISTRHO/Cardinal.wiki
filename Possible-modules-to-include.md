@@ -119,7 +119,6 @@ When * is used, it is meant as wildcard of all files, with potential exceptions 
 
 [3HR]: https://github.com/Geekachuqt/3HR
 [4ms]: https://github.com/4ms/4ms-vcv
-[Admiral]: https://github.com/wapiflapi/admiral
 [AetrionModular]: https://github.com/aetrion-music/aetrion-modular
 [Agave]: https://github.com/jatinchowdhury18/Agave
 [Ahornberg]: https://github.com/Ahornberg/Ahornberg-VCV-Modules
@@ -142,7 +141,6 @@ When * is used, it is meant as wildcard of all files, with potential exceptions 
 [CYC]: https://github.com/mrletourneau/strong_kar
 [dbRackModules]: https://github.com/docb/dbRackModules
 [Delexander]: https://github.com/Delexander/Volume1
-[DHE-Modules]: https://github.com/dhemery/DHE-Modules/
 [Digital-Apothecary]: https://github.com/evanedwardsgit/Digital-Apothecary
 [Dintree]: https://github.com/hires/Dintree-Virtual
 [docb]: https://github.com/docb
