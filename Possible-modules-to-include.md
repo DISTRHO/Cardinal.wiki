@@ -64,7 +64,7 @@ Maybe at some point the authors change this, who knows.
 | [Mantra]                    | ✔️ GPL-3.0-or-later | Utilities and blanks (Rack 1) |
 | [Mental]                    | ✔️ BSD-3-Clause     | Wide selection of CV and mixer utilities |
 | [MIDI Poly&MPE]( https://github.com/dllmusic/moDllz/tree/master/src/ ) | ✔️ GPL-3.0-or-later | Polyphonic MIDI to CV with MPE mode |
-| [MIDIPolyExpression]        | ✔️ GPL-3.0-or-later | MIDI MPE to CV |
+| [MIDIPolyExpression](https://github.com/Ahornberg/Ahornberg-VCV-Modules/tree/master/src/modules/MIDIPolyExpression)       | ✔️ GPL-3.0-or-later | MIDI MPE to CV |
 | [MicMusic]                  | ✔️ MIT              | Simple distortion and Adder |
 | [Milkrack]                  | ✔️ LGPL             | The really cool Milkdrop Winamp oldschool visulisation in Rack |
 | [modular80]                 | ✔️ GPL-3.0-or-later | Two noise/random modules plus "official port" of MTM Radio Music sample player! |
