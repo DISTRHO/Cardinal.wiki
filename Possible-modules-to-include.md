@@ -15,7 +15,7 @@ Maybe at some point the authors change this, who knows.
 | Plugin | License | One good reason to include it |
 | - | - | - |
 | [3HR]                       | ✔️ GPL-3.0-or-later | Various interesting delay/filter/oscillator/cv utils |
-| [4ms]                       | ✔️ GPL-3.0-or-later | Ports of the 4ms eurorack modules. Includes the MetaModule hub module |
+| [4ms]                       | ✔️ GPL-3.0-or-later | Ports of the 4ms eurorack modules. Includes the MetaModule hub module. Requires C++20 (not currently possible) |
 | [AetrionModular]            | ✔️ GPL-3.0-or-later | Polyphonic cv/gate recorder/sequencer |
 | [Agave]                     | ✔️ CC0-1.0          | Filters and noise generator |
 | [Ahornberg]                 | ✔️ GPL-3.0-or-later | Various utilities |
