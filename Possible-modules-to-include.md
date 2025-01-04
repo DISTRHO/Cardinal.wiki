@@ -36,11 +36,12 @@ Maybe at some point the authors change this, who knows.
 | [Count Modula]              | ❌ GPL-3.0-only     | A lot of great tools for building/recreating synths in virtual. |
 | [cvly]                      | ✔️ GPL-3.0-or-later | Mostly polyphonic utilities. |
 | [CYC]                       | ✔️ MIT              | Karplus-strong in a single module |
+| [dbRackFormulaOne]          | ✔️ GPL-3.0-or-later | A script/formula evaluation module |
 | [dbRackModules]             | ✔️ GPL-3.0-or-later | Polyphonic oscillators, scalers, randomizers, effects etc. Too many to cover. And all-pass filters! |
+| [dbRackSequencer]           | ✔️ GPL-3.0-or-later | A collection of sequencers |
 | [Delexander]                | ❌ GPL-3.0-only     | A very unique tool for FM |
 | [Digital-Apothecary]        | ✔️ GPL-3.0-or-later | An assortment of somewhat (mostly) unconventional modules with a unique theme - still working on dark theme|
 | [Dintree]                   | ✔️ GPL-3.0-or-later | Artwork license issues, author doesn't want others to use its artwork in any way |
-| [docb]                      | ✔️ GPL-3.0-or-later | Formula Editors, sequencers and unique sound generators |
 | [Edge]                      | ✔️ GPL-3.0-or-later | Oscillator, wavetable crusher and haas effect panner |
 | [Eightfold]                 | ✔️ GPL-3.0-or-later | Has an eight-voice algorithmic sequence generator |
 | [Formula by Frank Buss]     | ✔️ BSD-2-Clause     | Versatile tool for combining CVs using a freely editable formula |
@@ -141,11 +142,12 @@ When * is used, it is meant as wildcard of all files, with potential exceptions 
 [Count Modula]: https://github.com/countmodula
 [cvly]: https://github.com/Lyqst/cvly-modules
 [CYC]: https://github.com/mrletourneau/strong_kar
+[dbRackFormulaOne]: https://github.com/docb/dbRackFormulaOne
 [dbRackModules]: https://github.com/docb/dbRackModules
+[dbRackSequencer]: https://github.com/docb/dbRackSequencer
 [Delexander]: https://github.com/Delexander/Volume1
 [Digital-Apothecary]: https://github.com/evanedwardsgit/Digital-Apothecary
 [Dintree]: https://github.com/hires/Dintree-Virtual
-[docb]: https://github.com/docb
 [Edge]: https://github.com/Edge-Modules/Edge
 [Eightfold]: https://github.com/scanner-darkly/eightfold
 [Formula by Frank Buss]: https://github.com/FrankBuss/FrankBussRackPlugin
