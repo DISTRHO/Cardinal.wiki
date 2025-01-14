@@ -79,6 +79,7 @@ Maybe at some point the authors change this, who knows.
 | [ODDSound MTS-ESP]          | ✔️ 0BSD             | ❌ Modules for using microtonal tuning. Uses midi and needs a master plugin for quantization, so would need work and possibly not doable or re-implementation needed. |
 | [Ohmer]                     | ✔️ BSD-3-Clause     | Clock generators/modulators, poly utilities, blanks |
 | [OptikEcho]                 | ✔️ GPL-3.0-or-later | Emulates a polyphonic piano |
+| [PatchableDevices]          | ✔️ GPL-3.0-or-later | Modules focused on "Patch Programmability" that changes behavior by self-patching |
 | [pfzzz]                     | ✔️ GPL-3.0-or-later | Function generator (Rack 1) |
 | [Plurm]                     | ✔️ GPL-3.0-or-later | S&H and Chording sequencer |
 | [QuantalAudio]              | ✔️ GPL-3.0-or-later | VCO and daisy chainable mixer strips |
@@ -184,6 +185,7 @@ When * is used, it is meant as wildcard of all files, with potential exceptions 
 [ODDSound MTS-ESP]: https://github.com/ODDSound/MTS-ESP-VCVRack
 [Ohmer]: https://github.com/DomiKamu/Ohmer
 [OptikEcho]: https://github.com/gregh3285/OptikEcho
+[PatchableDevices]: https://github.com/nullJaX/vcvrack-patchable-devices
 [pfzzz]: https://github.com/pfzzz/rack-plugin
 [Plurm]: https://github.com/terrytheplatypus/Plurm
 [QuantalAudio]: https://github.com/sumpygump/quantal-audio
