@@ -110,6 +110,7 @@ Maybe at some point the authors change this, who knows.
 | [VCV-Recorder]              | ✔️ GPL-3.0-or-later | Records stereo audio and video to a file |
 | [VenomModules]              | ✔️ GPL-3.0-or-later | Large collection of utilities and expanders. Highlights are the Benjolin, Rhythm Explorer and VCO LAB modules. |
 | [WeldSplatter]              | ✔️ GPL-3.0-or-later | plugin focusing on 12-tone music |
+| [wildergarden]              | ✔️ GPL-3.0-or-later | Unique sequencer using Pascal's triangle |
 | [wiqid-anomalies]           | ✔️ GPL-3.0-or-later | Collection of chaotic attractor LFOs, utilities and Oscilloscope |
 
 # Artwork Licenses
@@ -219,4 +220,5 @@ When * is used, it is meant as wildcard of all files, with potential exceptions 
 [VCV-Recorder]: https://github.com/VCVRack/VCV-Recorder
 [VenomModules]: https://github.com/DaveBenham/VenomModules
 [WeldSplatter]: https://github.com/pknodle/WeldSplatter
+[wildergarden: https://github.com/ArdenButterfield/wildergarden-vcv
 [wiqid-anomalies]: https://github.com/wiqid/anomalies
