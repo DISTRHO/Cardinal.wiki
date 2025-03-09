@@ -220,5 +220,5 @@ When * is used, it is meant as wildcard of all files, with potential exceptions 
 [VCV-Recorder]: https://github.com/VCVRack/VCV-Recorder
 [VenomModules]: https://github.com/DaveBenham/VenomModules
 [WeldSplatter]: https://github.com/pknodle/WeldSplatter
-[wildergarden: https://github.com/ArdenButterfield/wildergarden-vcv
+[wildergarden]: https://github.com/ArdenButterfield/wildergarden-vcv
 [wiqid-anomalies]: https://github.com/wiqid/anomalies
