@@ -30,6 +30,7 @@ Maybe at some point the authors change this, who knows.
 | [Bark]                      | ❌ Custom-non-FOSS  | Modulators, polyphonic S&H and utils. ❌ not actually BSD-4-Clause license, but some custom 4th clause that prohibits commercial use: problematic! |
 | [captvolt]                  | ✔️ GPL-3.0-or-later | Raw SID 6581/8580 chip emulation using ReSID engine |
 | [CatroBlanco]               | ✔️ BSD-3-Clause     | 7 blank panels that react to CV input |
+| [Cella]                     | ✔️ GPL-3.0-or-later | Resonators, filter and bytebeat evaluator |
 | [ChordController]           | ✔️ MIT              | Builds control voltages for a chord of up to six notes from one CV input (Rack 1) |
 | [Coffee]                    | ✔️ GPL-3.0-or-later | Sequencers and utilities, some polyphonic |
 | [Comfortzone]               | ✔️ GPL-3.0-or-later | Mainly a variety of oscillators, wavetable and granural sounds |
@@ -139,6 +140,7 @@ When * is used, it is meant as wildcard of all files, with potential exceptions 
 [Bark]: https://github.com/Coirt/Bark
 [captvolt]: https://github.com/cnvogelg/captvolt-vcv
 [CatroBlanco]: https://github.com/catronomix/catro-blanco
+[Cella]: https://github.com/victorkashirin/CellaVCV
 [ChordController]: https://github.com/wilsontr/ChordController
 [Coffee]: https://github.com/CoffeeVCV/CoffeeVCV/
 [Comfortzone]: https://github.com/hampa/comfortzone
