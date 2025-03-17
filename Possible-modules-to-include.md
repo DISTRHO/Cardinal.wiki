@@ -83,6 +83,7 @@ Maybe at some point the authors change this, who knows.
 | [PatchableDevices]          | ✔️ GPL-3.0-or-later | Modules focused on "Patch Programmability" that changes behavior by self-patching |
 | [pfzzz]                     | ✔️ GPL-3.0-or-later | Function generator (Rack 1) |
 | [Plurm]                     | ✔️ GPL-3.0-or-later | S&H and Chording sequencer |
+| [PostHuman]                 | ✔️ MIT              | 6-op polyphonic FM oscillator |
 | [QuantalAudio]              | ✔️ GPL-3.0-or-later | VCO and daisy chainable mixer strips |
 | [Questionable Modules]      | ✔️ GPL-3.0-or-later | Quirky utilities, sequencer and oscillator |
 | [ReTunesFree]               | ✔️ GPL-3.0-or-later | Clock splitter, counters and patterns for four beats per bar (Rack 1) |
@@ -191,6 +192,7 @@ When * is used, it is meant as wildcard of all files, with potential exceptions 
 [PatchableDevices]: https://github.com/nullJaX/vcvrack-patchable-devices
 [pfzzz]: https://github.com/pfzzz/rack-plugin
 [Plurm]: https://github.com/terrytheplatypus/Plurm
+[PostHuman]: https://github.com/rsmh9628/spider
 [QuantalAudio]: https://github.com/sumpygump/quantal-audio
 [Questionable Modules]: https://github.com/isivisi/questionablemodules
 [ReTunesFree]: https://github.com/DominoMarama/ReTunesFree
