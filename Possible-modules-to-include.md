@@ -70,6 +70,7 @@ Maybe at some point the authors change this, who knows.
 | [MicMusic]                  | ✔️ MIT              | Simple distortion and Adder |
 | [Milkrack]                  | ✔️ LGPL             | The really cool Milkdrop Winamp oldschool visulisation in Rack |
 | [modular80]                 | ✔️ GPL-3.0-or-later | Two noise/random modules plus "official port" of MTM Radio Music sample player! |
+| [Moffenzeef]                | ✔️ GPL-3.0-or-later | Virtual implementations of Moffenzeef hardware modules |
 | [Mojo]                      | ✔️ CC0-1.0          | Set of animal themed noise/oscillator/distortion modules |
 | [monome]                    | ❌ GPL-2            | PRERELEASE modules of (some of) the Eurorack modules and control hardware manufactured by Monome |
 | [MyLittleTools]             | ✔️ MIT              | Modifies favorites and tag browser/handling? (Rack 1) |
@@ -179,6 +180,7 @@ When * is used, it is meant as wildcard of all files, with potential exceptions 
 [MicMusic]: https://github.com/very-cool-name/MicMusic-VCV
 [Milkrack]: https://github.com/korfuri/Milkrack
 [modular80]: https://github.com/cschol/modular80
+[Moffenzeef]: https://github.com/moffenzeefmodular/Moffenzeef-VCV
 [Mojo]: https://github.com/tomdasilva/Mojo
 [monome]: https://github.com/Dewb/monome-rack
 [MyLittleTools]: https://github.com/digitalhappens/MyLittleTools
