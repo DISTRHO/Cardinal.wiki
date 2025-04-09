@@ -18,7 +18,7 @@ Maybe at some point the authors change this, who knows.
 | [4ms]                       | ✔️ GPL-3.0-or-later | Ports of the 4ms eurorack modules. Includes the MetaModule hub module. Requires C++20 (not currently possible) |
 | [AetrionModular]            | ✔️ GPL-3.0-or-later | Polyphonic cv/gate recorder/sequencer |
 | [Agave]                     | ✔️ CC0-1.0          | Filters and noise generator |
-| [Ahornberg]                 | ✔️ GPL-3.0-or-later | Various utilities |
+| [Ahornberg]                 | ✔️ GPL-3.0-or-later | Various utilities. *Equal Division* is useful for playing microtonal EDO scales |
 | [Airwindows Suite for Rack] | ✔️ MIT              | All the 300+ Airwindows effects imported to VCV Rack as a single module. Numerous workhorses and specialty plugins alike.  |
 | [Alikins]                   | ✔️ GPL-3.0-or-later | Handy CV utilities |
 | [AlliewayAudio_Freebies]    | ✔️ GPL-3.0-or-later | 1:1 digital recreation of Mannequins 'Cold Mac' esoteric macro-utility |
