@@ -62,6 +62,7 @@ Maybe at some point the authors change this, who knows.
 | [KoralFX]                   | ✔️ BSD-3-Clause     | Some utilities: clock/mixer/quantizer/preset-knobs/sequencer |
 | [Kosmodules-Free]           | ✔️ Apache-2.0       | Offset Scale Fold (Rack 1) |
 | [KRTPluginA]                | ✔️ MIT              | Many polyphonic audio and CV manipulators/manglers |
+| [LFM - Low Fat Milk](https://library.vcvrack.com/RPJVisualizer/LFMFull) | GPL-3.0-or-later | Psycho visualizer, shown in a separate display. Based on ProjectM, this module uses MilkDrop/Winamp presets. Very essential and an important legendary gfx legacy that should be preserved. As I see you have already experience with projectM, so you will like it! |
 | [LOGinstruments]            | ✔️ BSD-3-Clause     | Cable "labeler", noise gen, unpredictable signal generator, FFT visualizer |
 | [Mantra]                    | ✔️ GPL-3.0-or-later | Utilities and blanks (Rack 1) |
 | [Mental]                    | ✔️ BSD-3-Clause     | Wide selection of CV and mixer utilities |
