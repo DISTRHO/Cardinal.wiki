@@ -24,7 +24,7 @@ A GitHub account is required in order to download these builds.
 ### Linux
 
 The easiest way to install on Linux is to move the plugin bundle to their respective user folder.  
-For LV2 this is `~/.lv2`, for VST2 it is `~/.vst` and for VST3 it is `~/.vst3`.
+For LV2 this is `~/.lv2`, for VST2 it is `~/.vst`, for VST3 it is `~/.vst3`, and for CLAP it is `~/.clap`.
 
 Create the format-specific (hidden) folders if they do not exist yet, and move the respective Cardinal bundles in there.  
 Make sure to move the complete bundles (e.g. `CardinalFX.vst`) and not their contents.  
