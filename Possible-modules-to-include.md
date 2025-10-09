@@ -23,6 +23,7 @@ Maybe at some point the authors change this, who knows.
 | [Alikins]                   | ✔️ GPL-3.0-or-later | Handy CV utilities |
 | [AlliewayAudio_Freebies]    | ✔️ GPL-3.0-or-later | 1:1 digital recreation of Mannequins 'Cold Mac' esoteric macro-utility |
 | [alto777_LFSR]              | ✔️ BSD-3-Clause     | Mostly sequencers (Rack 1) |
+| [AlteredStateMachines]      | ✔️ GPL-3.0-or-later | VCV ports of hardware modules |
 | [aridacity]                 | ✔️ BSD-3-Clause     | Clock Divider, Bit Crusher and Clip Limiter |
 | [AuraAudio]                 | ✔️ MIT              | Visualizer |
 | [az]                        | ✔️ GPL-3.0-or-later | Sequencer/Arpeggiator and slime mold visualizer |
@@ -62,14 +63,12 @@ Maybe at some point the authors change this, who knows.
 | [KoralFX]                   | ✔️ BSD-3-Clause     | Some utilities: clock/mixer/quantizer/preset-knobs/sequencer |
 | [Kosmodules-Free]           | ✔️ Apache-2.0       | Offset Scale Fold (Rack 1) |
 | [KRTPluginA]                | ✔️ MIT              | Many polyphonic audio and CV manipulators/manglers |
-| [LFM - Low Fat Milk](https://library.vcvrack.com/RPJVisualizer/LFMFull) | GPL-3.0-or-later | Psycho visualizer, shown in a separate display. Based on ProjectM, this module uses MilkDrop/Winamp presets. Very essential and an important legendary gfx legacy that should be preserved. As I see you have already experience with projectM, so you will like it! |
 | [LOGinstruments]            | ✔️ BSD-3-Clause     | Cable "labeler", noise gen, unpredictable signal generator, FFT visualizer |
 | [Mantra]                    | ✔️ GPL-3.0-or-later | Utilities and blanks (Rack 1) |
 | [Mental]                    | ✔️ BSD-3-Clause     | Wide selection of CV and mixer utilities |
-| [MIDI Poly&MPE]( https://github.com/dllmusic/moDllz/tree/master/src/ ) | ✔️ GPL-3.0-or-later | Polyphonic MIDI to CV with MPE mode |
-| [MIDIPolyExpression](https://github.com/Ahornberg/Ahornberg-VCV-Modules/tree/master/src/modules/MIDIPolyExpression)       | ✔️ GPL-3.0-or-later | MIDI MPE to CV |
 | [MicMusic]                  | ✔️ MIT              | Simple distortion and Adder |
 | [Milkrack]                  | ✔️ LGPL             | The really cool Milkdrop Winamp oldschool visulisation in Rack |
+| [moDllz]                    | ✔️ GPL-3.0-or-later | Polyphonic MIDI to CV with MPE mode |
 | [modular80]                 | ✔️ GPL-3.0-or-later | Two noise/random modules plus "official port" of MTM Radio Music sample player! |
 | [Moffenzeef]                | ✔️ GPL-3.0-or-later | Virtual implementations of Moffenzeef hardware modules |
 | [Mojo]                      | ✔️ CC0-1.0          | Set of animal themed noise/oscillator/distortion modules |
@@ -91,6 +90,7 @@ Maybe at some point the authors change this, who knows.
 | [ReTunesFree]               | ✔️ GPL-3.0-or-later | Clock splitter, counters and patterns for four beats per bar (Rack 1) |
 | [RJModules]                 | ✔️ MIT              | "complete" system of quirky experimental modules and utilities |
 | [RPJ]                       | ✔️ GPL-3.0-or-later | Polyphonic filters (_Milkdrop visualiser with CV ins_ ****), oscillators and more |
+| [RPJ Visualizer]            | ✔️ GPL-3.0-or-later | Psycho visualizer, shown in a separate display. Based on ProjectM, this module uses MilkDrop/Winamp presets. Very essential and an important legendary gfx legacy that should be preserved. As I see you have already experience with projectM, so you will like it! |
 | [Sculpt-O-Sound]            | ✔️ GPL-3.0-or-later | Two vocoders |
 | [Sequel Sequencers]         | ✔️ GPL-3.0-or-later | 3 row 8 or 16 step sequencer |
 | [Sha#Bang! Modules]         | ❌ GPL-3.0-only     | Nice collection of modules, including quantized probabilistic sequencers, percussion, LFO, etc |
@@ -105,7 +105,7 @@ Maybe at some point the authors change this, who knows.
 | [StochKit]                  | ✔️ GPL-3.0-or-later | Granular VCOs and a kind of delay |
 | [StudioSixPlusOne]          | ✔️ GPL-3.0-or-later | Mostly polyphonic utilities, filters and sequencers |
 | [SynthKit]                  | ✔️ CC0-1.0          | Logic utilities, clock dividers and sequencers |
-| [Seaside]         | ✔️ MIT              | Physical modeling of some indian instruments |
+| [Seaside]                   | ✔️ MIT              | Physical modeling of some indian instruments |
 | [T's Musical Tools]         | ✔️ MIT              | Contains a calendar module that generates signals based on date/time, plus utilities for working with polyphonic signals |
 | [TercerBrazo]               | ✔️ GPL-3.0-or-later | Sega Genesis chip based synth (Rack 1) |
 | [TriggerFish-Elements]      | ✔️ BSD-3-Clause     | Noise and oscillators |
@@ -137,6 +137,7 @@ When * is used, it is meant as wildcard of all files, with potential exceptions 
 [Atelier]: https://github.com/Xenakios/Atelier
 [Alikins]: https://github.com/alikins/Alikins-rack-plugins
 [AlliewayAudio_Freebies]: https://github.com/AlliewayAudio/AlliewayAudio_Freebies
+[AlteredStateMachines]: https://codeberg.org/alteredstatemachines/alteredstatemachines-vcv
 [alto777_LFSR]: https://github.com/alto777/LFSR
 [aridacity]: https://github.com/cubeleco/aridacityVCV
 [AuraAudio]: https://github.com/emurray2/auraaudio-vcv-rack
@@ -181,6 +182,7 @@ When * is used, it is meant as wildcard of all files, with potential exceptions 
 [Mental]: https://github.com/Strum/Strums_Mental_VCV_Modules
 [MicMusic]: https://github.com/very-cool-name/MicMusic-VCV
 [Milkrack]: https://github.com/korfuri/Milkrack
+[moDllz]: https://github.com/dllmusic/moDllz
 [modular80]: https://github.com/cschol/modular80
 [Moffenzeef]: https://github.com/moffenzeefmodular/Moffenzeef-VCV
 [Mojo]: https://github.com/tomdasilva/Mojo
@@ -203,6 +205,7 @@ When * is used, it is meant as wildcard of all files, with potential exceptions 
 [RCM]: https://github.com/Rcomian/rcm-modules
 [RJModules]: https://github.com/Miserlou/RJModules/
 [RPJ]: https://github.com/kockie69/RPJ
+[RPJ Visualizer]: https://github.com/kockie69/Visualizer
 [Sapphire]: https://github.com/cosinekitty/sapphire
 [Sckitam]: https://github.com/philippesalembier/SckitamVCV
 [Sculpt-O-Sound]: https://github.com/josbouten/Sculpt-O-Sound
