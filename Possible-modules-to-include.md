@@ -24,6 +24,7 @@ Maybe at some point the authors change this, who knows.
 | [AlliewayAudio_Freebies]    | ✔️ GPL-3.0-or-later | 1:1 digital recreation of Mannequins 'Cold Mac' esoteric macro-utility |
 | [alto777_LFSR]              | ✔️ BSD-3-Clause     | Mostly sequencers (Rack 1) |
 | [AlteredStateMachines]      | ✔️ GPL-3.0-or-later | VCV ports of hardware modules |
+| [Amenator]                  | ✔️ GPL-3.0-or-later |  The Amenator VCV Rack plugin can be used to output an unlimited amount of variations of the Amen breakbeat.|
 | [aridacity]                 | ✔️ BSD-3-Clause     | Clock Divider, Bit Crusher and Clip Limiter |
 | [AuraAudio]                 | ✔️ MIT              | Visualizer |
 | [az]                        | ✔️ GPL-3.0-or-later | Sequencer/Arpeggiator and slime mold visualizer |
@@ -139,6 +140,7 @@ When * is used, it is meant as wildcard of all files, with potential exceptions 
 [AlliewayAudio_Freebies]: https://github.com/AlliewayAudio/AlliewayAudio_Freebies
 [AlteredStateMachines]: https://codeberg.org/alteredstatemachines/alteredstatemachines-vcv
 [alto777_LFSR]: https://github.com/alto777/LFSR
+[Amenator]: https://github.com/Genoil/amenland
 [aridacity]: https://github.com/cubeleco/aridacityVCV
 [AuraAudio]: https://github.com/emurray2/auraaudio-vcv-rack
 [az]: https://github.com/azrrik/az-vcv
