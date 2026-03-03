@@ -24,7 +24,7 @@ Maybe at some point the authors change this, who knows.
 | [AlliewayAudio_Freebies]    | ✔️ GPL-3.0-or-later | 1:1 digital recreation of Mannequins 'Cold Mac' esoteric macro-utility |
 | [alto777_LFSR]              | ✔️ BSD-3-Clause     | Mostly sequencers (Rack 1) |
 | [AlteredStateMachines]      | ✔️ GPL-3.0-or-later | VCV ports of hardware modules |
-| [Amenator]                  | ✔️ GPL-3.0-or-later |  The Amenator VCV Rack plugin can be used to output an unlimited amount of variations of the Amen breakbeat.|
+| [Amenator]                  | ❌ GPL-3.0-only |  The Amenator VCV Rack plugin can be used to output an unlimited amount of variations of the Amen breakbeat.|
 | [aridacity]                 | ✔️ BSD-3-Clause     | Clock Divider, Bit Crusher and Clip Limiter |
 | [AuraAudio]                 | ✔️ MIT              | Visualizer |
 | [az]                        | ✔️ GPL-3.0-or-later | Sequencer/Arpeggiator and slime mold visualizer |
