@@ -61,7 +61,7 @@ Maybe at some point the authors change this, who knows.
 | [KarateSnoopy]              | ✔️ MIT              | 2D grid sequencer  |
 | [Kautenja PotatoChips]      | ✔️ GPL-3.0-or-later | Exposes many classic soundchips to the modular workflow |
 | [KautenjaDSP-RackNES]       | ✔️ GPL-3.0-or-later | NES emulator with CV |
-| [Kilpatrick-Toolbox]        | ✔️ GPL-3.0-or-later | Midi utilities and Quadraphonic decoders. Useful tool for making matrix enabled Quadraphonic and decoding vinyl Off a turntable in Real time |
+| [Kilpatrick-Toolbox]        | ✔️ GPL-3.0-or-later | Midi utilities and Quadraphonic decoders. Useful tool for making matrix enabled Quadraphonic and decoding vinyl Off a turntable in Real time | *request*
 | [KoralFX]                   | ✔️ BSD-3-Clause     | Some utilities: clock/mixer/quantizer/preset-knobs/sequencer |
 | [Kosmodules-Free]           | ✔️ Apache-2.0       | Offset Scale Fold (Rack 1) |
 | [KRTPluginA]                | ✔️ MIT              | Many polyphonic audio and CV manipulators/manglers |
