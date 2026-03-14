@@ -116,6 +116,7 @@ Maybe at some point the authors change this, who knows.
 | [Twin Slide]                | ✔️ GPL-3.0-or-later | Dual 303 bass modules based on Open303 |
 | [vanTies]                   | ✔️ GPL-3.0-or-later | Eratosthenean additive oscillator, spectrum generator and Rational function oscillator |
 | [VCV-Recorder]              | ✔️ GPL-3.0-or-later | Records stereo audio and video to a file |
+| [VectorModular]             | ✔️ GPL-3.0-or-later | baseOsc (Braids-derived oscillator), baseTrigs (clock/divider trigger generator), 3i/9o (normalled signal multiple), soloMixer (3-channel CV/audio mixer with solo buttons) |
 | [WeldSplatter]              | ✔️ GPL-3.0-or-later | plugin focusing on 12-tone music |
 | [wildergarden]              | ✔️ GPL-3.0-or-later | Unique sequencer using Pascal's triangle |
 | [wiqid-anomalies]           | ✔️ GPL-3.0-or-later | Collection of chaotic attractor LFOs, utilities and Oscilloscope |
@@ -235,6 +236,7 @@ When * is used, it is meant as wildcard of all files, with potential exceptions 
 [Twin Slide]: https://github.com/Eurikon/Twin-Slide/
 [vanTies]: https://github.com/matthiassars/vanTies
 [VCV-Recorder]: https://github.com/VCVRack/VCV-Recorder
+[VectorModular]: https://github.com/vectormodular/VectorModular
 [WeldSplatter]: https://github.com/pknodle/WeldSplatter
 [wildergarden]: https://github.com/ArdenButterfield/wildergarden-vcv
 [wiqid-anomalies]: https://github.com/wiqid/anomalies
