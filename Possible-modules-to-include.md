@@ -31,7 +31,7 @@ Maybe at some point the authors change this, who knows.
 | [Atelier]                   | ✔️ GPL-3.0-or-later | Highly requested, great sounding module. A fork of Plaits/Macro Oscillator |
 | [Bark]                      | ❌ Custom-non-FOSS  | Modulators, polyphonic S&H and utils. ❌ not actually BSD-4-Clause license, but some custom 4th clause that prohibits commercial use: problematic! |
 | [BGal256                    | ✔️ GPL-3.0-or-later | Real time audio playback and recorder module with playback manipulation capabilities and two odd sequencers |
-| [captvolt]                  | ✔️ GPL-3.0-or-later | Raw SID 6581/8580 chip emulation using ReSID engine |
+| [captvolt]                  | ✔️ GPL-3.0-or-later | Raw SID 6581/8580 chip emulation using ReSID engine. Problem: ReSID doesn't specify `-or-later`, so not a valid license? |
 | [CatroBlanco]               | ✔️ BSD-3-Clause     | 7 blank panels that react to CV input |
 | [Cella]                     | ✔️ GPL-3.0-or-later | Resonators, filter and bytebeat evaluator |
 | [ChordController]           | ✔️ MIT              | Builds control voltages for a chord of up to six notes from one CV input (Rack 1) |
