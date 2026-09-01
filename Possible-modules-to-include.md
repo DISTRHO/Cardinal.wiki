@@ -95,6 +95,7 @@ Maybe at some point the authors change this, who knows.
 | [RPJ]                       | ✔️ GPL-3.0-or-later | Polyphonic filters (_Milkdrop visualiser with CV ins_ ****), oscillators and more |
 | [RPJ Visualizer]            | ✔️ GPL-3.0-or-later | Psycho visualizer, shown in a separate display. Based on ProjectM, this module uses MilkDrop/Winamp presets. Very essential and an important legendary gfx legacy that should be preserved. As I see you have already experience with projectM, so you will like it! |
 | [Sculpt-O-Sound]            | ✔️ GPL-3.0-or-later | Two vocoders |
+| [Seaside]                   | ✔️ MIT              | Physical modeling of some indian instruments |
 | [Sequel Sequencers]         | ✔️ GPL-3.0-or-later | 3 row 8 or 16 step sequencer |
 | [Sha#Bang! Modules]         | ❌ GPL-3.0-only     | Nice collection of modules, including quantized probabilistic sequencers, percussion, LFO, etc |
 | [SignalFlux]                | ✔️ GPL-3.0-or-later | Simple utilities |
@@ -108,7 +109,7 @@ Maybe at some point the authors change this, who knows.
 | [StochKit]                  | ✔️ GPL-3.0-or-later | Granular VCOs and a kind of delay |
 | [StudioSixPlusOne]          | ✔️ GPL-3.0-or-later | Mostly polyphonic utilities, filters and sequencers |
 | [SynthKit]                  | ✔️ CC0-1.0          | Logic utilities, clock dividers and sequencers |
-| [Seaside]                   | ✔️ MIT              | Physical modeling of some indian instruments |
+| [Submit]                    | ✔️ GPL-3.0-or-later | 22 modules designed for sound design, rhythm and live performance |
 | [T's Musical Tools]         | ✔️ GPL-3.0-or-later | Contains a calendar module that generates signals based on date/time, plus utilities for working with polyphonic signals |
 | [TercerBrazo]               | ✔️ GPL-3.0-or-later | Sega Genesis chip based synth (Rack 1) |
 | [TriggerFish-Elements]      | ✔️ BSD-3-Clause     | Noise and oscillators |
@@ -217,6 +218,7 @@ When * is used, it is meant as wildcard of all files, with potential exceptions 
 [Sapphire]: https://github.com/cosinekitty/sapphire
 [Sckitam]: https://github.com/philippesalembier/SckitamVCV
 [Sculpt-O-Sound]: https://github.com/josbouten/Sculpt-O-Sound
+[Seaside]: https://github.com/abluenautilus/SeasideModularVCV
 [Sequel Sequencers]: https://github.com/danieldavies99/sequel
 [Sha#Bang! Modules]: https://github.com/jeremymuller/Sha-Bang-Modules
 [Sickozell]: https://github.com/sickozell/SickoCV
@@ -230,7 +232,7 @@ When * is used, it is meant as wildcard of all files, with potential exceptions 
 [StochKit]: https://github.com/smbddha/sb-StochKit
 [StudioSixPlusOne]: https://github.com/StudioSixPlusOne/rack-modules
 [SynthKit]: https://github.com/SVModular/SynthKit
-[Seaside]: https://github.com/abluenautilus/SeasideModularVCV
+[Submit]: https://github.com/submitaudio/submit-vcv-modules
 [T's Musical Tools]: https://github.com/Jadael/TMT
 [TercerBrazo]: https://github.com/diegodorado/TercerBrazo
 [TriggerFish-Elements]: https://github.com/JTriggerFish/TriggerFish-VCV
